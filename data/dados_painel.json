@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-15T17:55:31-03:00",
-  "atualizado_br": "15/12/2026 17:55",
+  "atualizado_em": "2026-12-15T18:25:24-03:00",
+  "atualizado_br": "15/12/2026 18:25",
   "data_referencia": "2026-12-15",
   "regional_ativa": "Sudoeste Serrana",
   "api_maps_data": "14/12/2026",
@@ -8,23 +8,23 @@
     "municipios_total": 78,
     "municipios_entregues": 38,
     "municipios_prox_entrega": 3,
-    "municipios_andamento": 4,
-    "municipios_nao_iniciado": 33,
+    "municipios_andamento": 5,
+    "municipios_nao_iniciado": 32,
     "geo_total": 123783,
-    "geo_feito": 80736,
-    "geo_pendente": 43047,
-    "pct_geo": 65.2,
-    "geo_hoje": 1598,
+    "geo_feito": 80793,
+    "geo_pendente": 42990,
+    "pct_geo": 65.3,
+    "geo_hoje": 1655,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
     "taxa_nao_enderecados": 10.56,
     "final_revisados": 3495,
     "pct_revisados": 5.04,
-    "vias_total_km": 5998.3,
-    "vias_total_feicoes": 13208,
+    "vias_total_km": 5998.6,
+    "vias_total_feicoes": 13209,
     "ritmo_7d_aparado": {
-      "media_diaria": 1142.6,
+      "media_diaria": 1154.0,
       "dias_considerados": 7,
       "amostra_7d": [
         {
@@ -53,7 +53,7 @@
         },
         {
           "data": "2026-12-15",
-          "qtd": 1598
+          "qtd": 1655
         }
       ],
       "excluido_max": 2997,
@@ -124,9 +124,9 @@
     {
       "mes": "2026-12",
       "label": "12/26",
-      "geo_mes": 12065,
+      "geo_mes": 12122,
       "entregues_mes": 11332,
-      "geo_acum": 80631,
+      "geo_acum": 80688,
       "entregues_acum": 62025
     }
   ],
@@ -278,7 +278,7 @@
     },
     {
       "data": "2026-12-15",
-      "qtd": 1598,
+      "qtd": 1655,
       "fim_de_semana": false
     }
   ],
@@ -428,13 +428,13 @@
       "municipios_andamento": 4,
       "municipios_nao_iniciado": 0,
       "geo_total": 16912,
-      "geo_feito": 11824,
-      "geo_pendente": 5088,
-      "pct_geo": 69.9,
+      "geo_feito": 11872,
+      "geo_pendente": 5040,
+      "pct_geo": 70.2,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 3806,
-      "porteiras_em_geo": 8018,
-      "porteiras_pendentes": 5088,
+      "porteiras_em_geo": 8066,
+      "porteiras_pendentes": 5040,
       "final_com_erd": 0,
       "vias_km": 617.5,
       "sem_acesso_api": null,
@@ -452,16 +452,16 @@
       "municipios_total": 12,
       "municipios_entregues": 0,
       "municipios_prox_entrega": 0,
-      "municipios_andamento": 0,
-      "municipios_nao_iniciado": 12,
+      "municipios_andamento": 1,
+      "municipios_nao_iniciado": 11,
       "geo_total": 15520,
-      "geo_feito": 1,
-      "geo_pendente": 15519,
-      "pct_geo": 0.0,
+      "geo_feito": 10,
+      "geo_pendente": 15510,
+      "pct_geo": 0.1,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 1,
-      "porteiras_pendentes": 15519,
+      "porteiras_em_geo": 10,
+      "porteiras_pendentes": 15510,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -3926,9 +3926,9 @@
       "concluido": false,
       "prazo": "2026-12-17",
       "geo_total": 1751,
-      "geo_feito": 1273,
-      "geo_pendente": 478,
-      "pct_geo": 72.7,
+      "geo_feito": 1299,
+      "geo_pendente": 452,
+      "pct_geo": 74.2,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -3987,10 +3987,10 @@
           "sinal": "🟡",
           "concluido": false,
           "total": 1751,
-          "feito": 1273,
-          "pendente": 478,
-          "pct": 72.7,
-          "hoje": 477
+          "feito": 1299,
+          "pendente": 452,
+          "pct": 74.2,
+          "hoje": 503
         }
       },
       "previsao": {
@@ -4178,9 +4178,9 @@
       "concluido": false,
       "prazo": "2026-12-17",
       "geo_total": 5946,
-      "geo_feito": 2351,
-      "geo_pendente": 3595,
-      "pct_geo": 39.5,
+      "geo_feito": 2373,
+      "geo_pendente": 3573,
+      "pct_geo": 39.9,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4212,10 +4212,10 @@
           "sinal": "🟡",
           "concluido": false,
           "total": 1993,
-          "feito": 768,
-          "pendente": 1225,
-          "pct": 38.5,
-          "hoje": 153
+          "feito": 790,
+          "pendente": 1203,
+          "pct": 39.6,
+          "hoje": 175
         },
         "Helder": {
           "sinal": "🔵",
@@ -4256,15 +4256,15 @@
       "key": "BOM JESUS DO NORTE",
       "municipio": "Bom Jesus do Norte",
       "regional": "Caparaó",
-      "status_planilha": "NÃO INICIADO",
+      "status_planilha": "EM ANDAMENTO",
       "proxima_fase": "",
-      "status_painel": "Não Iniciado",
+      "status_painel": "Em Geoprocessamento",
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 192,
-      "geo_feito": 1,
-      "geo_pendente": 191,
-      "pct_geo": 0.5,
+      "geo_feito": 10,
+      "geo_pendente": 182,
+      "pct_geo": 5.2,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4314,10 +4314,10 @@
           "sinal": "🟡",
           "concluido": false,
           "total": 32,
-          "feito": 1,
-          "pendente": 31,
-          "pct": 3.1,
-          "hoje": 1
+          "feito": 10,
+          "pendente": 22,
+          "pct": 31.2,
+          "hoje": 10
         },
         "Bete": {
           "sinal": "🔴",
@@ -8086,7 +8086,7 @@
               "key": "BOM JESUS DO NORTE",
               "municipio": "Bom Jesus do Norte",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
+              "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 32,
               "feito": 0,
@@ -9766,7 +9766,7 @@
               "key": "BOM JESUS DO NORTE",
               "municipio": "Bom Jesus do Norte",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
+              "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 32,
               "feito": 0,
@@ -10470,8 +10470,8 @@
     },
     {
       "nome": "Neide",
-      "feito_hoje": 153,
-      "ritmo_7d_aparado": 232.0,
+      "feito_hoje": 175,
+      "ritmo_7d_aparado": 236.4,
       "ultimos_7_dias": [
         {
           "data": "2026-12-09",
@@ -10505,7 +10505,7 @@
         },
         {
           "data": "2026-12-15",
-          "qtd": 153,
+          "qtd": 175,
           "fim_de_semana": false
         }
       ],
@@ -10513,9 +10513,9 @@
       "prazo_regional": "2026-12-17",
       "dias_uteis_ate_prazo": 3,
       "regional_total": 3782,
-      "regional_feito": 2557,
-      "regional_pendente": 1225,
-      "meta_diaria_prazo": 409,
+      "regional_feito": 2579,
+      "regional_pendente": 1203,
+      "meta_diaria_prazo": 401,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -11282,9 +11282,9 @@
           "regional": "Sudoeste Serrana",
           "concluida": false,
           "total": 3782,
-          "feito": 2557,
-          "pendente": 1225,
-          "pct": 67.6,
+          "feito": 2579,
+          "pendente": 1203,
+          "pct": 68.2,
           "prazo": "2026-12-17",
           "dias_uteis_ate_prazo": 3,
           "meta_diaria": 460,
@@ -11410,10 +11410,10 @@
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 1993,
-              "feito": 768,
-              "pendente": 1225,
-              "pct": 38.5,
-              "hoje": 153,
+              "feito": 790,
+              "pendente": 1203,
+              "pct": 39.6,
+              "hoje": 175,
               "prazo": "2026-12-17",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -11445,7 +11445,7 @@
               "key": "BOM JESUS DO NORTE",
               "municipio": "Bom Jesus do Norte",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
+              "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 32,
               "feito": 0,
@@ -11590,7 +11590,7 @@
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-29",
                 "data_prevista": "2026-12-30",
-                "dias_uteis": 2
+                "dias_uteis": 1
               }
             },
             {
@@ -11761,7 +11761,7 @@
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-11",
                 "data_prevista": "2027-01-12",
-                "dias_uteis": 2
+                "dias_uteis": 1
               }
             },
             {
@@ -11879,25 +11879,6 @@
               }
             },
             {
-              "key": "ANCHIETA",
-              "municipio": "Anchieta",
-              "regional": "Litoral Sul",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 141,
-              "feito": 0,
-              "pendente": 141,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-29",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-21",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "RIO NOVO DO SUL",
               "municipio": "Rio Novo do Sul",
               "regional": "Litoral Sul",
@@ -11906,6 +11887,25 @@
               "total": 131,
               "feito": 0,
               "pendente": 131,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-29",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-20",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "ANCHIETA",
+              "municipio": "Anchieta",
+              "regional": "Litoral Sul",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 141,
+              "feito": 0,
+              "pendente": 141,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-29",
@@ -13124,7 +13124,7 @@
               "key": "BOM JESUS DO NORTE",
               "municipio": "Bom Jesus do Norte",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
+              "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 32,
               "feito": 0,
@@ -13828,7 +13828,7 @@
     },
     {
       "nome": "Márcia",
-      "feito_hoje": 448,
+      "feito_hoje": 457,
       "ritmo_7d_aparado": 241.2,
       "ultimos_7_dias": [
         {
@@ -13863,7 +13863,7 @@
         },
         {
           "data": "2026-12-15",
-          "qtd": 448,
+          "qtd": 457,
           "fim_de_semana": false
         }
       ],
@@ -13871,9 +13871,9 @@
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 16,
       "regional_total": 2586,
-      "regional_feito": 1,
-      "regional_pendente": 2585,
-      "meta_diaria_prazo": 162,
+      "regional_feito": 10,
+      "regional_pendente": 2576,
+      "meta_diaria_prazo": 161,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -14785,9 +14785,9 @@
           "regional": "Caparaó",
           "concluida": false,
           "total": 2586,
-          "feito": 1,
-          "pendente": 2585,
-          "pct": 0.0,
+          "feito": 10,
+          "pendente": 2576,
+          "pct": 0.4,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 16,
           "meta_diaria": 162,
@@ -14802,13 +14802,13 @@
               "key": "BOM JESUS DO NORTE",
               "municipio": "Bom Jesus do Norte",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
+              "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 32,
-              "feito": 1,
-              "pendente": 31,
-              "pct": 3.1,
-              "hoje": 1,
+              "feito": 10,
+              "pendente": 22,
+              "pct": 31.2,
+              "hoje": 10,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -15506,7 +15506,7 @@
     },
     {
       "nome": "Bete",
-      "feito_hoje": 477,
+      "feito_hoje": 503,
       "ritmo_7d_aparado": 243.7,
       "ultimos_7_dias": [
         {
@@ -15541,7 +15541,7 @@
         },
         {
           "data": "2026-12-15",
-          "qtd": 477,
+          "qtd": 503,
           "fim_de_semana": false
         }
       ],
@@ -15549,9 +15549,9 @@
       "prazo_regional": "2026-12-17",
       "dias_uteis_ate_prazo": 3,
       "regional_total": 1751,
-      "regional_feito": 1273,
-      "regional_pendente": 478,
-      "meta_diaria_prazo": 160,
+      "regional_feito": 1299,
+      "regional_pendente": 452,
+      "meta_diaria_prazo": 151,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -16318,9 +16318,9 @@
           "regional": "Sudoeste Serrana",
           "concluida": false,
           "total": 1751,
-          "feito": 1273,
-          "pendente": 478,
-          "pct": 72.7,
+          "feito": 1299,
+          "pendente": 452,
+          "pct": 74.2,
           "prazo": "2026-12-17",
           "dias_uteis_ate_prazo": 3,
           "meta_diaria": 319,
@@ -16446,10 +16446,10 @@
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 1751,
-              "feito": 1273,
-              "pendente": 478,
-              "pct": 72.7,
-              "hoje": 477,
+              "feito": 1299,
+              "pendente": 452,
+              "pct": 74.2,
+              "hoje": 503,
               "prazo": "2026-12-17",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -16481,7 +16481,7 @@
               "key": "BOM JESUS DO NORTE",
               "municipio": "Bom Jesus do Norte",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
+              "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 32,
               "feito": 0,
