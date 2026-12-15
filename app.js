@@ -906,6 +906,31 @@ function setupEvents() {
   });
 }
 
+async function atualizarDadosSilencioso() {
+  if (window.location.protocol === "file:") return;
+  try {
+    const resp = await fetch("data/dados_painel.json?t=" + Date.now(), { cache: "no-store" });
+    if (!resp.ok) return;
+    const novo = await resp.json();
+    if (!novo || !novo.atualizado_em) return;
+    if (DATA && novo.atualizado_em === DATA.atualizado_em) return;
+
+    DATA = novo;
+    document.getElementById("meta-updated").textContent = `Atualizado em ${DATA.atualizado_br}`;
+
+    renderKPIsGeral();
+    renderMapGeral();
+    renderChartRegionais();
+    renderChartEvolucao();
+    renderPrevisaoGeral();
+    if (selectedBolsista) {
+      renderIndividual();
+    }
+  } catch (_err) {
+    // Falha transitória de rede: tenta novamente no próximo ciclo
+  }
+}
+
 async function init() {
   try {
     const isFileProtocol = window.location.protocol === "file:";
@@ -938,6 +963,11 @@ async function init() {
     renderChartRegionais();
     renderChartEvolucao();
     renderPrevisaoGeral();
+
+    // Verifica novos dados a cada 60 segundos sem precisar apertar F5
+    if (!isFileProtocol) {
+      setInterval(atualizarDadosSilencioso, 60000);
+    }
   } catch (err) {
     document.getElementById("meta-updated").textContent = "Erro ao carregar dados";
     console.error(err);
