@@ -1,40 +1,32 @@
 {
-  "atualizado_em": "2026-12-15T18:25:24-03:00",
-  "atualizado_br": "15/12/2026 18:25",
-  "data_referencia": "2026-12-15",
+  "atualizado_em": "2026-12-17T13:35:26-03:00",
+  "atualizado_br": "17/12/2026 13:35",
+  "data_referencia": "2026-12-17",
   "regional_ativa": "Sudoeste Serrana",
   "api_maps_data": "14/12/2026",
   "totais": {
     "municipios_total": 78,
     "municipios_entregues": 38,
-    "municipios_prox_entrega": 3,
-    "municipios_andamento": 5,
-    "municipios_nao_iniciado": 32,
-    "geo_total": 123783,
-    "geo_feito": 80793,
-    "geo_pendente": 42990,
-    "pct_geo": 65.3,
-    "geo_hoje": 1655,
+    "municipios_prox_entrega": 4,
+    "municipios_andamento": 6,
+    "municipios_nao_iniciado": 30,
+    "geo_total": 123563,
+    "geo_feito": 83485,
+    "geo_pendente": 40078,
+    "pct_geo": 67.6,
+    "geo_hoje": 842,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
     "taxa_nao_enderecados": 10.56,
     "final_revisados": 3495,
     "pct_revisados": 5.04,
-    "vias_total_km": 5998.6,
-    "vias_total_feicoes": 13209,
+    "vias_total_km": 6115.3,
+    "vias_total_feicoes": 13547,
     "ritmo_7d_aparado": {
-      "media_diaria": 1154.0,
+      "media_diaria": 1045.6,
       "dias_considerados": 7,
       "amostra_7d": [
-        {
-          "data": "2026-12-08",
-          "qtd": 1431
-        },
-        {
-          "data": "2026-12-09",
-          "qtd": 2997
-        },
         {
           "data": "2026-12-10",
           "qtd": 733
@@ -53,10 +45,18 @@
         },
         {
           "data": "2026-12-15",
-          "qtd": 1655
+          "qtd": 1821
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 1702
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 842
         }
       ],
-      "excluido_max": 2997,
+      "excluido_max": 1821,
       "excluido_min": 1
     },
     "previsao_geral": {
@@ -116,31 +116,21 @@
     {
       "mes": "2026-11",
       "label": "11/26",
-      "geo_mes": 13459,
+      "geo_mes": 13441,
       "entregues_mes": 15847,
-      "geo_acum": 68566,
+      "geo_acum": 68548,
       "entregues_acum": 50693
     },
     {
       "mes": "2026-12",
       "label": "12/26",
-      "geo_mes": 12122,
+      "geo_mes": 14830,
       "entregues_mes": 11332,
-      "geo_acum": 80688,
+      "geo_acum": 83378,
       "entregues_acum": 62025
     }
   ],
   "ultimos_30_dias_geo": [
-    {
-      "data": "2026-11-16",
-      "qtd": 82,
-      "fim_de_semana": false
-    },
-    {
-      "data": "2026-11-17",
-      "qtd": 1351,
-      "fim_de_semana": false
-    },
     {
       "data": "2026-11-18",
       "qtd": 427,
@@ -203,7 +193,7 @@
     },
     {
       "data": "2026-11-30",
-      "qtd": 238,
+      "qtd": 220,
       "fim_de_semana": false
     },
     {
@@ -243,12 +233,12 @@
     },
     {
       "data": "2026-12-08",
-      "qtd": 1431,
+      "qtd": 1430,
       "fim_de_semana": false
     },
     {
       "data": "2026-12-09",
-      "qtd": 2997,
+      "qtd": 2996,
       "fim_de_semana": false
     },
     {
@@ -278,7 +268,17 @@
     },
     {
       "data": "2026-12-15",
-      "qtd": 1655,
+      "qtd": 1821,
+      "fim_de_semana": false
+    },
+    {
+      "data": "2026-12-16",
+      "qtd": 1702,
+      "fim_de_semana": false
+    },
+    {
+      "data": "2026-12-17",
+      "qtd": 842,
       "fim_de_semana": false
     }
   ],
@@ -424,17 +424,17 @@
       "concluida": false,
       "municipios_total": 7,
       "municipios_entregues": 0,
-      "municipios_prox_entrega": 3,
-      "municipios_andamento": 4,
+      "municipios_prox_entrega": 4,
+      "municipios_andamento": 3,
       "municipios_nao_iniciado": 0,
-      "geo_total": 16912,
-      "geo_feito": 11872,
-      "geo_pendente": 5040,
-      "pct_geo": 70.2,
+      "geo_total": 16692,
+      "geo_feito": 14213,
+      "geo_pendente": 2479,
+      "pct_geo": 85.1,
       "porteiras_entregues": 0,
-      "porteiras_prox_entrega": 3806,
-      "porteiras_em_geo": 8066,
-      "porteiras_pendentes": 5040,
+      "porteiras_prox_entrega": 7692,
+      "porteiras_em_geo": 6521,
+      "porteiras_pendentes": 2479,
       "final_com_erd": 0,
       "vias_km": 617.5,
       "sem_acesso_api": null,
@@ -442,7 +442,7 @@
       "prazo": "2026-12-17",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-30"
+        "data_prevista": "2026-12-29"
       }
     },
     {
@@ -452,16 +452,16 @@
       "municipios_total": 12,
       "municipios_entregues": 0,
       "municipios_prox_entrega": 0,
-      "municipios_andamento": 1,
-      "municipios_nao_iniciado": 11,
+      "municipios_andamento": 3,
+      "municipios_nao_iniciado": 9,
       "geo_total": 15520,
-      "geo_feito": 10,
-      "geo_pendente": 15510,
-      "pct_geo": 0.1,
+      "geo_feito": 361,
+      "geo_pendente": 15159,
+      "pct_geo": 2.3,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 10,
-      "porteiras_pendentes": 15510,
+      "porteiras_em_geo": 361,
+      "porteiras_pendentes": 15159,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -469,7 +469,7 @@
       "prazo": "2027-01-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-15"
+        "data_prevista": "2027-01-14"
       }
     },
     {
@@ -3665,6 +3665,90 @@
     },
     {
       "ordem": 6,
+      "key": "AFONSO CLAUDIO",
+      "municipio": "Afonso Claudio",
+      "regional": "Sudoeste Serrana",
+      "status_planilha": "CONCLUÍDO",
+      "proxima_fase": "PROX ENTREGA",
+      "status_painel": "Próxima Entrega",
+      "concluido": true,
+      "prazo": "2026-12-17",
+      "geo_total": 3886,
+      "geo_feito": 3886,
+      "geo_pendente": 0,
+      "pct_geo": 100.0,
+      "final_total": 0,
+      "final_com_erd": 0,
+      "final_sem_erd": 0,
+      "final_revisados": 0,
+      "taxa_nao_enderecados": null,
+      "vias_km": 204.5,
+      "sem_acesso_api": null,
+      "sem_acesso_pct": null,
+      "bolsistas": {
+        "Gabrielle": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Helena": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Neide": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Helder": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 1964,
+          "feito": 1964,
+          "pendente": 0,
+          "pct": 100.0,
+          "hoje": 159
+        },
+        "Márcia": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 1922,
+          "feito": 1922,
+          "pendente": 0,
+          "pct": 100.0,
+          "hoje": 1
+        },
+        "Bete": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        }
+      },
+      "previsao": {
+        "status_previsao": "Concluído",
+        "data_prevista": null,
+        "dias_uteis": 0
+      }
+    },
+    {
+      "ordem": 6,
       "key": "CONCEICAO DO CASTELO",
       "municipio": "Conceicao do Castelo",
       "regional": "Sudoeste Serrana",
@@ -3926,9 +4010,9 @@
       "concluido": false,
       "prazo": "2026-12-17",
       "geo_total": 1751,
-      "geo_feito": 1299,
-      "geo_pendente": 452,
-      "pct_geo": 74.2,
+      "geo_feito": 1743,
+      "geo_pendente": 8,
+      "pct_geo": 99.5,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -3987,100 +4071,16 @@
           "sinal": "🟡",
           "concluido": false,
           "total": 1751,
-          "feito": 1299,
-          "pendente": 452,
-          "pct": 74.2,
-          "hoje": 503
+          "feito": 1743,
+          "pendente": 8,
+          "pct": 99.5,
+          "hoje": 137
         }
       },
       "previsao": {
         "status_previsao": "Estimado",
         "data_prevista": "2026-12-17",
         "bolsista_gargalo": "Bete"
-      }
-    },
-    {
-      "ordem": 6,
-      "key": "AFONSO CLAUDIO",
-      "municipio": "Afonso Claudio",
-      "regional": "Sudoeste Serrana",
-      "status_planilha": "EM ANDAMENTO",
-      "proxima_fase": "",
-      "status_painel": "Em Geoprocessamento",
-      "concluido": false,
-      "prazo": "2026-12-17",
-      "geo_total": 3899,
-      "geo_feito": 3401,
-      "geo_pendente": 498,
-      "pct_geo": 87.2,
-      "final_total": 0,
-      "final_com_erd": 0,
-      "final_sem_erd": 0,
-      "final_revisados": 0,
-      "taxa_nao_enderecados": null,
-      "vias_km": 204.5,
-      "sem_acesso_api": null,
-      "sem_acesso_pct": null,
-      "bolsistas": {
-        "Gabrielle": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Helena": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Neide": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Helder": {
-          "sinal": "🟡",
-          "concluido": false,
-          "total": 1977,
-          "feito": 1481,
-          "pendente": 496,
-          "pct": 74.9,
-          "hoje": 313
-        },
-        "Márcia": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 1922,
-          "feito": 1922,
-          "pendente": 0,
-          "pct": 100.0,
-          "hoje": 447
-        },
-        "Bete": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        }
-      },
-      "previsao": {
-        "status_previsao": "Estimado",
-        "data_prevista": "2026-12-18",
-        "bolsista_gargalo": "Helder"
       }
     },
     {
@@ -4163,7 +4163,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-18",
+        "data_prevista": "2026-12-22",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -4177,10 +4177,10 @@
       "status_painel": "Em Geoprocessamento",
       "concluido": false,
       "prazo": "2026-12-17",
-      "geo_total": 5946,
-      "geo_feito": 2373,
-      "geo_pendente": 3573,
-      "pct_geo": 39.9,
+      "geo_total": 5739,
+      "geo_feito": 3785,
+      "geo_pendente": 1954,
+      "pct_geo": 66.0,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4193,29 +4193,29 @@
         "Gabrielle": {
           "sinal": "🟡",
           "concluido": false,
-          "total": 1960,
-          "feito": 1376,
-          "pendente": 584,
-          "pct": 70.2,
-          "hoje": 0
+          "total": 1942,
+          "feito": 1873,
+          "pendente": 69,
+          "pct": 96.4,
+          "hoje": 23
         },
         "Helena": {
           "sinal": "🟡",
           "concluido": false,
-          "total": 1993,
-          "feito": 207,
-          "pendente": 1786,
-          "pct": 10.4,
-          "hoje": 207
+          "total": 1820,
+          "feito": 585,
+          "pendente": 1235,
+          "pct": 32.1,
+          "hoje": 378
         },
         "Neide": {
           "sinal": "🟡",
           "concluido": false,
-          "total": 1993,
-          "feito": 790,
-          "pendente": 1203,
-          "pct": 39.6,
-          "hoje": 175
+          "total": 1977,
+          "feito": 1327,
+          "pendente": 650,
+          "pct": 67.1,
+          "hoje": 0
         },
         "Helder": {
           "sinal": "🔵",
@@ -4247,7 +4247,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-30",
+        "data_prevista": "2026-12-29",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -4262,9 +4262,9 @@
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 192,
-      "geo_feito": 10,
-      "geo_pendente": 182,
-      "pct_geo": 5.2,
+      "geo_feito": 64,
+      "geo_pendente": 128,
+      "pct_geo": 33.3,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4302,22 +4302,22 @@
           "hoje": 0
         },
         "Helder": {
-          "sinal": "🔴",
-          "concluido": false,
-          "total": 32,
-          "feito": 0,
-          "pendente": 32,
-          "pct": 0.0,
-          "hoje": 0
-        },
-        "Márcia": {
           "sinal": "🟡",
           "concluido": false,
           "total": 32,
-          "feito": 10,
-          "pendente": 22,
-          "pct": 31.2,
-          "hoje": 10
+          "feito": 32,
+          "pendente": 0,
+          "pct": 100.0,
+          "hoje": 32
+        },
+        "Márcia": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 32,
+          "feito": 32,
+          "pendente": 0,
+          "pct": 100.0,
+          "hoje": 0
         },
         "Bete": {
           "sinal": "🔴",
@@ -4331,7 +4331,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-31",
+        "data_prevista": "2026-12-30",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -4340,15 +4340,15 @@
       "key": "SAO JOSE DO CALCADO",
       "municipio": "Sao Jose do Calcado",
       "regional": "Caparaó",
-      "status_planilha": "NÃO INICIADO",
+      "status_planilha": "EM ANDAMENTO",
       "proxima_fase": "",
-      "status_painel": "Não Iniciado",
+      "status_painel": "Em Geoprocessamento",
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 676,
-      "geo_feito": 0,
-      "geo_pendente": 676,
-      "pct_geo": 0.0,
+      "geo_feito": 112,
+      "geo_pendente": 564,
+      "pct_geo": 16.6,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4395,12 +4395,12 @@
           "hoje": 0
         },
         "Márcia": {
-          "sinal": "🔴",
-          "concluido": false,
+          "sinal": "🔵",
+          "concluido": true,
           "total": 112,
-          "feito": 0,
-          "pendente": 112,
-          "pct": 0.0,
+          "feito": 112,
+          "pendente": 0,
+          "pct": 100.0,
           "hoje": 0
         },
         "Bete": {
@@ -4409,6 +4409,90 @@
           "total": 113,
           "feito": 0,
           "pendente": 113,
+          "pct": 0.0,
+          "hoje": 0
+        }
+      },
+      "previsao": {
+        "status_previsao": "Estimado",
+        "data_prevista": "2026-12-30",
+        "bolsista_gargalo": "Helena"
+      }
+    },
+    {
+      "ordem": 7,
+      "key": "JERONIMO MONTEIRO",
+      "municipio": "Jeronimo Monteiro",
+      "regional": "Caparaó",
+      "status_planilha": "EM ANDAMENTO",
+      "proxima_fase": "",
+      "status_painel": "Em Geoprocessamento",
+      "concluido": false,
+      "prazo": "2027-01-05",
+      "geo_total": 690,
+      "geo_feito": 116,
+      "geo_pendente": 574,
+      "pct_geo": 16.8,
+      "final_total": 0,
+      "final_com_erd": 0,
+      "final_sem_erd": 0,
+      "final_revisados": 0,
+      "taxa_nao_enderecados": null,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "sem_acesso_pct": null,
+      "bolsistas": {
+        "Gabrielle": {
+          "sinal": "🔴",
+          "concluido": false,
+          "total": 114,
+          "feito": 0,
+          "pendente": 114,
+          "pct": 0.0,
+          "hoje": 0
+        },
+        "Helena": {
+          "sinal": "🔴",
+          "concluido": false,
+          "total": 114,
+          "feito": 0,
+          "pendente": 114,
+          "pct": 0.0,
+          "hoje": 0
+        },
+        "Neide": {
+          "sinal": "🔴",
+          "concluido": false,
+          "total": 115,
+          "feito": 0,
+          "pendente": 115,
+          "pct": 0.0,
+          "hoje": 0
+        },
+        "Helder": {
+          "sinal": "🔴",
+          "concluido": false,
+          "total": 115,
+          "feito": 0,
+          "pendente": 115,
+          "pct": 0.0,
+          "hoje": 0
+        },
+        "Márcia": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 116,
+          "feito": 116,
+          "pendente": 0,
+          "pct": 100.0,
+          "hoje": 43
+        },
+        "Bete": {
+          "sinal": "🔴",
+          "concluido": false,
+          "total": 116,
+          "feito": 0,
+          "pendente": 116,
           "pct": 0.0,
           "hoje": 0
         }
@@ -4499,91 +4583,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-01",
-        "bolsista_gargalo": "Helena"
-      }
-    },
-    {
-      "ordem": 7,
-      "key": "JERONIMO MONTEIRO",
-      "municipio": "Jeronimo Monteiro",
-      "regional": "Caparaó",
-      "status_planilha": "NÃO INICIADO",
-      "proxima_fase": "",
-      "status_painel": "Não Iniciado",
-      "concluido": false,
-      "prazo": "2027-01-05",
-      "geo_total": 690,
-      "geo_feito": 0,
-      "geo_pendente": 690,
-      "pct_geo": 0.0,
-      "final_total": 0,
-      "final_com_erd": 0,
-      "final_sem_erd": 0,
-      "final_revisados": 0,
-      "taxa_nao_enderecados": null,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "sem_acesso_pct": null,
-      "bolsistas": {
-        "Gabrielle": {
-          "sinal": "🔴",
-          "concluido": false,
-          "total": 114,
-          "feito": 0,
-          "pendente": 114,
-          "pct": 0.0,
-          "hoje": 0
-        },
-        "Helena": {
-          "sinal": "🔴",
-          "concluido": false,
-          "total": 114,
-          "feito": 0,
-          "pendente": 114,
-          "pct": 0.0,
-          "hoje": 0
-        },
-        "Neide": {
-          "sinal": "🔴",
-          "concluido": false,
-          "total": 115,
-          "feito": 0,
-          "pendente": 115,
-          "pct": 0.0,
-          "hoje": 0
-        },
-        "Helder": {
-          "sinal": "🔴",
-          "concluido": false,
-          "total": 115,
-          "feito": 0,
-          "pendente": 115,
-          "pct": 0.0,
-          "hoje": 0
-        },
-        "Márcia": {
-          "sinal": "🔴",
-          "concluido": false,
-          "total": 116,
-          "feito": 0,
-          "pendente": 116,
-          "pct": 0.0,
-          "hoje": 0
-        },
-        "Bete": {
-          "sinal": "🔴",
-          "concluido": false,
-          "total": 116,
-          "feito": 0,
-          "pendente": 116,
-          "pct": 0.0,
-          "hoje": 0
-        }
-      },
-      "previsao": {
-        "status_previsao": "Estimado",
-        "data_prevista": "2027-01-01",
+        "data_prevista": "2026-12-31",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -4598,9 +4598,9 @@
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 824,
-      "geo_feito": 0,
-      "geo_pendente": 824,
-      "pct_geo": 0.0,
+      "geo_feito": 69,
+      "geo_pendente": 755,
+      "pct_geo": 8.4,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4647,13 +4647,13 @@
           "hoje": 0
         },
         "Márcia": {
-          "sinal": "🔴",
+          "sinal": "🟡",
           "concluido": false,
           "total": 136,
-          "feito": 0,
-          "pendente": 136,
-          "pct": 0.0,
-          "hoje": 0
+          "feito": 69,
+          "pendente": 67,
+          "pct": 50.7,
+          "hoje": 69
         },
         "Bete": {
           "sinal": "🔴",
@@ -4667,7 +4667,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-04",
+        "data_prevista": "2027-01-01",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -4751,7 +4751,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-05",
+        "data_prevista": "2027-01-04",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -4835,7 +4835,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-06",
+        "data_prevista": "2027-01-05",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -4919,7 +4919,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-07",
+        "data_prevista": "2027-01-06",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -5003,7 +5003,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-08",
+        "data_prevista": "2027-01-07",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -5087,7 +5087,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-12",
+        "data_prevista": "2027-01-11",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -5255,7 +5255,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-15",
+        "data_prevista": "2027-01-14",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -5339,7 +5339,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-18",
+        "data_prevista": "2027-01-15",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -5423,7 +5423,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-18",
+        "data_prevista": "2027-01-15",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -5507,7 +5507,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-19",
+        "data_prevista": "2027-01-18",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -5591,7 +5591,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-20",
+        "data_prevista": "2027-01-19",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -5675,7 +5675,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-22",
+        "data_prevista": "2027-01-21",
         "bolsista_gargalo": "Helena"
       }
     },
@@ -7111,19 +7111,9 @@
   "bolsistas": [
     {
       "nome": "Gabrielle",
-      "feito_hoje": 0,
-      "ritmo_7d_aparado": 413.8,
+      "feito_hoje": 23,
+      "ritmo_7d_aparado": 437.8,
       "ultimos_7_dias": [
-        {
-          "data": "2026-12-09",
-          "qtd": 913,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-10",
-          "qtd": 424,
-          "fim_de_semana": false
-        },
         {
           "data": "2026-12-11",
           "qtd": 0,
@@ -7148,15 +7138,25 @@
           "data": "2026-12-15",
           "qtd": 0,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 492,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 23,
+          "fim_de_semana": false
         }
       ],
       "regional_atual": "Sudoeste Serrana",
       "prazo_regional": "2026-12-17",
-      "dias_uteis_ate_prazo": 3,
-      "regional_total": 3698,
-      "regional_feito": 3114,
-      "regional_pendente": 584,
-      "meta_diaria_prazo": 195,
+      "dias_uteis_ate_prazo": 1,
+      "regional_total": 3680,
+      "regional_feito": 3611,
+      "regional_pendente": 69,
+      "meta_diaria_prazo": 69,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -7922,25 +7922,25 @@
         {
           "regional": "Sudoeste Serrana",
           "concluida": false,
-          "total": 3698,
-          "feito": 3114,
-          "pendente": 584,
-          "pct": 84.2,
+          "total": 3680,
+          "feito": 3611,
+          "pendente": 69,
+          "pct": 98.1,
           "prazo": "2026-12-17",
-          "dias_uteis_ate_prazo": 3,
-          "meta_diaria": 195,
+          "dias_uteis_ate_prazo": 1,
+          "meta_diaria": 92,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-15",
-            "data_prevista": "2026-12-16",
-            "dias_uteis": 1
+            "data_inicio": "2026-12-17",
+            "data_prevista": "2026-12-17",
+            "dias_uteis": 0
           },
           "municipios": [
             {
               "key": "AFONSO CLAUDIO",
               "municipio": "Afonso Claudio",
               "regional": "Sudoeste Serrana",
-              "status_planilha": "EM ANDAMENTO",
+              "status_planilha": "CONCLUÍDO",
               "concluido": true,
               "total": 0,
               "feito": 0,
@@ -8050,17 +8050,17 @@
               "regional": "Sudoeste Serrana",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 1960,
-              "feito": 1376,
-              "pendente": 584,
-              "pct": 70.2,
-              "hoje": 0,
+              "total": 1942,
+              "feito": 1873,
+              "pendente": 69,
+              "pct": 96.4,
+              "hoje": 23,
               "prazo": "2026-12-17",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-15",
-                "data_prevista": "2026-12-16",
-                "dias_uteis": 2
+                "data_inicio": "2026-12-17",
+                "data_prevista": "2026-12-17",
+                "dias_uteis": 1
               }
             }
           ]
@@ -8073,13 +8073,13 @@
           "pendente": 2584,
           "pct": 0.0,
           "prazo": "2027-01-05",
-          "dias_uteis_ate_prazo": 16,
-          "meta_diaria": 162,
+          "dias_uteis_ate_prazo": 14,
+          "meta_diaria": 185,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-16",
+            "data_inicio": "2026-12-17",
             "data_prevista": "2026-12-25",
-            "dias_uteis": 7
+            "dias_uteis": 6
           },
           "municipios": [
             {
@@ -8096,7 +8096,45 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-16",
+                "data_inicio": "2026-12-17",
+                "data_prevista": "2026-12-17",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "JERONIMO MONTEIRO",
+              "municipio": "Jeronimo Monteiro",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 114,
+              "feito": 0,
+              "pendente": 114,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2026-12-17",
+                "data_prevista": "2026-12-17",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "SAO JOSE DO CALCADO",
+              "municipio": "Sao Jose do Calcado",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 112,
+              "feito": 0,
+              "pendente": 112,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2026-12-17",
                 "data_prevista": "2026-12-17",
                 "dias_uteis": 1
               }
@@ -8116,45 +8154,7 @@
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-17",
-                "data_prevista": "2026-12-17",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "JERONIMO MONTEIRO",
-              "municipio": "Jeronimo Monteiro",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 114,
-              "feito": 0,
-              "pendente": 114,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-17",
-                "data_prevista": "2026-12-17",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "SAO JOSE DO CALCADO",
-              "municipio": "Sao Jose do Calcado",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 112,
-              "feito": 0,
-              "pendente": 112,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-17",
-                "data_prevista": "2026-12-17",
+                "data_prevista": "2026-12-18",
                 "dias_uteis": 1
               }
             },
@@ -8172,7 +8172,7 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-17",
+                "data_inicio": "2026-12-18",
                 "data_prevista": "2026-12-18",
                 "dias_uteis": 1
               }
@@ -8320,8 +8320,8 @@
           "pendente": 1760,
           "pct": 0.0,
           "prazo": "2027-01-15",
-          "dias_uteis_ate_prazo": 24,
-          "meta_diaria": 74,
+          "dias_uteis_ate_prazo": 22,
+          "meta_diaria": 80,
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2026-12-25",
@@ -8459,7 +8459,7 @@
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-31",
                 "data_prevista": "2027-01-01",
-                "dias_uteis": 2
+                "dias_uteis": 1
               }
             }
           ]
@@ -8472,8 +8472,8 @@
           "pendente": 1358,
           "pct": 0.0,
           "prazo": "2027-01-29",
-          "dias_uteis_ate_prazo": 34,
-          "meta_diaria": 40,
+          "dias_uteis_ate_prazo": 32,
+          "meta_diaria": 43,
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2027-01-01",
@@ -8643,8 +8643,8 @@
           "pendente": 616,
           "pct": 0.2,
           "prazo": "2027-02-05",
-          "dias_uteis_ate_prazo": 39,
-          "meta_diaria": 16,
+          "dias_uteis_ate_prazo": 37,
+          "meta_diaria": 17,
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2027-01-07",
@@ -8679,6 +8679,25 @@
               "total": 84,
               "feito": 0,
               "pendente": 84,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-02-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-08",
+                "data_prevista": "2027-01-08",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "FUNDAO",
+              "municipio": "Fundao",
+              "regional": "Metropolitana",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 116,
+              "feito": 0,
+              "pendente": 116,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-02-05",
@@ -8747,25 +8766,6 @@
               }
             },
             {
-              "key": "FUNDAO",
-              "municipio": "Fundao",
-              "regional": "Metropolitana",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 116,
-              "feito": 0,
-              "pendente": 116,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-02-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-08",
-                "data_prevista": "2027-01-11",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "GUARAPARI",
               "municipio": "Guarapari",
               "regional": "Metropolitana",
@@ -8779,7 +8779,7 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-11",
+                "data_inicio": "2027-01-08",
                 "data_prevista": "2027-01-11",
                 "dias_uteis": 1
               }
@@ -8790,19 +8790,9 @@
     },
     {
       "nome": "Helena",
-      "feito_hoje": 207,
-      "ritmo_7d_aparado": 226.8,
+      "feito_hoje": 378,
+      "ritmo_7d_aparado": 219.6,
       "ultimos_7_dias": [
-        {
-          "data": "2026-12-09",
-          "qtd": 700,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-10",
-          "qtd": 143,
-          "fim_de_semana": false
-        },
         {
           "data": "2026-12-11",
           "qtd": 0,
@@ -8827,15 +8817,25 @@
           "data": "2026-12-15",
           "qtd": 207,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 378,
+          "fim_de_semana": false
         }
       ],
       "regional_atual": "Sudoeste Serrana",
       "prazo_regional": "2026-12-17",
-      "dias_uteis_ate_prazo": 3,
-      "regional_total": 3782,
-      "regional_feito": 1488,
-      "regional_pendente": 2294,
-      "meta_diaria_prazo": 765,
+      "dias_uteis_ate_prazo": 1,
+      "regional_total": 3609,
+      "regional_feito": 1866,
+      "regional_pendente": 1743,
+      "meta_diaria_prazo": 1743,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -9601,25 +9601,25 @@
         {
           "regional": "Sudoeste Serrana",
           "concluida": false,
-          "total": 3782,
-          "feito": 1488,
-          "pendente": 2294,
-          "pct": 39.3,
+          "total": 3609,
+          "feito": 1866,
+          "pendente": 1743,
+          "pct": 51.7,
           "prazo": "2026-12-17",
-          "dias_uteis_ate_prazo": 3,
-          "meta_diaria": 834,
+          "dias_uteis_ate_prazo": 1,
+          "meta_diaria": 2121,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-15",
-            "data_prevista": "2026-12-30",
-            "dias_uteis": 11
+            "data_inicio": "2026-12-17",
+            "data_prevista": "2026-12-29",
+            "dias_uteis": 8
           },
           "municipios": [
             {
               "key": "AFONSO CLAUDIO",
               "municipio": "Afonso Claudio",
               "regional": "Sudoeste Serrana",
-              "status_planilha": "EM ANDAMENTO",
+              "status_planilha": "CONCLUÍDO",
               "concluido": true,
               "total": 0,
               "feito": 0,
@@ -9719,8 +9719,8 @@
               "prazo": "2026-12-17",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-15",
-                "data_prevista": "2026-12-18",
+                "data_inicio": "2026-12-17",
+                "data_prevista": "2026-12-22",
                 "dias_uteis": 3
               }
             },
@@ -9730,17 +9730,17 @@
               "regional": "Sudoeste Serrana",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 1993,
-              "feito": 207,
-              "pendente": 1786,
-              "pct": 10.4,
-              "hoje": 207,
+              "total": 1820,
+              "feito": 585,
+              "pendente": 1235,
+              "pct": 32.1,
+              "hoje": 378,
               "prazo": "2026-12-17",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-18",
-                "data_prevista": "2026-12-30",
-                "dias_uteis": 8
+                "data_inicio": "2026-12-22",
+                "data_prevista": "2026-12-29",
+                "dias_uteis": 6
               }
             }
           ]
@@ -9753,12 +9753,12 @@
           "pendente": 2590,
           "pct": 0.0,
           "prazo": "2027-01-05",
-          "dias_uteis_ate_prazo": 16,
-          "meta_diaria": 162,
+          "dias_uteis_ate_prazo": 14,
+          "meta_diaria": 185,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-30",
-            "data_prevista": "2027-01-15",
+            "data_inicio": "2026-12-29",
+            "data_prevista": "2027-01-14",
             "dias_uteis": 12
           },
           "municipios": [
@@ -9776,8 +9776,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-30",
-                "data_prevista": "2026-12-31",
+                "data_inicio": "2026-12-29",
+                "data_prevista": "2026-12-30",
                 "dias_uteis": 1
               }
             },
@@ -9785,7 +9785,7 @@
               "key": "SAO JOSE DO CALCADO",
               "municipio": "Sao Jose do Calcado",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
+              "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 113,
               "feito": 0,
@@ -9795,7 +9795,26 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-31",
+                "data_inicio": "2026-12-30",
+                "data_prevista": "2026-12-30",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "JERONIMO MONTEIRO",
+              "municipio": "Jeronimo Monteiro",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 114,
+              "feito": 0,
+              "pendente": 114,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2026-12-30",
                 "data_prevista": "2026-12-31",
                 "dias_uteis": 1
               }
@@ -9814,27 +9833,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-01",
-                "data_prevista": "2027-01-01",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "JERONIMO MONTEIRO",
-              "municipio": "Jeronimo Monteiro",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 114,
-              "feito": 0,
-              "pendente": 114,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
                 "data_inicio": "2026-12-31",
-                "data_prevista": "2027-01-01",
+                "data_prevista": "2026-12-31",
                 "dias_uteis": 1
               }
             },
@@ -9852,8 +9852,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-01",
-                "data_prevista": "2027-01-04",
+                "data_inicio": "2026-12-31",
+                "data_prevista": "2027-01-01",
                 "dias_uteis": 1
               }
             },
@@ -9871,8 +9871,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-04",
-                "data_prevista": "2027-01-05",
+                "data_inicio": "2027-01-01",
+                "data_prevista": "2027-01-04",
                 "dias_uteis": 1
               }
             },
@@ -9890,8 +9890,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-05",
-                "data_prevista": "2027-01-06",
+                "data_inicio": "2027-01-04",
+                "data_prevista": "2027-01-05",
                 "dias_uteis": 1
               }
             },
@@ -9909,8 +9909,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-06",
-                "data_prevista": "2027-01-07",
+                "data_inicio": "2027-01-05",
+                "data_prevista": "2027-01-06",
                 "dias_uteis": 2
               }
             },
@@ -9928,8 +9928,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-07",
-                "data_prevista": "2027-01-08",
+                "data_inicio": "2027-01-06",
+                "data_prevista": "2027-01-07",
                 "dias_uteis": 2
               }
             },
@@ -9947,8 +9947,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-08",
-                "data_prevista": "2027-01-12",
+                "data_inicio": "2027-01-07",
+                "data_prevista": "2027-01-11",
                 "dias_uteis": 2
               }
             },
@@ -9966,7 +9966,7 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
+                "data_inicio": "2027-01-11",
                 "data_prevista": "2027-01-13",
                 "dias_uteis": 2
               }
@@ -9986,7 +9986,7 @@
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-13",
-                "data_prevista": "2027-01-15",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 2
               }
             }
@@ -10000,13 +10000,13 @@
           "pendente": 1762,
           "pct": 0.0,
           "prazo": "2027-01-15",
-          "dias_uteis_ate_prazo": 24,
-          "meta_diaria": 74,
+          "dias_uteis_ate_prazo": 22,
+          "meta_diaria": 81,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-15",
+            "data_inicio": "2027-01-14",
             "data_prevista": "2027-01-27",
-            "dias_uteis": 8
+            "dias_uteis": 9
           },
           "municipios": [
             {
@@ -10023,8 +10023,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-15",
-                "data_prevista": "2027-01-18",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 1
               }
             },
@@ -10042,8 +10042,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-18",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 1
               }
             },
@@ -10061,8 +10061,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-19",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-18",
                 "dias_uteis": 1
               }
             },
@@ -10080,8 +10080,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-18",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 2
               }
             },
@@ -10099,8 +10099,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-22",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 2
               }
             },
@@ -10118,7 +10118,7 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-22",
+                "data_inicio": "2027-01-21",
                 "data_prevista": "2027-01-25",
                 "dias_uteis": 2
               }
@@ -10152,8 +10152,8 @@
           "pendente": 1361,
           "pct": 0.0,
           "prazo": "2027-01-29",
-          "dias_uteis_ate_prazo": 34,
-          "meta_diaria": 41,
+          "dias_uteis_ate_prazo": 32,
+          "meta_diaria": 43,
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2027-01-27",
@@ -10310,7 +10310,7 @@
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-02-03",
                 "data_prevista": "2027-02-05",
-                "dias_uteis": 2
+                "dias_uteis": 3
               }
             }
           ]
@@ -10323,8 +10323,8 @@
           "pendente": 622,
           "pct": 0.2,
           "prazo": "2027-02-05",
-          "dias_uteis_ate_prazo": 39,
-          "meta_diaria": 16,
+          "dias_uteis_ate_prazo": 37,
+          "meta_diaria": 17,
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2027-02-05",
@@ -10470,19 +10470,9 @@
     },
     {
       "nome": "Neide",
-      "feito_hoje": 175,
-      "ritmo_7d_aparado": 236.4,
+      "feito_hoje": 0,
+      "ritmo_7d_aparado": 310.6,
       "ultimos_7_dias": [
-        {
-          "data": "2026-12-09",
-          "qtd": 705,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-10",
-          "qtd": 166,
-          "fim_de_semana": false
-        },
         {
           "data": "2026-12-11",
           "qtd": 0,
@@ -10505,17 +10495,27 @@
         },
         {
           "data": "2026-12-15",
-          "qtd": 175,
+          "qtd": 331,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 381,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 0,
           "fim_de_semana": false
         }
       ],
       "regional_atual": "Sudoeste Serrana",
       "prazo_regional": "2026-12-17",
-      "dias_uteis_ate_prazo": 3,
-      "regional_total": 3782,
-      "regional_feito": 2579,
-      "regional_pendente": 1203,
-      "meta_diaria_prazo": 401,
+      "dias_uteis_ate_prazo": 1,
+      "regional_total": 3766,
+      "regional_feito": 3116,
+      "regional_pendente": 650,
+      "meta_diaria_prazo": 650,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -11281,25 +11281,25 @@
         {
           "regional": "Sudoeste Serrana",
           "concluida": false,
-          "total": 3782,
-          "feito": 2579,
-          "pendente": 1203,
-          "pct": 68.2,
+          "total": 3766,
+          "feito": 3116,
+          "pendente": 650,
+          "pct": 82.7,
           "prazo": "2026-12-17",
-          "dias_uteis_ate_prazo": 3,
-          "meta_diaria": 460,
+          "dias_uteis_ate_prazo": 1,
+          "meta_diaria": 650,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-15",
-            "data_prevista": "2026-12-22",
-            "dias_uteis": 5
+            "data_inicio": "2026-12-17",
+            "data_prevista": "2026-12-21",
+            "dias_uteis": 2
           },
           "municipios": [
             {
               "key": "AFONSO CLAUDIO",
               "municipio": "Afonso Claudio",
               "regional": "Sudoeste Serrana",
-              "status_planilha": "EM ANDAMENTO",
+              "status_planilha": "CONCLUÍDO",
               "concluido": true,
               "total": 0,
               "feito": 0,
@@ -11409,17 +11409,17 @@
               "regional": "Sudoeste Serrana",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 1993,
-              "feito": 790,
-              "pendente": 1203,
-              "pct": 39.6,
-              "hoje": 175,
+              "total": 1977,
+              "feito": 1327,
+              "pendente": 650,
+              "pct": 67.1,
+              "hoje": 0,
               "prazo": "2026-12-17",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-15",
-                "data_prevista": "2026-12-22",
-                "dias_uteis": 6
+                "data_inicio": "2026-12-17",
+                "data_prevista": "2026-12-21",
+                "dias_uteis": 3
               }
             }
           ]
@@ -11432,13 +11432,13 @@
           "pendente": 2602,
           "pct": 0.0,
           "prazo": "2027-01-05",
-          "dias_uteis_ate_prazo": 16,
-          "meta_diaria": 163,
+          "dias_uteis_ate_prazo": 14,
+          "meta_diaria": 186,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-22",
-            "data_prevista": "2027-01-07",
-            "dias_uteis": 12
+            "data_inicio": "2026-12-21",
+            "data_prevista": "2027-01-01",
+            "dias_uteis": 9
           },
           "municipios": [
             {
@@ -11455,8 +11455,27 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
+                "data_inicio": "2026-12-21",
+                "data_prevista": "2026-12-22",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "JERONIMO MONTEIRO",
+              "municipio": "Jeronimo Monteiro",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 115,
+              "feito": 0,
+              "pendente": 115,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Estimado",
                 "data_inicio": "2026-12-22",
-                "data_prevista": "2026-12-23",
+                "data_prevista": "2026-12-22",
                 "dias_uteis": 1
               }
             },
@@ -11464,7 +11483,7 @@
               "key": "SAO JOSE DO CALCADO",
               "municipio": "Sao Jose do Calcado",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
+              "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 113,
               "feito": 0,
@@ -11474,8 +11493,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
-                "data_prevista": "2026-12-23",
+                "data_inicio": "2026-12-22",
+                "data_prevista": "2026-12-22",
                 "dias_uteis": 1
               }
             },
@@ -11493,27 +11512,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-24",
-                "data_prevista": "2026-12-24",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "JERONIMO MONTEIRO",
-              "municipio": "Jeronimo Monteiro",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 115,
-              "feito": 0,
-              "pendente": 115,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
-                "data_prevista": "2026-12-24",
+                "data_inicio": "2026-12-22",
+                "data_prevista": "2026-12-23",
                 "dias_uteis": 1
               }
             },
@@ -11531,8 +11531,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-24",
-                "data_prevista": "2026-12-25",
+                "data_inicio": "2026-12-23",
+                "data_prevista": "2026-12-23",
                 "dias_uteis": 1
               }
             },
@@ -11550,8 +11550,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-25",
-                "data_prevista": "2026-12-28",
+                "data_inicio": "2026-12-23",
+                "data_prevista": "2026-12-24",
                 "dias_uteis": 1
               }
             },
@@ -11569,8 +11569,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-28",
-                "data_prevista": "2026-12-29",
+                "data_inicio": "2026-12-24",
+                "data_prevista": "2026-12-25",
                 "dias_uteis": 1
               }
             },
@@ -11588,8 +11588,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-29",
-                "data_prevista": "2026-12-30",
+                "data_inicio": "2026-12-25",
+                "data_prevista": "2026-12-25",
                 "dias_uteis": 1
               }
             },
@@ -11607,9 +11607,9 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-30",
-                "data_prevista": "2026-12-31",
-                "dias_uteis": 2
+                "data_inicio": "2026-12-25",
+                "data_prevista": "2026-12-28",
+                "dias_uteis": 1
               }
             },
             {
@@ -11626,8 +11626,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-31",
-                "data_prevista": "2027-01-01",
+                "data_inicio": "2026-12-28",
+                "data_prevista": "2026-12-29",
                 "dias_uteis": 2
               }
             },
@@ -11645,8 +11645,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-01",
-                "data_prevista": "2027-01-05",
+                "data_inicio": "2026-12-29",
+                "data_prevista": "2026-12-31",
                 "dias_uteis": 2
               }
             },
@@ -11664,8 +11664,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-05",
-                "data_prevista": "2027-01-07",
+                "data_inicio": "2026-12-31",
+                "data_prevista": "2027-01-01",
                 "dias_uteis": 2
               }
             }
@@ -11679,13 +11679,13 @@
           "pendente": 1762,
           "pct": 0.0,
           "prazo": "2027-01-15",
-          "dias_uteis_ate_prazo": 24,
-          "meta_diaria": 74,
+          "dias_uteis_ate_prazo": 22,
+          "meta_diaria": 81,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-07",
-            "data_prevista": "2027-01-19",
-            "dias_uteis": 8
+            "data_inicio": "2027-01-01",
+            "data_prevista": "2027-01-11",
+            "dias_uteis": 6
           },
           "municipios": [
             {
@@ -11702,8 +11702,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-07",
-                "data_prevista": "2027-01-08",
+                "data_inicio": "2027-01-01",
+                "data_prevista": "2027-01-04",
                 "dias_uteis": 1
               }
             },
@@ -11721,8 +11721,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-08",
-                "data_prevista": "2027-01-08",
+                "data_inicio": "2027-01-04",
+                "data_prevista": "2027-01-04",
                 "dias_uteis": 1
               }
             },
@@ -11740,8 +11740,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-08",
-                "data_prevista": "2027-01-11",
+                "data_inicio": "2027-01-04",
+                "data_prevista": "2027-01-05",
                 "dias_uteis": 1
               }
             },
@@ -11759,8 +11759,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-11",
-                "data_prevista": "2027-01-12",
+                "data_inicio": "2027-01-05",
+                "data_prevista": "2027-01-05",
                 "dias_uteis": 1
               }
             },
@@ -11778,8 +11778,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-05",
+                "data_prevista": "2027-01-07",
                 "dias_uteis": 2
               }
             },
@@ -11797,8 +11797,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-15",
+                "data_inicio": "2027-01-07",
+                "data_prevista": "2027-01-08",
                 "dias_uteis": 2
               }
             },
@@ -11816,8 +11816,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-15",
-                "data_prevista": "2027-01-19",
+                "data_inicio": "2027-01-08",
+                "data_prevista": "2027-01-11",
                 "dias_uteis": 2
               }
             }
@@ -11831,13 +11831,13 @@
           "pendente": 1360,
           "pct": 0.0,
           "prazo": "2027-01-29",
-          "dias_uteis_ate_prazo": 34,
-          "meta_diaria": 40,
+          "dias_uteis_ate_prazo": 32,
+          "meta_diaria": 43,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-19",
-            "data_prevista": "2027-01-27",
-            "dias_uteis": 6
+            "data_inicio": "2027-01-11",
+            "data_prevista": "2027-01-18",
+            "dias_uteis": 5
           },
           "municipios": [
             {
@@ -11854,8 +11854,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
             },
@@ -11873,8 +11873,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-11",
+                "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
             },
@@ -11892,8 +11892,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
             },
@@ -11911,8 +11911,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-13",
                 "dias_uteis": 1
               }
             },
@@ -11930,8 +11930,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-22",
+                "data_inicio": "2027-01-13",
+                "data_prevista": "2027-01-13",
                 "dias_uteis": 1
               }
             },
@@ -11949,8 +11949,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-25",
-                "data_prevista": "2027-01-25",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 1
               }
             },
@@ -11968,8 +11968,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-22",
-                "data_prevista": "2027-01-25",
+                "data_inicio": "2027-01-13",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 1
               }
             },
@@ -11987,8 +11987,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-25",
-                "data_prevista": "2027-01-27",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-18",
                 "dias_uteis": 2
               }
             }
@@ -12002,13 +12002,13 @@
           "pendente": 618,
           "pct": 0.2,
           "prazo": "2027-02-05",
-          "dias_uteis_ate_prazo": 39,
-          "meta_diaria": 16,
+          "dias_uteis_ate_prazo": 37,
+          "meta_diaria": 17,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-27",
-            "data_prevista": "2027-02-01",
-            "dias_uteis": 3
+            "data_inicio": "2027-01-18",
+            "data_prevista": "2027-01-20",
+            "dias_uteis": 2
           },
           "municipios": [
             {
@@ -12043,8 +12043,8 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-28",
-                "data_prevista": "2027-01-28",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 1
               }
             },
@@ -12062,46 +12062,8 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-28",
-                "data_prevista": "2027-01-28",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "VILA VELHA",
-              "municipio": "Vila Velha",
-              "regional": "Metropolitana",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 33,
-              "feito": 0,
-              "pendente": 33,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-02-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-27",
-                "data_prevista": "2027-01-28",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "FUNDAO",
-              "municipio": "Fundao",
-              "regional": "Metropolitana",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 115,
-              "feito": 0,
-              "pendente": 115,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-02-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-29",
-                "data_prevista": "2027-01-29",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 1
               }
             },
@@ -12119,8 +12081,46 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-28",
-                "data_prevista": "2027-01-29",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-19",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "VILA VELHA",
+              "municipio": "Vila Velha",
+              "regional": "Metropolitana",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 33,
+              "feito": 0,
+              "pendente": 33,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-02-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-18",
+                "data_prevista": "2027-01-19",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "FUNDAO",
+              "municipio": "Fundao",
+              "regional": "Metropolitana",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 115,
+              "feito": 0,
+              "pendente": 115,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-02-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -12138,8 +12138,8 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-29",
-                "data_prevista": "2027-02-01",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             }
@@ -12149,19 +12149,9 @@
     },
     {
       "nome": "Helder",
-      "feito_hoje": 313,
-      "ritmo_7d_aparado": 216.6,
+      "feito_hoje": 191,
+      "ritmo_7d_aparado": 253.8,
       "ultimos_7_dias": [
-        {
-          "data": "2026-12-09",
-          "qtd": 332,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-10",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
         {
           "data": "2026-12-11",
           "qtd": 130,
@@ -12186,15 +12176,25 @@
           "data": "2026-12-15",
           "qtd": 313,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 324,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 191,
+          "fim_de_semana": false
         }
       ],
-      "regional_atual": "Sudoeste Serrana",
-      "prazo_regional": "2026-12-17",
-      "dias_uteis_ate_prazo": 3,
-      "regional_total": 1977,
-      "regional_feito": 1481,
-      "regional_pendente": 496,
-      "meta_diaria_prazo": 166,
+      "regional_atual": "Caparaó",
+      "prazo_regional": "2027-01-05",
+      "dias_uteis_ate_prazo": 14,
+      "regional_total": 2578,
+      "regional_feito": 32,
+      "regional_pendente": 2546,
+      "meta_diaria_prazo": 182,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -12959,21 +12959,39 @@
         },
         {
           "regional": "Sudoeste Serrana",
-          "concluida": false,
-          "total": 1977,
-          "feito": 1481,
-          "pendente": 496,
-          "pct": 74.9,
+          "concluida": true,
+          "total": 1964,
+          "feito": 1964,
+          "pendente": 0,
+          "pct": 100.0,
           "prazo": "2026-12-17",
-          "dias_uteis_ate_prazo": 3,
-          "meta_diaria": 270,
+          "dias_uteis_ate_prazo": 1,
+          "meta_diaria": 0,
           "previsao": {
-            "status_previsao": "Estimado",
-            "data_inicio": "2026-12-15",
-            "data_prevista": "2026-12-18",
-            "dias_uteis": 3
+            "status_previsao": "Concluído",
+            "data_inicio": null,
+            "data_prevista": null,
+            "dias_uteis": 0
           },
           "municipios": [
+            {
+              "key": "AFONSO CLAUDIO",
+              "municipio": "Afonso Claudio",
+              "regional": "Sudoeste Serrana",
+              "status_planilha": "CONCLUÍDO",
+              "concluido": true,
+              "total": 1964,
+              "feito": 1964,
+              "pendente": 0,
+              "pct": 100.0,
+              "hoje": 159,
+              "prazo": "2026-12-17",
+              "previsao": {
+                "status_previsao": "Concluído",
+                "data_prevista": null,
+                "dias_uteis": 0
+              }
+            },
             {
               "key": "BREJETUBA",
               "municipio": "Brejetuba",
@@ -13081,25 +13099,6 @@
                 "data_prevista": null,
                 "dias_uteis": 0
               }
-            },
-            {
-              "key": "AFONSO CLAUDIO",
-              "municipio": "Afonso Claudio",
-              "regional": "Sudoeste Serrana",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 1977,
-              "feito": 1481,
-              "pendente": 496,
-              "pct": 74.9,
-              "hoje": 313,
-              "prazo": "2026-12-17",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-15",
-                "data_prevista": "2026-12-18",
-                "dias_uteis": 3
-              }
             }
           ]
         },
@@ -13107,35 +13106,35 @@
           "regional": "Caparaó",
           "concluida": false,
           "total": 2578,
-          "feito": 0,
-          "pendente": 2578,
-          "pct": 0.0,
+          "feito": 32,
+          "pendente": 2546,
+          "pct": 1.2,
           "prazo": "2027-01-05",
-          "dias_uteis_ate_prazo": 16,
-          "meta_diaria": 162,
+          "dias_uteis_ate_prazo": 14,
+          "meta_diaria": 185,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-18",
-            "data_prevista": "2027-01-05",
-            "dias_uteis": 12
+            "data_inicio": "2026-12-17",
+            "data_prevista": "2026-12-31",
+            "dias_uteis": 10
           },
           "municipios": [
             {
-              "key": "BOM JESUS DO NORTE",
-              "municipio": "Bom Jesus do Norte",
+              "key": "JERONIMO MONTEIRO",
+              "municipio": "Jeronimo Monteiro",
               "regional": "Caparaó",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 32,
+              "total": 115,
               "feito": 0,
-              "pendente": 32,
+              "pendente": 115,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-18",
-                "data_prevista": "2026-12-21",
+                "data_prevista": "2026-12-18",
                 "dias_uteis": 1
               }
             },
@@ -13143,7 +13142,7 @@
               "key": "SAO JOSE DO CALCADO",
               "municipio": "Sao Jose do Calcado",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
+              "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 113,
               "feito": 0,
@@ -13153,9 +13152,27 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-21",
-                "data_prevista": "2026-12-21",
+                "data_inicio": "2026-12-17",
+                "data_prevista": "2026-12-18",
                 "dias_uteis": 1
+              }
+            },
+            {
+              "key": "BOM JESUS DO NORTE",
+              "municipio": "Bom Jesus do Norte",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 32,
+              "feito": 32,
+              "pendente": 0,
+              "pct": 100.0,
+              "hoje": 32,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Concluído",
+                "data_prevista": null,
+                "dias_uteis": 0
               }
             },
             {
@@ -13172,27 +13189,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-22",
-                "data_prevista": "2026-12-22",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "JERONIMO MONTEIRO",
-              "municipio": "Jeronimo Monteiro",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 115,
-              "feito": 0,
-              "pendente": 115,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-21",
-                "data_prevista": "2026-12-22",
+                "data_inicio": "2026-12-18",
+                "data_prevista": "2026-12-21",
                 "dias_uteis": 1
               }
             },
@@ -13210,8 +13208,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-22",
-                "data_prevista": "2026-12-23",
+                "data_inicio": "2026-12-21",
+                "data_prevista": "2026-12-21",
                 "dias_uteis": 1
               }
             },
@@ -13229,8 +13227,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
-                "data_prevista": "2026-12-24",
+                "data_inicio": "2026-12-21",
+                "data_prevista": "2026-12-22",
                 "dias_uteis": 1
               }
             },
@@ -13248,8 +13246,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-24",
-                "data_prevista": "2026-12-25",
+                "data_inicio": "2026-12-22",
+                "data_prevista": "2026-12-23",
                 "dias_uteis": 1
               }
             },
@@ -13267,9 +13265,9 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-25",
-                "data_prevista": "2026-12-28",
-                "dias_uteis": 2
+                "data_inicio": "2026-12-23",
+                "data_prevista": "2026-12-24",
+                "dias_uteis": 1
               }
             },
             {
@@ -13286,8 +13284,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-28",
-                "data_prevista": "2026-12-29",
+                "data_inicio": "2026-12-24",
+                "data_prevista": "2026-12-25",
                 "dias_uteis": 2
               }
             },
@@ -13305,8 +13303,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-29",
-                "data_prevista": "2026-12-31",
+                "data_inicio": "2026-12-25",
+                "data_prevista": "2026-12-28",
                 "dias_uteis": 2
               }
             },
@@ -13324,8 +13322,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-31",
-                "data_prevista": "2027-01-04",
+                "data_inicio": "2026-12-28",
+                "data_prevista": "2026-12-30",
                 "dias_uteis": 2
               }
             },
@@ -13343,8 +13341,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-04",
-                "data_prevista": "2027-01-05",
+                "data_inicio": "2026-12-30",
+                "data_prevista": "2026-12-31",
                 "dias_uteis": 2
               }
             }
@@ -13358,13 +13356,13 @@
           "pendente": 1755,
           "pct": 0.0,
           "prazo": "2027-01-15",
-          "dias_uteis_ate_prazo": 24,
-          "meta_diaria": 74,
+          "dias_uteis_ate_prazo": 22,
+          "meta_diaria": 80,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-05",
-            "data_prevista": "2027-01-18",
-            "dias_uteis": 9
+            "data_inicio": "2026-12-31",
+            "data_prevista": "2027-01-11",
+            "dias_uteis": 7
           },
           "municipios": [
             {
@@ -13381,8 +13379,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-05",
-                "data_prevista": "2027-01-06",
+                "data_inicio": "2026-12-31",
+                "data_prevista": "2027-01-01",
                 "dias_uteis": 1
               }
             },
@@ -13400,8 +13398,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-06",
-                "data_prevista": "2027-01-06",
+                "data_inicio": "2027-01-01",
+                "data_prevista": "2027-01-01",
                 "dias_uteis": 1
               }
             },
@@ -13419,8 +13417,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-06",
-                "data_prevista": "2027-01-07",
+                "data_inicio": "2027-01-01",
+                "data_prevista": "2027-01-04",
                 "dias_uteis": 1
               }
             },
@@ -13438,9 +13436,9 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-07",
-                "data_prevista": "2027-01-08",
-                "dias_uteis": 2
+                "data_inicio": "2027-01-04",
+                "data_prevista": "2027-01-05",
+                "dias_uteis": 1
               }
             },
             {
@@ -13457,8 +13455,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-08",
-                "data_prevista": "2027-01-12",
+                "data_inicio": "2027-01-05",
+                "data_prevista": "2027-01-06",
                 "dias_uteis": 2
               }
             },
@@ -13476,8 +13474,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-06",
+                "data_prevista": "2027-01-08",
                 "dias_uteis": 2
               }
             },
@@ -13495,8 +13493,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-18",
+                "data_inicio": "2027-01-08",
+                "data_prevista": "2027-01-11",
                 "dias_uteis": 2
               }
             }
@@ -13510,13 +13508,13 @@
           "pendente": 1355,
           "pct": 0.0,
           "prazo": "2027-01-29",
-          "dias_uteis_ate_prazo": 34,
-          "meta_diaria": 40,
+          "dias_uteis_ate_prazo": 32,
+          "meta_diaria": 43,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-18",
-            "data_prevista": "2027-01-27",
-            "dias_uteis": 7
+            "data_inicio": "2027-01-11",
+            "data_prevista": "2027-01-19",
+            "dias_uteis": 6
           },
           "municipios": [
             {
@@ -13533,8 +13531,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-19",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
             },
@@ -13552,27 +13550,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-19",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "ANCHIETA",
-              "municipio": "Anchieta",
-              "regional": "Litoral Sul",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 143,
-              "feito": 0,
-              "pendente": 143,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-29",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-11",
+                "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
             },
@@ -13590,8 +13569,27 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-12",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "ANCHIETA",
+              "municipio": "Anchieta",
+              "regional": "Litoral Sul",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 143,
+              "feito": 0,
+              "pendente": 143,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-29",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-13",
                 "dias_uteis": 1
               }
             },
@@ -13609,8 +13607,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-01-13",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 1
               }
             },
@@ -13628,8 +13626,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-22",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 1
               }
             },
@@ -13647,8 +13645,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-22",
-                "data_prevista": "2027-01-25",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 1
               }
             },
@@ -13666,9 +13664,9 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-25",
-                "data_prevista": "2027-01-27",
-                "dias_uteis": 3
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-19",
+                "dias_uteis": 2
               }
             }
           ]
@@ -13681,12 +13679,12 @@
           "pendente": 618,
           "pct": 0.0,
           "prazo": "2027-02-05",
-          "dias_uteis_ate_prazo": 39,
-          "meta_diaria": 16,
+          "dias_uteis_ate_prazo": 37,
+          "meta_diaria": 17,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-27",
-            "data_prevista": "2027-02-01",
+            "data_inicio": "2027-01-19",
+            "data_prevista": "2027-01-22",
             "dias_uteis": 3
           },
           "municipios": [
@@ -13722,8 +13720,8 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-28",
-                "data_prevista": "2027-01-28",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -13741,8 +13739,8 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-28",
-                "data_prevista": "2027-01-28",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -13760,8 +13758,8 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-27",
-                "data_prevista": "2027-01-28",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -13779,8 +13777,8 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-29",
-                "data_prevista": "2027-01-29",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 1
               }
             },
@@ -13798,8 +13796,8 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-28",
-                "data_prevista": "2027-01-29",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 1
               }
             },
@@ -13817,8 +13815,8 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-29",
-                "data_prevista": "2027-02-01",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             }
@@ -13828,19 +13826,9 @@
     },
     {
       "nome": "Márcia",
-      "feito_hoje": 457,
-      "ritmo_7d_aparado": 241.2,
+      "feito_hoje": 113,
+      "ritmo_7d_aparado": 204.6,
       "ultimos_7_dias": [
-        {
-          "data": "2026-12-09",
-          "qtd": 282,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-10",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
         {
           "data": "2026-12-11",
           "qtd": 20,
@@ -13863,17 +13851,27 @@
         },
         {
           "data": "2026-12-15",
-          "qtd": 457,
+          "qtd": 468,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 196,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 113,
           "fim_de_semana": false
         }
       ],
       "regional_atual": "Caparaó",
       "prazo_regional": "2027-01-05",
-      "dias_uteis_ate_prazo": 16,
+      "dias_uteis_ate_prazo": 14,
       "regional_total": 2586,
-      "regional_feito": 10,
-      "regional_pendente": 2576,
-      "meta_diaria_prazo": 161,
+      "regional_feito": 329,
+      "regional_pendente": 2257,
+      "meta_diaria_prazo": 162,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -14644,7 +14642,7 @@
           "pendente": 0,
           "pct": 100.0,
           "prazo": "2026-12-17",
-          "dias_uteis_ate_prazo": 3,
+          "dias_uteis_ate_prazo": 1,
           "meta_diaria": 0,
           "previsao": {
             "status_previsao": "Concluído",
@@ -14657,13 +14655,13 @@
               "key": "AFONSO CLAUDIO",
               "municipio": "Afonso Claudio",
               "regional": "Sudoeste Serrana",
-              "status_planilha": "EM ANDAMENTO",
+              "status_planilha": "CONCLUÍDO",
               "concluido": true,
               "total": 1922,
               "feito": 1922,
               "pendente": 0,
               "pct": 100.0,
-              "hoje": 447,
+              "hoje": 1,
               "prazo": "2026-12-17",
               "previsao": {
                 "status_previsao": "Concluído",
@@ -14785,16 +14783,16 @@
           "regional": "Caparaó",
           "concluida": false,
           "total": 2586,
-          "feito": 10,
-          "pendente": 2576,
-          "pct": 0.4,
+          "feito": 329,
+          "pendente": 2257,
+          "pct": 12.7,
           "prazo": "2027-01-05",
-          "dias_uteis_ate_prazo": 16,
-          "meta_diaria": 162,
+          "dias_uteis_ate_prazo": 14,
+          "meta_diaria": 170,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-15",
-            "data_prevista": "2026-12-30",
+            "data_inicio": "2026-12-17",
+            "data_prevista": "2027-01-01",
             "dias_uteis": 11
           },
           "municipios": [
@@ -14803,37 +14801,53 @@
               "municipio": "Bom Jesus do Norte",
               "regional": "Caparaó",
               "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
+              "concluido": true,
               "total": 32,
-              "feito": 10,
-              "pendente": 22,
-              "pct": 31.2,
-              "hoje": 10,
+              "feito": 32,
+              "pendente": 0,
+              "pct": 100.0,
+              "hoje": 0,
               "prazo": "2027-01-05",
               "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-15",
-                "data_prevista": "2026-12-16",
-                "dias_uteis": 1
+                "status_previsao": "Concluído",
+                "data_prevista": null,
+                "dias_uteis": 0
+              }
+            },
+            {
+              "key": "JERONIMO MONTEIRO",
+              "municipio": "Jeronimo Monteiro",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": true,
+              "total": 116,
+              "feito": 116,
+              "pendente": 0,
+              "pct": 100.0,
+              "hoje": 43,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Concluído",
+                "data_prevista": null,
+                "dias_uteis": 0
               }
             },
             {
               "key": "SAO JOSE DO CALCADO",
               "municipio": "Sao Jose do Calcado",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": true,
               "total": 112,
-              "feito": 0,
-              "pendente": 112,
-              "pct": 0.0,
+              "feito": 112,
+              "pendente": 0,
+              "pct": 100.0,
               "hoje": 0,
               "prazo": "2027-01-05",
               "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-16",
-                "data_prevista": "2026-12-16",
-                "dias_uteis": 1
+                "status_previsao": "Concluído",
+                "data_prevista": null,
+                "dias_uteis": 0
               }
             },
             {
@@ -14843,33 +14857,14 @@
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
               "total": 136,
-              "feito": 0,
-              "pendente": 136,
-              "pct": 0.0,
-              "hoje": 0,
+              "feito": 69,
+              "pendente": 67,
+              "pct": 50.7,
+              "hoje": 69,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-17",
-                "data_prevista": "2026-12-17",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "JERONIMO MONTEIRO",
-              "municipio": "Jeronimo Monteiro",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 116,
-              "feito": 0,
-              "pendente": 116,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-16",
                 "data_prevista": "2026-12-17",
                 "dias_uteis": 1
               }
@@ -14909,7 +14904,7 @@
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-18",
                 "data_prevista": "2026-12-21",
-                "dias_uteis": 1
+                "dias_uteis": 2
               }
             },
             {
@@ -14927,8 +14922,8 @@
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-21",
-                "data_prevista": "2026-12-21",
-                "dias_uteis": 1
+                "data_prevista": "2026-12-22",
+                "dias_uteis": 2
               }
             },
             {
@@ -14945,9 +14940,9 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-21",
-                "data_prevista": "2026-12-22",
-                "dias_uteis": 1
+                "data_inicio": "2026-12-22",
+                "data_prevista": "2026-12-23",
+                "dias_uteis": 2
               }
             },
             {
@@ -14964,8 +14959,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-22",
-                "data_prevista": "2026-12-24",
+                "data_inicio": "2026-12-23",
+                "data_prevista": "2026-12-25",
                 "dias_uteis": 2
               }
             },
@@ -14983,8 +14978,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-24",
-                "data_prevista": "2026-12-25",
+                "data_inicio": "2026-12-25",
+                "data_prevista": "2026-12-28",
                 "dias_uteis": 2
               }
             },
@@ -15002,8 +14997,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-25",
-                "data_prevista": "2026-12-29",
+                "data_inicio": "2026-12-28",
+                "data_prevista": "2026-12-30",
                 "dias_uteis": 2
               }
             },
@@ -15021,8 +15016,8 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-29",
-                "data_prevista": "2026-12-30",
+                "data_inicio": "2026-12-30",
+                "data_prevista": "2027-01-01",
                 "dias_uteis": 2
               }
             }
@@ -15036,13 +15031,13 @@
           "pendente": 1759,
           "pct": 0.0,
           "prazo": "2027-01-15",
-          "dias_uteis_ate_prazo": 24,
-          "meta_diaria": 74,
+          "dias_uteis_ate_prazo": 22,
+          "meta_diaria": 80,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-30",
-            "data_prevista": "2027-01-11",
-            "dias_uteis": 8
+            "data_inicio": "2027-01-01",
+            "data_prevista": "2027-01-14",
+            "dias_uteis": 9
           },
           "municipios": [
             {
@@ -15059,8 +15054,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-30",
-                "data_prevista": "2026-12-31",
+                "data_inicio": "2027-01-01",
+                "data_prevista": "2027-01-04",
                 "dias_uteis": 1
               }
             },
@@ -15078,8 +15073,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-31",
-                "data_prevista": "2026-12-31",
+                "data_inicio": "2027-01-04",
+                "data_prevista": "2027-01-05",
                 "dias_uteis": 1
               }
             },
@@ -15097,8 +15092,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-31",
-                "data_prevista": "2027-01-01",
+                "data_inicio": "2027-01-05",
+                "data_prevista": "2027-01-05",
                 "dias_uteis": 1
               }
             },
@@ -15116,9 +15111,9 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-01",
-                "data_prevista": "2027-01-04",
-                "dias_uteis": 1
+                "data_inicio": "2027-01-05",
+                "data_prevista": "2027-01-06",
+                "dias_uteis": 2
               }
             },
             {
@@ -15135,8 +15130,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-04",
-                "data_prevista": "2027-01-05",
+                "data_inicio": "2027-01-06",
+                "data_prevista": "2027-01-08",
                 "dias_uteis": 2
               }
             },
@@ -15154,8 +15149,8 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-05",
-                "data_prevista": "2027-01-07",
+                "data_inicio": "2027-01-08",
+                "data_prevista": "2027-01-12",
                 "dias_uteis": 2
               }
             },
@@ -15173,9 +15168,9 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-07",
-                "data_prevista": "2027-01-11",
-                "dias_uteis": 2
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-14",
+                "dias_uteis": 3
               }
             }
           ]
@@ -15188,13 +15183,13 @@
           "pendente": 1364,
           "pct": 0.0,
           "prazo": "2027-01-29",
-          "dias_uteis_ate_prazo": 34,
-          "meta_diaria": 41,
+          "dias_uteis_ate_prazo": 32,
+          "meta_diaria": 43,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-11",
-            "data_prevista": "2027-01-19",
-            "dias_uteis": 6
+            "data_inicio": "2027-01-14",
+            "data_prevista": "2027-01-25",
+            "dias_uteis": 7
           },
           "municipios": [
             {
@@ -15211,8 +15206,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-12",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 1
               }
             },
@@ -15230,27 +15225,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-11",
-                "data_prevista": "2027-01-12",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "RIO NOVO DO SUL",
-              "municipio": "Rio Novo do Sul",
-              "regional": "Litoral Sul",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 132,
-              "feito": 0,
-              "pendente": 132,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-29",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-12",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 1
               }
             },
@@ -15268,8 +15244,27 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-13",
+                "data_inicio": "2027-01-18",
+                "data_prevista": "2027-01-18",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "RIO NOVO DO SUL",
+              "municipio": "Rio Novo do Sul",
+              "regional": "Litoral Sul",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 132,
+              "feito": 0,
+              "pendente": 132,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-29",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-18",
                 "dias_uteis": 1
               }
             },
@@ -15287,8 +15282,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-13",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-18",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 1
               }
             },
@@ -15306,8 +15301,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -15325,8 +15320,8 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-15",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 1
               }
             },
@@ -15344,9 +15339,9 @@
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-15",
-                "data_prevista": "2027-01-19",
-                "dias_uteis": 2
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-25",
+                "dias_uteis": 3
               }
             }
           ]
@@ -15359,13 +15354,13 @@
           "pendente": 627,
           "pct": 0.0,
           "prazo": "2027-02-05",
-          "dias_uteis_ate_prazo": 39,
+          "dias_uteis_ate_prazo": 37,
           "meta_diaria": 17,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-19",
-            "data_prevista": "2027-01-22",
-            "dias_uteis": 3
+            "data_inicio": "2027-01-25",
+            "data_prevista": "2027-01-29",
+            "dias_uteis": 4
           },
           "municipios": [
             {
@@ -15400,27 +15395,8 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-20",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "SERRA",
-              "municipio": "Serra",
-              "regional": "Metropolitana",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 94,
-              "feito": 0,
-              "pendente": 94,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-02-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-26",
+                "data_prevista": "2027-01-26",
                 "dias_uteis": 1
               }
             },
@@ -15438,27 +15414,27 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-25",
+                "data_prevista": "2027-01-26",
                 "dias_uteis": 1
               }
             },
             {
-              "key": "FUNDAO",
-              "municipio": "Fundao",
+              "key": "SERRA",
+              "municipio": "Serra",
               "regional": "Metropolitana",
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
-              "total": 117,
+              "total": 94,
               "feito": 0,
-              "pendente": 117,
+              "pendente": 94,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-01-26",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -15476,8 +15452,27 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-27",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "FUNDAO",
+              "municipio": "Fundao",
+              "regional": "Metropolitana",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 117,
+              "feito": 0,
+              "pendente": 117,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-02-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-28",
                 "dias_uteis": 1
               }
             },
@@ -15495,8 +15490,8 @@
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-22",
+                "data_inicio": "2027-01-28",
+                "data_prevista": "2027-01-29",
                 "dias_uteis": 1
               }
             }
@@ -15506,19 +15501,9 @@
     },
     {
       "nome": "Bete",
-      "feito_hoje": 503,
-      "ritmo_7d_aparado": 243.7,
+      "feito_hoje": 137,
+      "ritmo_7d_aparado": 235.2,
       "ultimos_7_dias": [
-        {
-          "data": "2026-12-09",
-          "qtd": 65,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-10",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
         {
           "data": "2026-12-11",
           "qtd": 0,
@@ -15541,17 +15526,27 @@
         },
         {
           "data": "2026-12-15",
-          "qtd": 503,
+          "qtd": 502,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 309,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 137,
           "fim_de_semana": false
         }
       ],
       "regional_atual": "Sudoeste Serrana",
       "prazo_regional": "2026-12-17",
-      "dias_uteis_ate_prazo": 3,
+      "dias_uteis_ate_prazo": 1,
       "regional_total": 1751,
-      "regional_feito": 1299,
-      "regional_pendente": 452,
-      "meta_diaria_prazo": 151,
+      "regional_feito": 1743,
+      "regional_pendente": 8,
+      "meta_diaria_prazo": 8,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -16318,24 +16313,24 @@
           "regional": "Sudoeste Serrana",
           "concluida": false,
           "total": 1751,
-          "feito": 1299,
-          "pendente": 452,
-          "pct": 74.2,
+          "feito": 1743,
+          "pendente": 8,
+          "pct": 99.5,
           "prazo": "2026-12-17",
-          "dias_uteis_ate_prazo": 3,
-          "meta_diaria": 319,
+          "dias_uteis_ate_prazo": 1,
+          "meta_diaria": 145,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-15",
+            "data_inicio": "2026-12-17",
             "data_prevista": "2026-12-17",
-            "dias_uteis": 2
+            "dias_uteis": 0
           },
           "municipios": [
             {
               "key": "AFONSO CLAUDIO",
               "municipio": "Afonso Claudio",
               "regional": "Sudoeste Serrana",
-              "status_planilha": "EM ANDAMENTO",
+              "status_planilha": "CONCLUÍDO",
               "concluido": true,
               "total": 0,
               "feito": 0,
@@ -16446,16 +16441,16 @@
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 1751,
-              "feito": 1299,
-              "pendente": 452,
-              "pct": 74.2,
-              "hoje": 503,
+              "feito": 1743,
+              "pendente": 8,
+              "pct": 99.5,
+              "hoje": 137,
               "prazo": "2026-12-17",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-15",
+                "data_inicio": "2026-12-17",
                 "data_prevista": "2026-12-17",
-                "dias_uteis": 2
+                "dias_uteis": 1
               }
             }
           ]
@@ -16468,8 +16463,8 @@
           "pendente": 2580,
           "pct": 0.0,
           "prazo": "2027-01-05",
-          "dias_uteis_ate_prazo": 16,
-          "meta_diaria": 162,
+          "dias_uteis_ate_prazo": 14,
+          "meta_diaria": 185,
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2026-12-17",
@@ -16492,6 +16487,25 @@
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-17",
+                "data_prevista": "2026-12-17",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "JERONIMO MONTEIRO",
+              "municipio": "Jeronimo Monteiro",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 116,
+              "feito": 0,
+              "pendente": 116,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2026-12-18",
                 "data_prevista": "2026-12-18",
                 "dias_uteis": 1
               }
@@ -16500,7 +16514,7 @@
               "key": "SAO JOSE DO CALCADO",
               "municipio": "Sao Jose do Calcado",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
+              "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 113,
               "feito": 0,
@@ -16510,7 +16524,7 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-18",
+                "data_inicio": "2026-12-17",
                 "data_prevista": "2026-12-18",
                 "dias_uteis": 1
               }
@@ -16524,25 +16538,6 @@
               "total": 134,
               "feito": 0,
               "pendente": 134,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-21",
-                "data_prevista": "2026-12-21",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "JERONIMO MONTEIRO",
-              "municipio": "Jeronimo Monteiro",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 116,
-              "feito": 0,
-              "pendente": 116,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-05",
@@ -16568,6 +16563,25 @@
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-21",
+                "data_prevista": "2026-12-21",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "IBITIRAMA",
+              "municipio": "Ibitirama",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 205,
+              "feito": 0,
+              "pendente": 205,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2026-12-21",
                 "data_prevista": "2026-12-22",
                 "dias_uteis": 1
               }
@@ -16581,25 +16595,6 @@
               "total": 211,
               "feito": 0,
               "pendente": 211,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
-                "data_prevista": "2026-12-23",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "IBITIRAMA",
-              "municipio": "Ibitirama",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 205,
-              "feito": 0,
-              "pendente": 205,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-05",
@@ -16644,7 +16639,7 @@
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-24",
-                "data_prevista": "2026-12-28",
+                "data_prevista": "2026-12-25",
                 "dias_uteis": 2
               }
             },
@@ -16662,7 +16657,7 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-28",
+                "data_inicio": "2026-12-25",
                 "data_prevista": "2026-12-29",
                 "dias_uteis": 2
               }
@@ -16715,8 +16710,8 @@
           "pendente": 1763,
           "pct": 0.0,
           "prazo": "2027-01-15",
-          "dias_uteis_ate_prazo": 24,
-          "meta_diaria": 74,
+          "dias_uteis_ate_prazo": 22,
+          "meta_diaria": 81,
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2027-01-01",
@@ -16815,7 +16810,7 @@
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-06",
-                "data_prevista": "2027-01-07",
+                "data_prevista": "2027-01-08",
                 "dias_uteis": 2
               }
             },
@@ -16833,7 +16828,7 @@
               "prazo": "2027-01-15",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-07",
+                "data_inicio": "2027-01-08",
                 "data_prevista": "2027-01-11",
                 "dias_uteis": 2
               }
@@ -16867,8 +16862,8 @@
           "pendente": 1358,
           "pct": 0.0,
           "prazo": "2027-01-29",
-          "dias_uteis_ate_prazo": 34,
-          "meta_diaria": 40,
+          "dias_uteis_ate_prazo": 32,
+          "meta_diaria": 43,
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2027-01-13",
@@ -16915,25 +16910,6 @@
               }
             },
             {
-              "key": "RIO NOVO DO SUL",
-              "municipio": "Rio Novo do Sul",
-              "regional": "Litoral Sul",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 130,
-              "feito": 0,
-              "pendente": 130,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-29",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-14",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "ANCHIETA",
               "municipio": "Anchieta",
               "regional": "Litoral Sul",
@@ -16942,6 +16918,25 @@
               "total": 142,
               "feito": 0,
               "pendente": 142,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-29",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-15",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "RIO NOVO DO SUL",
+              "municipio": "Rio Novo do Sul",
+              "regional": "Litoral Sul",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 130,
+              "feito": 0,
+              "pendente": 130,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-29",
@@ -16972,25 +16967,6 @@
               }
             },
             {
-              "key": "PRESIDENTE KENNEDY",
-              "municipio": "Presidente Kennedy",
-              "regional": "Litoral Sul",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 175,
-              "feito": 0,
-              "pendente": 175,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-29",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-18",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "ICONHA",
               "municipio": "Iconha",
               "regional": "Litoral Sul",
@@ -16999,6 +16975,25 @@
               "total": 200,
               "feito": 0,
               "pendente": 200,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-29",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-19",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "PRESIDENTE KENNEDY",
+              "municipio": "Presidente Kennedy",
+              "regional": "Litoral Sul",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 175,
+              "feito": 0,
+              "pendente": 175,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-29",
@@ -17038,8 +17033,8 @@
           "pendente": 622,
           "pct": 0.0,
           "prazo": "2027-02-05",
-          "dias_uteis_ate_prazo": 39,
-          "meta_diaria": 16,
+          "dias_uteis_ate_prazo": 37,
+          "meta_diaria": 17,
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2027-01-21",
