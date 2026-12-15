@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rotas Rurais ES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">ES</div>
+        <span class="brand-title">Rotas Rurais</span>
+      </div>
+
+      <nav class="nav-tabs" role="tablist">
+        <button class="nav-btn active" data-tab="geral">Visão Geral</button>
+        <button class="nav-btn" data-tab="individual">Individual</button>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="updated-tag" id="meta-updated">Carregando...</div>
+        <button id="btn-theme" class="theme-btn" title="Alternar modo escuro" aria-label="Alternar modo escuro">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- ==================== VISÃO GERAL ==================== -->
+    <section id="tab-geral" class="view active">
+      <div class="kpi-row kpi-row-geral" id="kpi-grid"></div>
+
+      <div class="split-main">
+        <div class="panel map-panel">
+          <div class="panel-head">
+            <h2>Espírito Santo</h2>
+          </div>
+          <div id="map-es"></div>
+          <div class="legend-row">
+            <span><i style="background:#005b96"></i>Entregue</span>
+            <span><i style="background:#38bdf8"></i>Próxima Entrega</span>
+            <span><i style="background:#f59e0b"></i>Em Andamento</span>
+            <span><i style="background:#e2e8f0"></i>Não Iniciado</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head wrap">
+            <h2>Avanço por Regional</h2>
+            <div class="head-stat" id="head-enderecos"></div>
+          </div>
+          <div class="chart-box chart-reg"><canvas id="chart-regionais"></canvas></div>
+        </div>
+      </div>
+
+      <div class="panel mt-24">
+        <div class="panel-head">
+          <h2>Evolução</h2>
+          <div class="toggle-group" id="evol-mode">
+            <button class="toggle-btn active" data-mode="acum">Acumulado</button>
+            <button class="toggle-btn" data-mode="recente">Recente</button>
+          </div>
+        </div>
+        <div class="chart-box chart-evol"><canvas id="chart-evolucao"></canvas></div>
+      </div>
+
+      <div class="panel mt-24">
+        <div class="panel-head wrap">
+          <div class="drill-head">
+            <button id="btn-back-geral" class="btn-back hidden">← Voltar</button>
+            <h2 id="title-prev-geral">Previsão de Encerramento</h2>
+          </div>
+          <div class="head-stat" id="head-municipios"></div>
+        </div>
+        <div class="table-scroll">
+          <table class="clean-table">
+            <thead id="thead-previsao-geral"></thead>
+            <tbody id="tbody-previsao-geral"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INDIVIDUAL ==================== -->
+    <section id="tab-individual" class="view">
+      <!-- Tela inicial limpa com botões para seleção -->
+      <div id="ind-gate" class="gate-card">
+        <h2>Selecione seu nome</h2>
+        <div class="gate-buttons" id="ind-gate-buttons"></div>
+      </div>
+
+      <!-- Painel individual após seleção -->
+      <div id="ind-content" class="hidden">
+        <div class="ind-topbar">
+          <div class="ind-left">
+            <h2 id="ind-name">-</h2>
+            <button id="btn-trocar-nome" class="btn-ghost">Trocar</button>
+          </div>
+
+          <div class="reg-pager">
+            <button id="btn-reg-prev" class="pager-btn" aria-label="Regional anterior">‹</button>
+            <span id="reg-pager-label" class="pager-label">-</span>
+            <button id="btn-reg-next" class="pager-btn" aria-label="Próxima regional">›</button>
+          </div>
+        </div>
+
+        <div class="kpi-row kpi-row-5" id="ind-kpis"></div>
+
+        <div class="split-main">
+          <div class="panel map-panel">
+            <div class="panel-head">
+              <h2>Mapa de Andamento</h2>
+            </div>
+            <div id="map-ind"></div>
+            <div class="legend-row">
+              <span><i style="background:#005b96"></i>Concluído</span>
+              <span><i style="background:#f59e0b"></i>Em Andamento</span>
+              <span><i style="background:#e2e8f0"></i>Não Iniciado</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Avanço por Município</h2>
+            </div>
+            <div class="chart-box chart-reg"><canvas id="chart-ind-muns"></canvas></div>
+          </div>
+        </div>
+
+        <div class="panel mt-24">
+          <div class="panel-head">
+            <h2>Últimos 7 Dias</h2>
+          </div>
+          <div class="chart-box chart-evol"><canvas id="chart-ind-7d"></canvas></div>
+        </div>
+
+        <div class="panel mt-24">
+          <div class="panel-head">
+            <div class="drill-head">
+              <button id="btn-back-ind" class="btn-back hidden">← Voltar</button>
+              <h2 id="title-prev-ind">Previsão de Encerramento</h2>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table class="clean-table">
+              <thead id="thead-previsao-ind"></thead>
+              <tbody id="tbody-previsao-ind"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="data/ufs_vizinhas.js"></script>
+  <script src="data/municipios_es.js"></script>
+  <script src="data/dados_painel.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,946 @@
+const STATUS_COLORS = {
+  "Entregue": "#005b96",
+  "Próxima Entrega": "#38bdf8",
+  "Em Geoprocessamento": "#f59e0b",
+  "Não Iniciado": "#e2e8f0",
+};
+
+let DATA = null;
+let GEOJSON = null;
+let UFS_VIZ = null;
+
+let mapGeral = null;
+let mapInd = null;
+let chartEvol = null;
+let chartReg = null;
+let chartIndMuns = null;
+let chartInd7d = null;
+
+let evolMode = "acum";
+let selectedBolsista = "";
+let selectedIndRegIdx = 0;
+
+let drillRegGeral = null;
+let drillRegInd = null;
+
+function isDark() {
+  return document.documentElement.getAttribute("data-theme") === "dark";
+}
+
+function themePalette() {
+  return isDark()
+    ? {
+        grid: "#1e293b",
+        tick: "#94a3b8",
+        tickStrong: "#e2e8f0",
+        label: "#e2e8f0",
+        neighborFill: "#1e293b",
+        neighborStroke: "#334155",
+        munStroke: "#0f172a",
+        pendColor: "#334155",
+      }
+    : {
+        grid: "#f1f5f9",
+        tick: "#64748b",
+        tickStrong: "#0f172a",
+        label: "#334155",
+        neighborFill: "#cfd6df",
+        neighborStroke: "#adb8c6",
+        munStroke: "#ffffff",
+        pendColor: "#e2e8f0",
+      };
+}
+
+function applyTheme(theme) {
+  document.documentElement.setAttribute("data-theme", theme);
+  localStorage.setItem("rotas_theme", theme);
+  const btn = document.getElementById("btn-theme");
+  if (btn) btn.textContent = theme === "dark" ? "☀️" : "🌙";
+  if (DATA) {
+    renderMapGeral();
+    renderChartRegionais();
+    renderChartEvolucao();
+    if (selectedBolsista) renderIndividual();
+  }
+}
+
+/* ==================== PLUGINS CHART.JS ==================== */
+
+const weekendBandPlugin = {
+  id: "weekendBand",
+  beforeDatasetsDraw(chart, _args, opts) {
+    const flags = (opts && opts.flags) || [];
+    if (!flags.length) return;
+    const { ctx, chartArea, scales } = chart;
+    const xScale = scales.x;
+    if (!xScale) return;
+
+    ctx.save();
+    ctx.fillStyle = "rgba(148, 163, 184, 0.16)";
+    const step = flags.length > 1 ? Math.abs(xScale.getPixelForValue(1) - xScale.getPixelForValue(0)) : 40;
+    flags.forEach((isWknd, i) => {
+      if (!isWknd) return;
+      const xCenter = xScale.getPixelForValue(i);
+      const xLeft = Math.max(chartArea.left, xCenter - step * 0.45);
+      const xRight = Math.min(chartArea.right, xCenter + step * 0.45);
+      ctx.fillRect(xLeft, chartArea.top, xRight - xLeft, chartArea.bottom - chartArea.top);
+    });
+    ctx.restore();
+  },
+};
+
+const barLabelsPlugin = {
+  id: "barLabels",
+  afterDatasetsDraw(chart, _args, opts) {
+    if (!opts || !opts.enabled) return;
+    const { ctx } = chart;
+    const meta = chart.getDatasetMeta(0);
+    if (!meta || meta.type !== "bar") return;
+
+    ctx.save();
+    ctx.font = "600 11.5px Inter, sans-serif";
+    ctx.fillStyle = themePalette().label;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "bottom";
+
+    const data = chart.data.datasets[0].data;
+    meta.data.forEach((bar, i) => {
+      const val = data[i];
+      if (val === null || val === undefined) return;
+      ctx.fillText(fmtInt(val), bar.x, bar.y - 5);
+    });
+    ctx.restore();
+  },
+};
+
+/* ==================== HELPERS ==================== */
+
+function norm(s) {
+  if (!s) return "";
+  return String(s)
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/\s+/g, " ")
+    .toUpperCase()
+    .trim();
+}
+
+function fmtInt(n) {
+  if (n === null || n === undefined || Number.isNaN(Number(n))) return "-";
+  return Math.round(Number(n)).toLocaleString("pt-BR");
+}
+
+function fmtDec(n, dec = 1) {
+  if (n === null || n === undefined || Number.isNaN(Number(n))) return "-";
+  return Number(n).toLocaleString("pt-BR", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+}
+
+function fmtDate(iso) {
+  if (!iso) return "-";
+  const [y, m, d] = iso.split("-");
+  return `${d}/${m}/${y}`;
+}
+
+function fmtShortDate(iso) {
+  if (!iso) return "-";
+  const [, m, d] = iso.split("-");
+  return `${d}/${m}`;
+}
+
+function isAtrasado(prev, prazoIso) {
+  return Boolean(prev && prev.status_previsao === "Estimado" && prev.data_prevista && prazoIso && prev.data_prevista > prazoIso);
+}
+
+function prevPill(prev, prazoIso) {
+  if (!prev) return "-";
+  if (prev.status_previsao === "Concluído") return `<span class="pill pill-green">Concluído</span>`;
+  if (!prev.data_prevista) return `<span class="pill pill-gray">-</span>`;
+  const atrasado = isAtrasado(prev, prazoIso);
+  return `<span class="pill ${atrasado ? "pill-red" : "pill-green"}">${fmtDate(prev.data_prevista)}</span>`;
+}
+
+function colorStatusInd(m) {
+  // Sem pontos atribuídos ou concluído -> Concluído (azul)
+  if (!m || m.total === 0 || m.concluido || (m.pct !== null && m.pct >= 99.5)) return "#005b96";
+  // 0% -> Não Iniciado (cinza)
+  if (!m.feito || m.feito <= 0) return "#e2e8f0";
+  // Entre >0% e <100% -> Em Andamento (âmbar)
+  return "#f59e0b";
+}
+
+function labelStatusInd(m) {
+  if (!m || m.total === 0 || m.concluido || (m.pct !== null && m.pct >= 99.5)) return "Concluído";
+  if (!m.feito || m.feito <= 0) return "Não Iniciado";
+  return "Em Andamento";
+}
+
+function addNeighborStates(mapObj) {
+  if (!UFS_VIZ) return;
+  const pal = themePalette();
+  L.geoJSON(UFS_VIZ, {
+    style: {
+      fillColor: pal.neighborFill,
+      color: pal.neighborStroke,
+      weight: 1,
+      fillOpacity: 1,
+    },
+    interactive: false,
+  }).addTo(mapObj);
+
+  const labels = [
+    { txt: "BAHIA", lat: -17.65, lng: -40.25 },
+    { txt: "MINAS GERAIS", lat: -19.55, lng: -42.18 },
+    { txt: "RIO DE JANEIRO", lat: -21.52, lng: -41.58 },
+  ];
+  labels.forEach((l) => {
+    L.tooltip({ permanent: true, direction: "center", className: "uf-label" })
+      .setContent(l.txt)
+      .setLatLng([l.lat, l.lng])
+      .addTo(mapObj);
+  });
+}
+
+/* ==================== VISÃO GERAL ==================== */
+
+function renderKPIsGeral() {
+  const t = DATA.totais;
+  const prev = t.previsao_geral;
+
+  // Prazo final do projeto (maior prazo das regionais)
+  const prazos = DATA.regionais.map((r) => r.prazo).filter(Boolean).sort();
+  const prazoFinal = prazos.length ? prazos[prazos.length - 1] : null;
+  const prevAtrasada = isAtrasado(prev, prazoFinal);
+
+  document.getElementById("kpi-grid").innerHTML = `
+    <div class="kpi" data-tip="Avanço das porteiras elegíveis (ind_status AT ou edificações > 0) já validadas no Geoprocessamento.">
+      <div class="kpi-head-row">
+        <div class="kpi-title">Progresso do Geoprocessamento</div>
+        <span class="today-badge">+${fmtInt(t.geo_hoje)} hoje</span>
+      </div>
+      <div class="kpi-num primary">${fmtDec(t.pct_geo, 1)}%</div>
+      <div class="hero-bar-track">
+        <div class="hero-bar-fill" style="width:${Math.min(100, t.pct_geo)}%"></div>
+      </div>
+      <div class="kpi-foot"><strong>${fmtInt(t.geo_feito)}</strong> de ${fmtInt(t.geo_total)} porteiras</div>
+    </div>
+
+    <div class="kpi" data-tip="Data estimada para finalizar todas as regionais, considerando o ritmo individual dos últimos 7 dias de cada bolsista.">
+      <div class="kpi-title">Previsão de Conclusão</div>
+      <div class="kpi-num ${prevAtrasada ? "danger" : "ok"}">${prev.data_prevista ? fmtDate(prev.data_prevista) : "Concluído"}</div>
+    </div>
+
+    <div class="kpi" data-tip="Extensão total de novas vias rurais mapeadas no Espírito Santo.">
+      <div class="kpi-title">Vias Mapeadas</div>
+      <div class="kpi-num">${fmtDec(t.vias_total_km, 0)} km</div>
+    </div>
+  `;
+
+  document.getElementById("head-enderecos").innerHTML =
+    `<strong>${fmtInt(t.final_com_erd)}</strong> endereços entregues · <strong>${fmtDec(t.taxa_nao_enderecados, 1)}%</strong> sem endereço`;
+
+  document.getElementById("head-municipios").innerHTML =
+    `<strong>${t.municipios_entregues} de ${t.municipios_total}</strong> municípios entregues`;
+}
+
+function renderMapGeral() {
+  if (mapGeral) mapGeral.remove();
+  mapGeral = L.map("map-es", { zoomControl: true, scrollWheelZoom: false });
+  addNeighborStates(mapGeral);
+
+  const byKey = {};
+  DATA.municipios.forEach((m) => { byKey[m.key] = m; });
+
+  const pal = themePalette();
+  const layer = L.geoJSON(GEOJSON, {
+    style: (feat) => {
+      const m = byKey[norm(feat.properties.nm_mun)];
+      const st = m ? m.status_painel : "Não Iniciado";
+      const fill = st === "Não Iniciado" ? pal.pendColor : (STATUS_COLORS[st] || pal.pendColor);
+      return {
+        fillColor: fill,
+        weight: 1,
+        opacity: 1,
+        color: pal.munStroke,
+        fillOpacity: 0.96,
+      };
+    },
+    onEachFeature: (feat, lyr) => {
+      const m = byKey[norm(feat.properties.nm_mun)];
+      if (!m) return;
+      const html = `
+        <div style="font-family:Inter,sans-serif;font-size:12.5px;line-height:1.5;min-width:170px">
+          <div style="font-weight:700;font-size:13.5px;color:#0f172a">${m.municipio}</div>
+          <div style="color:#64748b;margin-bottom:6px">${m.regional}</div>
+          <div>Avanço: <strong>${fmtDec(m.pct_geo, 1)}%</strong></div>
+          <div>Faltam: <strong>${fmtInt(m.geo_pendente)}</strong></div>
+          ${m.vias_km > 0 ? `<div>Vias: <strong>${fmtDec(m.vias_km, 1)} km</strong></div>` : ""}
+          ${m.sem_acesso_api !== null && m.sem_acesso_api !== undefined ? `<div>Sem acesso: <strong>${fmtInt(m.sem_acesso_api)}</strong></div>` : ""}
+        </div>`;
+      lyr.bindTooltip(html, { sticky: true });
+      lyr.on({
+        mouseover: (e) => e.target.setStyle({ weight: 2, color: "#0f172a" }),
+        mouseout: (e) => layer.resetStyle(e.target),
+      });
+    },
+  }).addTo(mapGeral);
+
+  mapGeral.fitBounds([[-21.62, -42.45], [-17.55, -39.55]], { padding: [10, 10] });
+}
+
+function renderChartRegionais() {
+  const ctx = document.getElementById("chart-regionais");
+  if (chartReg) chartReg.destroy();
+
+  const regs = DATA.regionais;
+  const pal = themePalette();
+  chartReg = new Chart(ctx, {
+    type: "bar",
+    data: {
+      labels: regs.map((r) => r.regional),
+      datasets: [
+        { label: "Entregue", data: regs.map((r) => r.porteiras_entregues), backgroundColor: "#005b96", borderRadius: 3 },
+        { label: "Próxima Entrega", data: regs.map((r) => r.porteiras_prox_entrega), backgroundColor: "#38bdf8", borderRadius: 3 },
+        { label: "Em Andamento", data: regs.map((r) => r.porteiras_em_geo), backgroundColor: "#f59e0b", borderRadius: 3 },
+        { label: "Pendente", data: regs.map((r) => r.porteiras_pendentes), backgroundColor: pal.pendColor, borderRadius: 3 },
+      ],
+    },
+    options: {
+      indexAxis: "y",
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { position: "bottom", labels: { boxWidth: 10, padding: 16, font: { size: 12 }, color: pal.tickStrong } },
+        tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${fmtInt(c.parsed.x)}` } },
+      },
+      scales: {
+        x: {
+          stacked: true,
+          grid: { color: pal.grid },
+          border: { display: false },
+          ticks: { callback: (v) => fmtInt(v), font: { size: 11.5 }, color: pal.tick },
+        },
+        y: {
+          stacked: true,
+          grid: { display: false },
+          border: { display: false },
+          ticks: { font: { size: 12.5, weight: "500" }, color: pal.tickStrong },
+        },
+      },
+    },
+  });
+}
+
+function renderChartEvolucao() {
+  const ctx = document.getElementById("chart-evolucao");
+  if (chartEvol) chartEvol.destroy();
+  const pal = themePalette();
+
+  if (evolMode === "acum") {
+    const labels = DATA.evolucao_mensal.map((m) => m.label);
+    chartEvol = new Chart(ctx, {
+      type: "line",
+      data: {
+        labels,
+        datasets: [
+          {
+            label: "Geoprocessamento",
+            data: DATA.evolucao_mensal.map((m) => m.geo_acum),
+            borderColor: "#f59e0b",
+            backgroundColor: "rgba(245, 158, 11, 0.1)",
+            borderWidth: 2.5,
+            tension: 0.3,
+            fill: true,
+          },
+          {
+            label: "Endereços Entregues",
+            data: DATA.evolucao_mensal.map((m) => m.entregues_acum),
+            borderColor: "#005b96",
+            backgroundColor: "rgba(0, 91, 150, 0.12)",
+            borderWidth: 2.5,
+            tension: 0.3,
+            fill: true,
+          },
+        ],
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: { mode: "index", intersect: false },
+        plugins: {
+          legend: { position: "bottom", labels: { boxWidth: 10, padding: 18, font: { size: 12 }, color: pal.tickStrong } },
+          tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${fmtInt(c.parsed.y)}` } },
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            grid: { color: pal.grid },
+            border: { display: false },
+            ticks: { callback: (v) => fmtInt(v), font: { size: 11.5 }, color: pal.tick },
+          },
+          x: {
+            grid: { display: false },
+            border: { display: false },
+            ticks: { font: { size: 12 }, color: pal.tick },
+          },
+        },
+      },
+    });
+  } else {
+    // Recente: últimos 30 dias (apenas Geo) com destaque nos fins de semana
+    const dias = DATA.ultimos_30_dias_geo || [];
+    chartEvol = new Chart(ctx, {
+      type: "bar",
+      data: {
+        labels: dias.map((d) => fmtShortDate(d.data)),
+        datasets: [
+          {
+            label: "Porteiras Geolocalizadas",
+            data: dias.map((d) => d.qtd),
+            backgroundColor: "#005b96",
+            borderRadius: 4,
+          },
+        ],
+      },
+      plugins: [weekendBandPlugin],
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          weekendBand: { flags: dias.map((d) => Boolean(d.fim_de_semana)) },
+          legend: { position: "bottom", labels: { boxWidth: 10, padding: 18, font: { size: 12 }, color: pal.tickStrong } },
+          tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${fmtInt(c.parsed.y)}` } },
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            grid: { color: pal.grid },
+            border: { display: false },
+            ticks: { callback: (v) => fmtInt(v), font: { size: 11.5 }, color: pal.tick },
+          },
+          x: {
+            grid: { display: false },
+            border: { display: false },
+            ticks: { font: { size: 11 }, color: pal.tick },
+          },
+        },
+      },
+    });
+  }
+}
+
+function renderPrevisaoGeral() {
+  const thead = document.getElementById("thead-previsao-geral");
+  const tbody = document.getElementById("tbody-previsao-geral");
+  const btnBack = document.getElementById("btn-back-geral");
+  const title = document.getElementById("title-prev-geral");
+
+  if (!drillRegGeral) {
+    btnBack.classList.add("hidden");
+    title.textContent = "Previsão de Encerramento";
+    thead.innerHTML = `
+      <tr>
+        <th>Regional</th>
+        <th>Progresso</th>
+        <th class="num">Faltam</th>
+        <th class="num">Vias km</th>
+        <th class="num">Sem Acesso</th>
+        <th>Prazo</th>
+        <th>Previsão</th>
+      </tr>`;
+
+    tbody.innerHTML = DATA.regionais
+      .map((r) => {
+        const fillCls = r.concluida || r.pct_geo >= 99.5 ? "done" : r.pct_geo > 0 ? "active" : "";
+        const lateCls = isAtrasado(r.previsao, r.prazo) ? "row-late" : "";
+        const semAc = r.sem_acesso_api !== null && r.sem_acesso_api !== undefined ? fmtInt(r.sem_acesso_api) : "-";
+        return `
+        <tr class="reg-row ${lateCls}" data-reg="${r.regional}">
+          <td><strong>${r.regional}</strong><span class="arrow-right">›</span></td>
+          <td>
+            <div class="bar-wrap">
+              <div class="bar-track"><div class="bar-fill ${fillCls}" style="width:${Math.min(100, r.pct_geo)}%"></div></div>
+              <span class="bar-pct">${fmtDec(r.pct_geo, 0)}%</span>
+            </div>
+          </td>
+          <td class="num">${fmtInt(r.geo_pendente)}</td>
+          <td class="num">${r.vias_km > 0 ? fmtDec(r.vias_km, 1) : "-"}</td>
+          <td class="num">${semAc}</td>
+          <td>${fmtDate(r.prazo)}</td>
+          <td>${prevPill(r.previsao, r.prazo)}</td>
+        </tr>`;
+      })
+      .join("");
+
+    tbody.querySelectorAll(".reg-row").forEach((tr) => {
+      tr.addEventListener("click", () => {
+        drillRegGeral = tr.dataset.reg;
+        renderPrevisaoGeral();
+      });
+    });
+  } else {
+    btnBack.classList.remove("hidden");
+    title.textContent = drillRegGeral;
+    thead.innerHTML = `
+      <tr>
+        <th>Município</th>
+        <th>Progresso</th>
+        <th class="num">Faltam</th>
+        <th class="num">Vias km</th>
+        <th class="num">Sem Acesso</th>
+        <th>Prazo</th>
+        <th>Previsão</th>
+      </tr>`;
+
+    const muns = DATA.municipios.filter((m) => m.regional === drillRegGeral);
+    tbody.innerHTML = muns
+      .map((m) => {
+        const mCls = m.concluido || m.pct_geo >= 99.5 ? "done" : m.pct_geo > 0 ? "active" : "";
+        const lateCls = isAtrasado(m.previsao, m.prazo) ? "row-late" : "";
+        const semAc = m.sem_acesso_api !== null && m.sem_acesso_api !== undefined ? fmtInt(m.sem_acesso_api) : "-";
+        return `
+        <tr class="${lateCls}">
+          <td><strong>${m.municipio}</strong></td>
+          <td>
+            <div class="bar-wrap">
+              <div class="bar-track"><div class="bar-fill ${mCls}" style="width:${Math.min(100, m.pct_geo)}%"></div></div>
+              <span class="bar-pct">${fmtDec(m.pct_geo, 0)}%</span>
+            </div>
+          </td>
+          <td class="num">${fmtInt(m.geo_pendente)}</td>
+          <td class="num">${m.vias_km > 0 ? fmtDec(m.vias_km, 1) : "-"}</td>
+          <td class="num">${semAc}</td>
+          <td>${fmtDate(m.prazo)}</td>
+          <td>${prevPill(m.previsao, m.prazo)}</td>
+        </tr>`;
+      })
+      .join("");
+  }
+}
+
+/* ==================== ABA INDIVIDUAL ==================== */
+
+function getBolsistaAtual() {
+  return DATA.bolsistas.find((b) => b.nome === selectedBolsista) || null;
+}
+
+function renderGateButtons() {
+  const wrap = document.getElementById("ind-gate-buttons");
+  wrap.innerHTML = DATA.bolsistas
+    .map((b) => `<button class="gate-btn" data-name="${b.nome}">${b.nome}</button>`)
+    .join("");
+
+  wrap.querySelectorAll(".gate-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      selectedBolsista = btn.dataset.name;
+      const b = getBolsistaAtual();
+      selectedIndRegIdx = b.regionais.findIndex((r) => r.regional === b.regional_atual);
+      if (selectedIndRegIdx < 0) selectedIndRegIdx = 0;
+      drillRegInd = null;
+      renderIndividual();
+    });
+  });
+}
+
+function renderIndividual() {
+  const b = getBolsistaAtual();
+  const gate = document.getElementById("ind-gate");
+  const content = document.getElementById("ind-content");
+
+  if (!b) {
+    gate.classList.remove("hidden");
+    content.classList.add("hidden");
+    return;
+  }
+
+  gate.classList.add("hidden");
+  content.classList.remove("hidden");
+
+  const regAtual = b.regionais[selectedIndRegIdx] || b.regionais[0];
+  document.getElementById("ind-name").textContent = b.nome;
+  document.getElementById("reg-pager-label").textContent = regAtual.regional;
+  document.getElementById("btn-reg-prev").disabled = selectedIndRegIdx <= 0;
+  document.getElementById("btn-reg-next").disabled = selectedIndRegIdx >= b.regionais.length - 1;
+
+  const prevReg = regAtual.previsao;
+  const prevTexto = prevReg && prevReg.status_previsao === "Concluído"
+    ? "Concluído"
+    : (prevReg && prevReg.data_prevista ? fmtDate(prevReg.data_prevista) : "-");
+  const prevCls = isAtrasado(prevReg, regAtual.prazo) ? "danger" : "ok";
+
+  document.getElementById("ind-kpis").innerHTML = `
+    <div class="kpi" data-tip="Quantidade de porteiras que você validou hoje no ArcGIS.">
+      <div class="kpi-title">Feitas Hoje</div>
+      <div class="kpi-num primary">${fmtInt(b.feito_hoje)}</div>
+    </div>
+    <div class="kpi" data-tip="Quantidade por dia útil necessária para entregar esta regional dentro do prazo.">
+      <div class="kpi-title">Meta Diária</div>
+      <div class="kpi-num">${fmtInt(regAtual.meta_diaria)}</div>
+    </div>
+    <div class="kpi" data-tip="Porteiras elegíveis atribuídas a você que ainda faltam nesta regional.">
+      <div class="kpi-title">Faltam na Regional</div>
+      <div class="kpi-num">${fmtInt(regAtual.pendente)}</div>
+    </div>
+    <div class="kpi" data-tip="Data limite planejada para finalizar esta regional.">
+      <div class="kpi-title">Prazo da Regional</div>
+      <div class="kpi-num">${fmtDate(regAtual.prazo)}</div>
+    </div>
+    <div class="kpi" data-tip="Previsão de término calculada pela sua média dos últimos 7 dias, excluindo o maior e o menor dia.">
+      <div class="kpi-title">Previsão</div>
+      <div class="kpi-num ${prevCls}">${prevTexto}</div>
+    </div>`;
+
+  renderPrevisaoInd(b);
+  requestAnimationFrame(() => {
+    renderMapIndividual(b);
+    renderChartIndMuns(regAtual);
+    renderChartInd7d(b, regAtual.meta_diaria);
+  });
+}
+
+function renderMapIndividual(b) {
+  if (mapInd) mapInd.remove();
+  mapInd = L.map("map-ind", { zoomControl: true, scrollWheelZoom: false });
+  addNeighborStates(mapInd);
+
+  const byKey = {};
+  b.regionais.forEach((r) => {
+    r.municipios.forEach((m) => { byKey[m.key] = m; });
+  });
+
+  const pal = themePalette();
+  const layer = L.geoJSON(GEOJSON, {
+    style: (feat) => {
+      const m = byKey[norm(feat.properties.nm_mun)];
+      const rawColor = colorStatusInd(m);
+      return {
+        fillColor: rawColor === "#e2e8f0" ? pal.pendColor : rawColor,
+        weight: 1,
+        opacity: 1,
+        color: pal.munStroke,
+        fillOpacity: 0.96,
+      };
+    },
+    onEachFeature: (feat, lyr) => {
+      const m = byKey[norm(feat.properties.nm_mun)];
+      if (!m) return;
+      const stLabel = labelStatusInd(m);
+      const html = m.total > 0
+        ? `<div style="font-family:Inter,sans-serif;font-size:12.5px;line-height:1.5;min-width:165px">
+             <div style="font-weight:700;font-size:13.5px;color:#0f172a">${m.municipio}</div>
+             <div style="color:#64748b;margin-bottom:6px">${m.regional} · <strong>${stLabel}</strong></div>
+             <div>Feitas: <strong>${fmtInt(m.feito)}</strong> de ${fmtInt(m.total)}</div>
+             <div>Faltam: <strong>${fmtInt(m.pendente)}</strong></div>
+           </div>`
+        : `<div style="font-family:Inter,sans-serif;font-size:12.5px">
+             <div style="font-weight:700;color:#0f172a">${m.municipio}</div>
+             <div style="color:#065f46;font-weight:600">Concluído</div>
+           </div>`;
+      lyr.bindTooltip(html, { sticky: true });
+      lyr.on({
+        mouseover: (e) => e.target.setStyle({ weight: 2, color: "#0f172a" }),
+        mouseout: (e) => layer.resetStyle(e.target),
+      });
+    },
+  }).addTo(mapInd);
+
+  mapInd.fitBounds([[-21.62, -42.45], [-17.55, -39.55]], { padding: [10, 10] });
+}
+
+function renderChartIndMuns(regObj) {
+  const ctx = document.getElementById("chart-ind-muns");
+  if (chartIndMuns) chartIndMuns.destroy();
+
+  const allMuns = regObj ? regObj.municipios : [];
+  const comPontos = allMuns.filter((m) => m.total > 0);
+  const muns = comPontos.length ? comPontos : allMuns;
+  const labels = muns.map((m) => m.municipio);
+  const feitosConcl = muns.map((m) => (m.concluido ? m.feito : 0));
+  const feitosAnd = muns.map((m) => (!m.concluido ? m.feito : 0));
+  const pends = muns.map((m) => m.pendente);
+
+  const pal = themePalette();
+  chartIndMuns = new Chart(ctx, {
+    type: "bar",
+    data: {
+      labels,
+      datasets: [
+        { label: "Concluído", data: feitosConcl, backgroundColor: "#005b96", borderRadius: 4, maxBarThickness: 32 },
+        { label: "Em Andamento", data: feitosAnd, backgroundColor: "#f59e0b", borderRadius: 4, maxBarThickness: 32 },
+        { label: "Faltam", data: pends, backgroundColor: pal.pendColor, borderRadius: 4, maxBarThickness: 32 },
+      ],
+    },
+    options: {
+      indexAxis: "y",
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { position: "bottom", labels: { boxWidth: 10, padding: 16, font: { size: 12 }, color: pal.tickStrong } },
+        tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${fmtInt(c.parsed.x)}` } },
+      },
+      scales: {
+        x: {
+          stacked: true,
+          grid: { color: pal.grid },
+          border: { display: false },
+          ticks: { callback: (v) => fmtInt(v), font: { size: 11.5 }, color: pal.tick },
+        },
+        y: {
+          stacked: true,
+          grid: { display: false },
+          border: { display: false },
+          ticks: { font: { size: 12.5, weight: "500" }, color: pal.tickStrong },
+        },
+      },
+    },
+  });
+}
+
+function renderChartInd7d(b, metaDiaria) {
+  const ctx = document.getElementById("chart-ind-7d");
+  if (chartInd7d) chartInd7d.destroy();
+
+  const dias = b.ultimos_7_dias || [];
+  const labels = dias.map((d) => fmtShortDate(d.data));
+  const vals = dias.map((d) => d.qtd);
+  const maxVal = Math.max(...vals, metaDiaria || 0, 10);
+
+  const datasets = [
+    {
+      label: "Feitas no dia",
+      data: vals,
+      backgroundColor: "#005b96",
+      borderRadius: 6,
+      maxBarThickness: 44,
+    },
+  ];
+
+  if (metaDiaria > 0) {
+    datasets.push({
+      label: "Meta diária",
+      type: "line",
+      data: dias.map(() => metaDiaria),
+      borderColor: "#f59e0b",
+      borderWidth: 2,
+      borderDash: [6, 4],
+      pointRadius: 0,
+      fill: false,
+    });
+  }
+
+  const pal = themePalette();
+  chartInd7d = new Chart(ctx, {
+    type: "bar",
+    data: { labels, datasets },
+    plugins: [weekendBandPlugin, barLabelsPlugin],
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        weekendBand: { flags: dias.map((d) => Boolean(d.fim_de_semana)) },
+        barLabels: { enabled: true },
+        legend: { position: "bottom", labels: { boxWidth: 10, padding: 16, font: { size: 12 }, color: pal.tickStrong } },
+        tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${fmtInt(c.parsed.y)}` } },
+      },
+      scales: {
+        y: {
+          beginAtZero: true,
+          suggestedMax: Math.ceil(maxVal * 1.15),
+          grid: { color: pal.grid },
+          border: { display: false },
+          ticks: { font: { size: 11.5 }, color: pal.tick },
+        },
+        x: {
+          grid: { display: false },
+          border: { display: false },
+          ticks: { font: { size: 12 }, color: pal.tickStrong },
+        },
+      },
+    },
+  });
+}
+
+function renderPrevisaoInd(b) {
+  const thead = document.getElementById("thead-previsao-ind");
+  const tbody = document.getElementById("tbody-previsao-ind");
+  const btnBack = document.getElementById("btn-back-ind");
+  const title = document.getElementById("title-prev-ind");
+
+  if (!drillRegInd) {
+    btnBack.classList.add("hidden");
+    title.textContent = "Previsão de Encerramento";
+    thead.innerHTML = `
+      <tr>
+        <th>Regional</th>
+        <th>Progresso</th>
+        <th class="num">Faltam</th>
+        <th>Prazo</th>
+        <th>Previsão</th>
+      </tr>`;
+
+    tbody.innerHTML = b.regionais
+      .map((r) => {
+        const fillCls = r.concluida || r.pct >= 99.5 ? "done" : r.pct > 0 ? "active" : "";
+        const lateCls = isAtrasado(r.previsao, r.prazo) ? "row-late" : "";
+        return `
+        <tr class="reg-row ${lateCls}" data-reg="${r.regional}">
+          <td><strong>${r.regional}</strong><span class="arrow-right">›</span></td>
+          <td>
+            <div class="bar-wrap">
+              <div class="bar-track"><div class="bar-fill ${fillCls}" style="width:${Math.min(100, r.pct)}%"></div></div>
+              <span class="bar-pct">${fmtDec(r.pct, 0)}%</span>
+            </div>
+          </td>
+          <td class="num">${fmtInt(r.pendente)}</td>
+          <td>${fmtDate(r.prazo)}</td>
+          <td>${prevPill(r.previsao, r.prazo)}</td>
+        </tr>`;
+      })
+      .join("");
+
+    tbody.querySelectorAll(".reg-row").forEach((tr) => {
+      tr.addEventListener("click", () => {
+        drillRegInd = tr.dataset.reg;
+        renderPrevisaoInd(b);
+      });
+    });
+  } else {
+    btnBack.classList.remove("hidden");
+    title.textContent = drillRegInd;
+    thead.innerHTML = `
+      <tr>
+        <th>Município</th>
+        <th>Progresso</th>
+        <th class="num">Faltam</th>
+        <th>Prazo</th>
+        <th>Previsão</th>
+      </tr>`;
+
+    const regObj = b.regionais.find((r) => r.regional === drillRegInd);
+    const muns = regObj ? regObj.municipios : [];
+    tbody.innerHTML = muns
+      .map((m) => {
+        const pct = m.total === 0 || m.concluido ? 100 : (m.pct || 0);
+        const mCls = m.total === 0 || m.concluido || pct >= 99.5 ? "done" : pct > 0 ? "active" : "";
+        const lateCls = !(m.total === 0 || m.concluido) && isAtrasado(m.previsao, m.prazo) ? "row-late" : "";
+        const prevCell = m.total === 0 || m.concluido
+          ? `<span class="pill pill-green">Concluído</span>`
+          : prevPill(m.previsao, m.prazo);
+        return `
+        <tr class="${lateCls}">
+          <td><strong>${m.municipio}</strong></td>
+          <td>
+            <div class="bar-wrap">
+              <div class="bar-track"><div class="bar-fill ${mCls}" style="width:${Math.min(100, pct)}%"></div></div>
+              <span class="bar-pct">${fmtDec(pct, 0)}%</span>
+            </div>
+          </td>
+          <td class="num">${fmtInt(m.pendente)}</td>
+          <td>${fmtDate(m.prazo)}</td>
+          <td>${prevCell}</td>
+        </tr>`;
+      })
+      .join("");
+  }
+}
+
+function setupEvents() {
+  document.querySelectorAll(".nav-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".nav-btn").forEach((b) => b.classList.remove("active"));
+      document.querySelectorAll(".view").forEach((v) => v.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById(`tab-${btn.dataset.tab}`).classList.add("active");
+      if (btn.dataset.tab === "geral" && mapGeral) {
+        setTimeout(() => mapGeral.invalidateSize(), 60);
+      }
+      if (btn.dataset.tab === "individual") {
+        renderIndividual();
+        if (mapInd) setTimeout(() => mapInd.invalidateSize(), 60);
+      }
+    });
+  });
+
+  document.querySelectorAll("#evol-mode .toggle-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#evol-mode .toggle-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      evolMode = btn.dataset.mode;
+      renderChartEvolucao();
+    });
+  });
+
+  document.getElementById("btn-theme").addEventListener("click", () => {
+    applyTheme(isDark() ? "light" : "dark");
+  });
+
+  document.getElementById("btn-back-geral").addEventListener("click", () => {
+    drillRegGeral = null;
+    renderPrevisaoGeral();
+  });
+
+  document.getElementById("btn-back-ind").addEventListener("click", () => {
+    drillRegInd = null;
+    const b = getBolsistaAtual();
+    if (b) renderPrevisaoInd(b);
+  });
+
+  document.getElementById("btn-trocar-nome").addEventListener("click", () => {
+    selectedBolsista = "";
+    drillRegInd = null;
+    renderIndividual();
+  });
+
+  document.getElementById("btn-reg-prev").addEventListener("click", () => {
+    if (selectedIndRegIdx > 0) {
+      selectedIndRegIdx--;
+      renderIndividual();
+    }
+  });
+
+  document.getElementById("btn-reg-next").addEventListener("click", () => {
+    const b = getBolsistaAtual();
+    if (b && selectedIndRegIdx < b.regionais.length - 1) {
+      selectedIndRegIdx++;
+      renderIndividual();
+    }
+  });
+}
+
+async function init() {
+  try {
+    if (window.DADOS_PAINEL && window.MUNICIPIOS_ES) {
+      DATA = window.DADOS_PAINEL;
+      GEOJSON = window.MUNICIPIOS_ES;
+      UFS_VIZ = window.UFS_VIZINHAS || null;
+    } else {
+      const [dResp, gResp, uResp] = await Promise.all([
+        fetch("data/dados_painel.json?t=" + Date.now()),
+        fetch("data/municipios_es.geojson"),
+        fetch("data/ufs_vizinhas.geojson"),
+      ]);
+      DATA = await dResp.json();
+      GEOJSON = await gResp.json();
+      UFS_VIZ = await uResp.json();
+    }
+
+    document.getElementById("meta-updated").textContent = `Atualizado em ${DATA.atualizado_br}`;
+
+    const savedTheme = localStorage.getItem("rotas_theme") || "light";
+    document.documentElement.setAttribute("data-theme", savedTheme);
+    const tBtn = document.getElementById("btn-theme");
+    if (tBtn) tBtn.textContent = savedTheme === "dark" ? "☀️" : "🌙";
+
+    renderGateButtons();
+    setupEvents();
+    renderKPIsGeral();
+    renderMapGeral();
+    renderChartRegionais();
+    renderChartEvolucao();
+    renderPrevisaoGeral();
+  } catch (err) {
+    document.getElementById("meta-updated").textContent = "Erro ao carregar dados";
+    console.error(err);
+  }
+}
+
+init();
