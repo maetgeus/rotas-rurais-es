@@ -81,7 +81,7 @@ function renderMap() {
 
   if (UFS_VIZ) {
     L.geoJSON(UFS_VIZ, {
-      style: { fillColor: "#cfd6df", color: "#adb8c6", weight: 1, fillOpacity: 1 },
+      style: { fillColor: "#1e293b", color: "#334155", weight: 1, fillOpacity: 1 },
       interactive: false,
     }).addTo(mapGeral);
 
@@ -105,10 +105,10 @@ function renderMap() {
       const m = byKey[norm(feat.properties.nm_mun)];
       const st = m ? m.status_painel : "Não Iniciado";
       return {
-        fillColor: STATUS_COLORS[st] || "#e2e8f0",
+        fillColor: st === "Não Iniciado" ? "#334155" : (STATUS_COLORS[st] || "#334155"),
         weight: 1,
         opacity: 1,
-        color: "#ffffff",
+        color: "#0f172a",
         fillOpacity: 0.96,
       };
     },
@@ -147,7 +147,7 @@ function renderChartRegionais() {
         { label: "Entregue", data: regs.map((r) => r.porteiras_entregues), backgroundColor: "#005b96", borderRadius: 3 },
         { label: "Próxima Entrega", data: regs.map((r) => r.porteiras_prox_entrega), backgroundColor: "#38bdf8", borderRadius: 3 },
         { label: "Em Andamento", data: regs.map((r) => r.porteiras_em_geo), backgroundColor: "#f59e0b", borderRadius: 3 },
-        { label: "Pendente", data: regs.map((r) => r.porteiras_pendentes), backgroundColor: "#e2e8f0", borderRadius: 3 },
+        { label: "Pendente", data: regs.map((r) => r.porteiras_pendentes), backgroundColor: "#334155", borderRadius: 3 },
       ],
     },
     options: {
@@ -155,21 +155,21 @@ function renderChartRegionais() {
       responsive: true,
       maintainAspectRatio: false,
       plugins: {
-        legend: { position: "bottom", labels: { boxWidth: 10, padding: 16, font: { size: 12 }, color: "#0f172a" } },
+        legend: { position: "bottom", labels: { boxWidth: 10, padding: 16, font: { size: 12 }, color: "#e2e8f0" } },
         tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${fmtInt(c.parsed.x)}` } },
       },
       scales: {
         x: {
           stacked: true,
-          grid: { color: "#f1f5f9" },
+          grid: { color: "#1e293b" },
           border: { display: false },
-          ticks: { callback: (v) => fmtInt(v), font: { size: 11.5 }, color: "#64748b" },
+          ticks: { callback: (v) => fmtInt(v), font: { size: 11.5 }, color: "#94a3b8" },
         },
         y: {
           stacked: true,
           grid: { display: false },
           border: { display: false },
-          ticks: { font: { size: 12.5, weight: "500" }, color: "#0f172a" },
+          ticks: { font: { size: 12.5, weight: "500" }, color: "#e2e8f0" },
         },
       },
     },

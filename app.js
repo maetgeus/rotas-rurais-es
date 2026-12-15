@@ -965,7 +965,7 @@ async function init() {
 
     document.getElementById("meta-updated").textContent = `Atualizado em ${DATA.atualizado_br}`;
 
-    const savedTheme = localStorage.getItem("rotas_theme") || "light";
+    const savedTheme = localStorage.getItem("rotas_theme") || "dark";
     document.documentElement.setAttribute("data-theme", savedTheme);
     const tBtn = document.getElementById("btn-theme");
     if (tBtn) tBtn.textContent = savedTheme === "dark" ? "☀️" : "🌙";
