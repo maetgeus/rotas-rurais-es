@@ -906,12 +906,26 @@ function setupEvents() {
   });
 }
 
+const LIVE_JSON_URL = "https://raw.githubusercontent.com/maetgeus/rotas-rurais-es/main/data/dados_painel.json";
+
+async function buscarDadosFrescos() {
+  const ts = Date.now();
+  const urls = window.location.hostname.endsWith("github.io")
+    ? [`${LIVE_JSON_URL}?t=${ts}`, `data/dados_painel.json?t=${ts}`]
+    : [`data/dados_painel.json?t=${ts}`];
+  for (const u of urls) {
+    try {
+      const r = await fetch(u, { cache: "no-store" });
+      if (r.ok) return await r.json();
+    } catch (_e) {}
+  }
+  return null;
+}
+
 async function atualizarDadosSilencioso() {
   if (window.location.protocol === "file:") return;
   try {
-    const resp = await fetch("data/dados_painel.json?t=" + Date.now(), { cache: "no-store" });
-    if (!resp.ok) return;
-    const novo = await resp.json();
+    const novo = await buscarDadosFrescos();
     if (!novo || !novo.atualizado_em) return;
     if (DATA && novo.atualizado_em === DATA.atualizado_em) return;
 
@@ -939,12 +953,12 @@ async function init() {
       GEOJSON = window.MUNICIPIOS_ES;
       UFS_VIZ = window.UFS_VIZINHAS || null;
     } else {
-      const [dResp, gResp, uResp] = await Promise.all([
-        fetch("data/dados_painel.json?t=" + Date.now(), { cache: "no-store" }),
+      const [dData, gResp, uResp] = await Promise.all([
+        buscarDadosFrescos(),
         fetch("data/municipios_es.geojson"),
         fetch("data/ufs_vizinhas.geojson"),
       ]);
-      DATA = await dResp.json();
+      DATA = dData;
       GEOJSON = await gResp.json();
       UFS_VIZ = await uResp.json();
     }
