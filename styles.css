@@ -12,8 +12,8 @@
   --green: #10b981;
   --red: #ef4444;
   --map-ocean: #e6f2fa;
-  --late-bg: #fef2f2;
-  --late-hover: #fee2e2;
+  --done-bg: rgba(16, 185, 129, 0.08);
+  --done-hover: rgba(16, 185, 129, 0.14);
   --radius: 16px;
 }
 
@@ -27,8 +27,8 @@
   --muted: #94a3b8;
   --blue: #38bdf8;
   --map-ocean: #0c192c;
-  --late-bg: rgba(239, 68, 68, 0.12);
-  --late-hover: rgba(239, 68, 68, 0.20);
+  --done-bg: rgba(16, 185, 129, 0.10);
+  --done-hover: rgba(16, 185, 129, 0.16);
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -457,12 +457,12 @@ body {
 
 .reg-row:hover { background: var(--surface-alt); }
 
-.row-late {
-  background: var(--late-bg);
+.row-done {
+  background: var(--done-bg);
 }
 
-.row-late:hover {
-  background: var(--late-hover);
+.row-done:hover {
+  background: var(--done-hover);
 }
 
 .arrow-right {
@@ -517,6 +517,7 @@ body {
 }
 
 [data-theme="dark"] .pill-green { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; }
+[data-theme="dark"] .pill-blue { background: rgba(56, 189, 248, 0.20); color: #7dd3fc; }
 [data-theme="dark"] .pill-amber { background: rgba(245, 158, 11, 0.18); color: #fcd34d; }
 [data-theme="dark"] .pill-red { background: rgba(239, 68, 68, 0.22); color: #fca5a5; }
 [data-theme="dark"] .pill-gray { background: #1e293b; color: #cbd5e1; }
@@ -525,6 +526,7 @@ body {
 [data-theme="dark"] .pager-btn:hover:not(:disabled) { background: #1e293b; }
 
 .pill-green { background: #d1fae5; color: #065f46; }
+.pill-blue { background: #dbeafe; color: #1e40af; }
 .pill-amber { background: #fef3c7; color: #b45309; }
 .pill-red { background: #fee2e2; color: #991b1b; }
 .pill-gray { background: #f1f5f9; color: #475569; }

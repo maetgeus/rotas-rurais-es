@@ -151,12 +151,15 @@ function isAtrasado(prev, prazoIso) {
   return Boolean(prev && prev.status_previsao === "Estimado" && prev.data_prevista && prazoIso && prev.data_prevista > prazoIso);
 }
 
-function prevPill(prev, prazoIso) {
+function prevPill(prev, prazoIso, emAndamento = false) {
   if (!prev) return "-";
   if (prev.status_previsao === "Concluído") return `<span class="pill pill-green">Concluído</span>`;
   if (!prev.data_prevista) return `<span class="pill pill-gray">-</span>`;
-  const atrasado = isAtrasado(prev, prazoIso);
-  return `<span class="pill ${atrasado ? "pill-red" : "pill-green"}">${fmtDate(prev.data_prevista)}</span>`;
+  if (isAtrasado(prev, prazoIso)) {
+    return `<span class="pill pill-red">${fmtDate(prev.data_prevista)}</span>`;
+  }
+  // Dentro do prazo: laranja se Em Andamento, azul se Não Iniciado
+  return `<span class="pill ${emAndamento ? "pill-amber" : "pill-blue"}">${fmtDate(prev.data_prevista)}</span>`;
 }
 
 function colorStatusInd(m) {
@@ -450,11 +453,13 @@ function renderPrevisaoGeral() {
 
     tbody.innerHTML = DATA.regionais
       .map((r) => {
-        const fillCls = r.concluida || r.pct_geo >= 99.5 ? "done" : r.pct_geo > 0 ? "active" : "";
-        const lateCls = isAtrasado(r.previsao, r.prazo) ? "row-late" : "";
+        const isDone = r.concluida || r.pct_geo >= 99.5;
+        const emAnd = !isDone && (r.municipios_andamento > 0 || r.pct_geo > 0);
+        const fillCls = isDone ? "done" : r.pct_geo > 0 ? "active" : "";
+        const rowCls = isDone ? "row-done" : "";
         const semAc = r.sem_acesso_api !== null && r.sem_acesso_api !== undefined ? fmtInt(r.sem_acesso_api) : "-";
         return `
-        <tr class="reg-row ${lateCls}" data-reg="${r.regional}">
+        <tr class="reg-row ${rowCls}" data-reg="${r.regional}">
           <td><strong>${r.regional}</strong><span class="arrow-right">›</span></td>
           <td>
             <div class="bar-wrap">
@@ -466,7 +471,7 @@ function renderPrevisaoGeral() {
           <td class="num">${r.vias_km > 0 ? fmtDec(r.vias_km, 1) : "-"}</td>
           <td class="num">${semAc}</td>
           <td>${fmtDate(r.prazo)}</td>
-          <td>${prevPill(r.previsao, r.prazo)}</td>
+          <td>${prevPill(r.previsao, r.prazo, emAnd)}</td>
         </tr>`;
       })
       .join("");
@@ -494,11 +499,13 @@ function renderPrevisaoGeral() {
     const muns = DATA.municipios.filter((m) => m.regional === drillRegGeral);
     tbody.innerHTML = muns
       .map((m) => {
-        const mCls = m.concluido || m.pct_geo >= 99.5 ? "done" : m.pct_geo > 0 ? "active" : "";
-        const lateCls = isAtrasado(m.previsao, m.prazo) ? "row-late" : "";
+        const isDone = m.concluido || m.pct_geo >= 99.5;
+        const emAnd = !isDone && (m.status_planilha === "EM ANDAMENTO" || m.status_painel === "Em Geoprocessamento" || m.pct_geo > 0);
+        const mCls = isDone ? "done" : m.pct_geo > 0 ? "active" : "";
+        const rowCls = isDone ? "row-done" : "";
         const semAc = m.sem_acesso_api !== null && m.sem_acesso_api !== undefined ? fmtInt(m.sem_acesso_api) : "-";
         return `
-        <tr class="${lateCls}">
+        <tr class="${rowCls}">
           <td><strong>${m.municipio}</strong></td>
           <td>
             <div class="bar-wrap">
@@ -510,7 +517,7 @@ function renderPrevisaoGeral() {
           <td class="num">${m.vias_km > 0 ? fmtDec(m.vias_km, 1) : "-"}</td>
           <td class="num">${semAc}</td>
           <td>${fmtDate(m.prazo)}</td>
-          <td>${prevPill(m.previsao, m.prazo)}</td>
+          <td>${prevPill(m.previsao, m.prazo, emAnd)}</td>
         </tr>`;
       })
       .join("");
@@ -779,10 +786,12 @@ function renderPrevisaoInd(b) {
 
     tbody.innerHTML = b.regionais
       .map((r) => {
-        const fillCls = r.concluida || r.pct >= 99.5 ? "done" : r.pct > 0 ? "active" : "";
-        const lateCls = isAtrasado(r.previsao, r.prazo) ? "row-late" : "";
+        const isDone = r.concluida || r.pct >= 99.5;
+        const emAnd = !isDone && r.feito > 0;
+        const fillCls = isDone ? "done" : r.pct > 0 ? "active" : "";
+        const rowCls = isDone ? "row-done" : "";
         return `
-        <tr class="reg-row ${lateCls}" data-reg="${r.regional}">
+        <tr class="reg-row ${rowCls}" data-reg="${r.regional}">
           <td><strong>${r.regional}</strong><span class="arrow-right">›</span></td>
           <td>
             <div class="bar-wrap">
@@ -792,7 +801,7 @@ function renderPrevisaoInd(b) {
           </td>
           <td class="num">${fmtInt(r.pendente)}</td>
           <td>${fmtDate(r.prazo)}</td>
-          <td>${prevPill(r.previsao, r.prazo)}</td>
+          <td>${prevPill(r.previsao, r.prazo, emAnd)}</td>
         </tr>`;
       })
       .join("");
@@ -819,14 +828,16 @@ function renderPrevisaoInd(b) {
     const muns = regObj ? regObj.municipios : [];
     tbody.innerHTML = muns
       .map((m) => {
-        const pct = m.total === 0 || m.concluido ? 100 : (m.pct || 0);
-        const mCls = m.total === 0 || m.concluido || pct >= 99.5 ? "done" : pct > 0 ? "active" : "";
-        const lateCls = !(m.total === 0 || m.concluido) && isAtrasado(m.previsao, m.prazo) ? "row-late" : "";
-        const prevCell = m.total === 0 || m.concluido
+        const isDone = m.total === 0 || m.concluido || (m.pct !== null && m.pct >= 99.5);
+        const emAnd = !isDone && (m.feito > 0 || m.status_planilha === "EM ANDAMENTO");
+        const pct = isDone ? 100 : (m.pct || 0);
+        const mCls = isDone ? "done" : pct > 0 ? "active" : "";
+        const rowCls = isDone ? "row-done" : "";
+        const prevCell = isDone
           ? `<span class="pill pill-green">Concluído</span>`
-          : prevPill(m.previsao, m.prazo);
+          : prevPill(m.previsao, m.prazo, emAnd);
         return `
-        <tr class="${lateCls}">
+        <tr class="${rowCls}">
           <td><strong>${m.municipio}</strong></td>
           <td>
             <div class="bar-wrap">
