@@ -72,7 +72,7 @@ function renderKPIs() {
   document.getElementById("head-enderecos").innerHTML =
     `<strong>${fmtInt(t.final_com_erd)}</strong> endereços entregues · <strong>${fmtDec(t.taxa_nao_enderecados, 1)}%</strong> sem endereço`;
 
-  document.getElementById("embed-updated").textContent = `Atualizado em ${DATA.atualizado_br}`;
+  document.getElementById("embed-updated").textContent = `Última alteração em ${DATA.atualizado_br}`;
 }
 
 function renderMap() {
@@ -225,7 +225,7 @@ async function init() {
     renderChartRegionais();
 
     if (!isFile) {
-      setInterval(atualizarSilencioso, 60000);
+      setInterval(atualizarSilencioso, 30000);
     }
   } catch (err) {
     console.error(err);

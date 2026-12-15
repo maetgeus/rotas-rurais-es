@@ -930,7 +930,7 @@ async function atualizarDadosSilencioso() {
     if (DATA && novo.atualizado_em === DATA.atualizado_em) return;
 
     DATA = novo;
-    document.getElementById("meta-updated").textContent = `Atualizado em ${DATA.atualizado_br}`;
+    document.getElementById("meta-updated").textContent = `Última alteração em ${DATA.atualizado_br}`;
 
     renderKPIsGeral();
     renderMapGeral();
@@ -963,7 +963,7 @@ async function init() {
       UFS_VIZ = await uResp.json();
     }
 
-    document.getElementById("meta-updated").textContent = `Atualizado em ${DATA.atualizado_br}`;
+    document.getElementById("meta-updated").textContent = `Última alteração em ${DATA.atualizado_br}`;
 
     const savedTheme = localStorage.getItem("rotas_theme") || "dark";
     document.documentElement.setAttribute("data-theme", savedTheme);
@@ -978,9 +978,9 @@ async function init() {
     renderChartEvolucao();
     renderPrevisaoGeral();
 
-    // Verifica novos dados a cada 60 segundos sem precisar apertar F5
+    // Verifica novos dados a cada 30 segundos sem precisar apertar F5
     if (!isFileProtocol) {
-      setInterval(atualizarDadosSilencioso, 60000);
+      setInterval(atualizarDadosSilencioso, 30000);
     }
   } catch (err) {
     document.getElementById("meta-updated").textContent = "Erro ao carregar dados";
