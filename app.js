@@ -908,13 +908,14 @@ function setupEvents() {
 
 async function init() {
   try {
-    if (window.DADOS_PAINEL && window.MUNICIPIOS_ES) {
+    const isFileProtocol = window.location.protocol === "file:";
+    if (isFileProtocol && window.DADOS_PAINEL && window.MUNICIPIOS_ES) {
       DATA = window.DADOS_PAINEL;
       GEOJSON = window.MUNICIPIOS_ES;
       UFS_VIZ = window.UFS_VIZINHAS || null;
     } else {
       const [dResp, gResp, uResp] = await Promise.all([
-        fetch("data/dados_painel.json?t=" + Date.now()),
+        fetch("data/dados_painel.json?t=" + Date.now(), { cache: "no-store" }),
         fetch("data/municipios_es.geojson"),
         fetch("data/ufs_vizinhas.geojson"),
       ]);
