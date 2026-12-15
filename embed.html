@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rotas Rurais Espírito Santo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { background: transparent; }
+    .embed-page {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 16px 20px 20px;
+    }
+    .embed-foot {
+      text-align: right;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 12px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <main class="embed-page">
+    <div class="kpi-row kpi-row-geral" id="kpi-grid"></div>
+
+    <div class="split-main">
+      <div class="panel map-panel">
+        <div class="panel-head">
+          <h2>Espírito Santo</h2>
+        </div>
+        <div id="map-es"></div>
+        <div class="legend-row">
+          <span><i style="background:#005b96"></i>Entregue</span>
+          <span><i style="background:#38bdf8"></i>Próxima Entrega</span>
+          <span><i style="background:#f59e0b"></i>Em Andamento</span>
+          <span><i style="background:#e2e8f0"></i>Não Iniciado</span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head wrap">
+          <h2>Avanço por Regional</h2>
+          <div class="head-stat" id="head-enderecos"></div>
+        </div>
+        <div class="chart-box chart-reg"><canvas id="chart-regionais"></canvas></div>
+      </div>
+    </div>
+
+    <div class="embed-foot" id="embed-updated"></div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="data/ufs_vizinhas.js"></script>
+  <script src="data/municipios_es.js"></script>
+  <script src="data/dados_publico.js"></script>
+  <script src="embed.js?v=1"></script>
+</body>
+</html>
