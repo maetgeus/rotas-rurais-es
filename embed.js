@@ -60,7 +60,7 @@ function renderKPIs() {
 
     <div class="kpi" data-tip="Data estimada para conclusão de todas as regionais do Espírito Santo.">
       <div class="kpi-title">Previsão de Conclusão</div>
-      <div class="kpi-num ${prevAtrasada ? "danger" : "ok"}">${prev.data_prevista ? fmtDate(prev.data_prevista) : "Concluído"}</div>
+      <div class="kpi-num">${prev.data_prevista ? fmtDate(prev.data_prevista) : "Concluído"}</div>
     </div>
 
     <div class="kpi" data-tip="Extensão total de novas vias rurais mapeadas no Espírito Santo.">
