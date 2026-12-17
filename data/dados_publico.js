@@ -1,6 +1,6 @@
 window.DADOS_PUBLICO = {
-  "atualizado_em": "2026-12-17T18:08:39-03:00",
-  "atualizado_br": "17/12/2026 18:08",
+  "atualizado_em": "2026-12-17T18:10:25-03:00",
+  "atualizado_br": "17/12/2026 18:10",
   "data_referencia": "2026-12-17",
   "totais": {
     "municipios_total": 78,
@@ -8,11 +8,11 @@ window.DADOS_PUBLICO = {
     "municipios_prox_entrega": 4,
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 30,
-    "geo_total": 123563,
-    "geo_feito": 84251,
-    "geo_pendente": 39312,
-    "pct_geo": 68.2,
-    "geo_hoje": 1613,
+    "geo_total": 123319,
+    "geo_feito": 84249,
+    "geo_pendente": 39070,
+    "pct_geo": 68.3,
+    "geo_hoje": 1617,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
     "vias_total_km": 6133.1,
@@ -166,14 +166,14 @@ window.DADOS_PUBLICO = {
       "municipios_prox_entrega": 4,
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 0,
-      "geo_total": 16692,
-      "geo_feito": 14761,
-      "geo_pendente": 1931,
-      "pct_geo": 88.4,
+      "geo_total": 16448,
+      "geo_feito": 14754,
+      "geo_pendente": 1694,
+      "pct_geo": 89.7,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 7692,
-      "porteiras_em_geo": 7069,
-      "porteiras_pendentes": 1931,
+      "porteiras_em_geo": 7062,
+      "porteiras_pendentes": 1694,
       "final_com_erd": 0,
       "vias_km": 617.5,
       "sem_acesso_api": null,
@@ -181,7 +181,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2026-12-17",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-29"
+        "data_prevista": "2026-12-28"
       }
     },
     {
@@ -194,13 +194,13 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 9,
       "geo_total": 15520,
-      "geo_feito": 579,
-      "geo_pendente": 14941,
-      "pct_geo": 3.7,
+      "geo_feito": 584,
+      "geo_pendente": 14936,
+      "pct_geo": 3.8,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 579,
-      "porteiras_pendentes": 14941,
+      "porteiras_em_geo": 584,
+      "porteiras_pendentes": 14936,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -208,7 +208,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-15"
+        "data_prevista": "2027-01-14"
       }
     },
     {
@@ -235,7 +235,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-26"
+        "data_prevista": "2027-01-25"
       }
     },
     {
@@ -803,8 +803,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Domingos Martins",
       "regional": "Sudoeste Serrana",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 75.4,
-      "geo_pendente": 1414,
+      "pct_geo": 78.6,
+      "geo_pendente": 1177,
       "final_com_erd": 0,
       "vias_km": 148.0,
       "sem_acesso_api": null,
@@ -839,8 +839,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Jeronimo Monteiro",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 22.2,
-      "geo_pendente": 537,
+      "pct_geo": 22.6,
+      "geo_pendente": 534,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -875,8 +875,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Dores do Rio Preto",
       "regional": "Caparaó",
       "status_painel": "Não Iniciado",
-      "pct_geo": 12.7,
-      "geo_pendente": 719,
+      "pct_geo": 13.0,
+      "geo_pendente": 717,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
