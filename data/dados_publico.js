@@ -1,6 +1,6 @@
 window.DADOS_PUBLICO = {
-  "atualizado_em": "2026-12-17T17:50:23-03:00",
-  "atualizado_br": "17/12/2026 17:50",
+  "atualizado_em": "2026-12-17T17:54:18-03:00",
+  "atualizado_br": "17/12/2026 17:54",
   "data_referencia": "2026-12-17",
   "totais": {
     "municipios_total": 78,
@@ -9,15 +9,15 @@ window.DADOS_PUBLICO = {
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 30,
     "geo_total": 123563,
-    "geo_feito": 84201,
-    "geo_pendente": 39362,
-    "pct_geo": 68.1,
-    "geo_hoje": 1563,
+    "geo_feito": 84218,
+    "geo_pendente": 39345,
+    "pct_geo": 68.2,
+    "geo_hoje": 1580,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
     "vias_total_km": 6132.6,
     "previsao_geral": {
-      "data_prevista": "2027-01-29",
+      "data_prevista": "2027-02-05",
       "status_previsao": "Estimado"
     }
   },
@@ -167,13 +167,13 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 0,
       "geo_total": 16692,
-      "geo_feito": 14750,
-      "geo_pendente": 1942,
+      "geo_feito": 14756,
+      "geo_pendente": 1936,
       "pct_geo": 88.4,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 7692,
-      "porteiras_em_geo": 7058,
-      "porteiras_pendentes": 1942,
+      "porteiras_em_geo": 7064,
+      "porteiras_pendentes": 1936,
       "final_com_erd": 0,
       "vias_km": 617.5,
       "sem_acesso_api": null,
@@ -181,7 +181,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2026-12-17",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-24"
+        "data_prevista": "2026-12-29"
       }
     },
     {
@@ -194,13 +194,13 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 9,
       "geo_total": 15520,
-      "geo_feito": 540,
-      "geo_pendente": 14980,
-      "pct_geo": 3.5,
+      "geo_feito": 551,
+      "geo_pendente": 14969,
+      "pct_geo": 3.6,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 540,
-      "porteiras_pendentes": 14980,
+      "porteiras_em_geo": 551,
+      "porteiras_pendentes": 14969,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -208,7 +208,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-07"
+        "data_prevista": "2027-01-15"
       }
     },
     {
@@ -235,7 +235,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-18"
+        "data_prevista": "2027-01-26"
       }
     },
     {
@@ -262,7 +262,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-25"
+        "data_prevista": "2027-02-02"
       }
     },
     {
@@ -289,7 +289,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-29"
+        "data_prevista": "2027-02-05"
       }
     }
   ],
@@ -803,8 +803,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Domingos Martins",
       "regional": "Sudoeste Serrana",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 75.2,
-      "geo_pendente": 1425,
+      "pct_geo": 75.3,
+      "geo_pendente": 1419,
       "final_com_erd": 0,
       "vias_km": 148.0,
       "sem_acesso_api": null,
@@ -839,8 +839,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Jeronimo Monteiro",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 20.0,
-      "geo_pendente": 552,
+      "pct_geo": 20.4,
+      "geo_pendente": 549,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -875,8 +875,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Dores do Rio Preto",
       "regional": "Caparaó",
       "status_painel": "Não Iniciado",
-      "pct_geo": 9.8,
-      "geo_pendente": 743,
+      "pct_geo": 10.8,
+      "geo_pendente": 735,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
