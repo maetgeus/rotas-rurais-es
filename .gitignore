@@ -2,6 +2,7 @@
 data/planilha_drive_cache.xlsx
 data/vias_por_municipio.json
 scripts/
+Logos/
 atualizar_painel.ps1
 Abrir_Painel.bat
 DIRETRIZES_PAINEL.md

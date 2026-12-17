@@ -16,6 +16,96 @@
       margin: 0 auto;
       padding: 16px 20px 20px;
     }
+    .embed-logos {
+      margin-top: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .embed-logos img {
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      display: block;
+      flex: 0 1 auto;
+      min-width: 0;
+    }
+    .embed-logos .logo-divider {
+      width: 1px;
+      height: 46px;
+      background: #334155;
+      flex: 0 0 1px;
+    }
+    .embed-logos .logo-eco { height: 58px; }
+    .embed-logos .logo-erd { height: 40px; }
+    .embed-logos .logo-liea { height: 56px; }
+    .embed-logos .logo-iea { height: 42px; }
+    .embed-logos .logo-rr { height: 42px; }
+    .embed-logos .logo-icca { height: 32px; }
+    .embed-logos .logo-mci { height: 44px; }
+    .embed-logos .logo-fapes { height: 38px; }
+    .embed-logos .logo-gov-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 0 0 auto;
+    }
+    .embed-logos .logo-gov-text {
+      display: flex;
+      flex-direction: column;
+      text-align: right;
+      color: #f1f5f9;
+      line-height: 1.18;
+      gap: 2px;
+    }
+    .embed-logos .logo-gov-text strong {
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+    .embed-logos .logo-gov-text span {
+      font-size: 7.8px;
+      font-style: italic;
+      font-weight: 400;
+      color: #cbd5e1;
+    }
+    .embed-logos .logo-brasao {
+      height: 58px;
+      flex: 0 0 auto;
+    }
+    @media (max-width: 1240px) {
+      .embed-logos {
+        padding: 14px 18px;
+        gap: 14px;
+      }
+      .embed-logos .logo-eco { height: 48px; }
+      .embed-logos .logo-erd { height: 32px; }
+      .embed-logos .logo-liea { height: 46px; }
+      .embed-logos .logo-iea { height: 34px; }
+      .embed-logos .logo-rr { height: 34px; }
+      .embed-logos .logo-icca { height: 26px; }
+      .embed-logos .logo-mci { height: 36px; }
+      .embed-logos .logo-fapes { height: 32px; }
+      .embed-logos .logo-brasao { height: 48px; }
+      .embed-logos .logo-gov-text strong { font-size: 8px; }
+      .embed-logos .logo-gov-text span { font-size: 7px; }
+      .embed-logos .logo-divider { height: 38px; }
+    }
+    @media (max-width: 920px) {
+      .embed-logos {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px 22px;
+        padding: 16px;
+      }
+      .embed-logos .logo-divider { display: none; }
+    }
     .embed-foot {
       text-align: right;
       font-size: 12px;
@@ -51,6 +141,26 @@
         <div class="chart-box chart-reg"><canvas id="chart-regionais"></canvas></div>
       </div>
     </div>
+
+    <footer class="embed-logos" aria-label="Realização e Parceiros">
+      <img class="logo-eco" src="assets/logo-ecossistema.png" alt="Ecossistema de Inovação do Agro Capixaba" />
+      <span class="logo-divider" aria-hidden="true"></span>
+      <img class="logo-erd" src="assets/logo-erd.png" alt="ERD - Endereço Rural Digital" />
+      <img class="logo-liea" src="assets/logo-liea.svg" alt="LIEA - Laboratório de Informações Estratégicas Agroambientais" />
+      <img class="logo-iea" src="assets/logo-iea.png" alt="IEA - Instituto de Economia Agrícola" />
+      <img class="logo-rr" src="assets/logo-rotas-rurais.png" alt="Rotas Rurais" />
+      <img class="logo-icca" src="assets/logo-icca.png?v=2" alt="Instituto ICCA" />
+      <img class="logo-mci" src="assets/logo-mci.png" alt="MCI - Mobilização Capixaba pela Inovação" />
+      <img class="logo-fapes" src="assets/logo-fapes.png" alt="FAPES" />
+      <div class="logo-gov-wrap" aria-label="Governo do Estado do Espírito Santo - SECTI e SEAG">
+        <div class="logo-gov-text">
+          <strong>Governo do Estado<br />do Espírito Santo</strong>
+          <span>Secretaria da Ciência, Tecnologia,<br />Inovação e Educação Profissional</span>
+          <span>Secretaria da Agricultura,<br />Abastecimento, Aquicultura e Pesca</span>
+        </div>
+        <img class="logo-brasao" src="assets/logo-brasao-es.png" alt="Brasão do Estado do Espírito Santo" />
+      </div>
+    </footer>
 
     <div class="embed-foot" id="embed-updated"></div>
   </main>
