@@ -1,23 +1,23 @@
 {
-  "atualizado_em": "2026-12-17T18:14:07-03:00",
-  "atualizado_br": "17/12/2026 18:14",
-  "data_referencia": "2026-12-17",
+  "atualizado_em": "2026-12-18T09:35:28-03:00",
+  "atualizado_br": "18/12/2026 09:35",
+  "data_referencia": "2026-12-18",
   "totais": {
     "municipios_total": 78,
     "municipios_entregues": 38,
     "municipios_prox_entrega": 4,
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 30,
-    "geo_total": 123311,
-    "geo_feito": 84258,
-    "geo_pendente": 39053,
-    "pct_geo": 68.3,
-    "geo_hoje": 1631,
+    "geo_total": 123298,
+    "geo_feito": 84984,
+    "geo_pendente": 38314,
+    "pct_geo": 68.9,
+    "geo_hoje": 63,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
-    "vias_total_km": 6133.1,
+    "vias_total_km": 6167.6,
     "previsao_geral": {
-      "data_prevista": "2027-02-08",
+      "data_prevista": "2027-02-12",
       "status_previsao": "Estimado"
     }
   },
@@ -166,14 +166,14 @@
       "municipios_prox_entrega": 4,
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 0,
-      "geo_total": 16440,
-      "geo_feito": 14757,
-      "geo_pendente": 1683,
-      "pct_geo": 89.8,
+      "geo_total": 16427,
+      "geo_feito": 15421,
+      "geo_pendente": 1006,
+      "pct_geo": 93.9,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 7692,
-      "porteiras_em_geo": 7065,
-      "porteiras_pendentes": 1683,
+      "porteiras_em_geo": 7729,
+      "porteiras_pendentes": 1006,
       "final_com_erd": 0,
       "vias_km": 617.5,
       "sem_acesso_api": null,
@@ -181,7 +181,7 @@
       "prazo": "2026-12-17",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-28"
+        "data_prevista": "2026-12-21"
       }
     },
     {
@@ -194,13 +194,13 @@
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 9,
       "geo_total": 15520,
-      "geo_feito": 590,
-      "geo_pendente": 14930,
-      "pct_geo": 3.8,
+      "geo_feito": 652,
+      "geo_pendente": 14868,
+      "pct_geo": 4.2,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 590,
-      "porteiras_pendentes": 14930,
+      "porteiras_em_geo": 652,
+      "porteiras_pendentes": 14868,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -208,7 +208,7 @@
       "prazo": "2027-01-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-18"
+        "data_prevista": "2027-01-20"
       }
     },
     {
@@ -235,7 +235,7 @@
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-27"
+        "data_prevista": "2027-02-01"
       }
     },
     {
@@ -262,7 +262,7 @@
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-03"
+        "data_prevista": "2027-02-09"
       }
     },
     {
@@ -289,7 +289,7 @@
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-08"
+        "data_prevista": "2027-02-12"
       }
     }
   ],
@@ -803,8 +803,8 @@
       "municipio": "Domingos Martins",
       "regional": "Sudoeste Serrana",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 78.6,
-      "geo_pendente": 1174,
+      "pct_geo": 81.9,
+      "geo_pendente": 995,
       "final_com_erd": 0,
       "vias_km": 148.0,
       "sem_acesso_api": null,
@@ -815,8 +815,8 @@
       "municipio": "Brejetuba",
       "regional": "Sudoeste Serrana",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 66.3,
-      "geo_pendente": 509,
+      "pct_geo": 99.3,
+      "geo_pendente": 11,
       "final_com_erd": 0,
       "vias_km": 55.4,
       "sem_acesso_api": null,
@@ -839,8 +839,8 @@
       "municipio": "Jeronimo Monteiro",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 23.5,
-      "geo_pendente": 528,
+      "pct_geo": 28.3,
+      "geo_pendente": 495,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -875,8 +875,8 @@
       "municipio": "Dores do Rio Preto",
       "regional": "Caparaó",
       "status_painel": "Não Iniciado",
-      "pct_geo": 13.0,
-      "geo_pendente": 717,
+      "pct_geo": 16.5,
+      "geo_pendente": 688,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
