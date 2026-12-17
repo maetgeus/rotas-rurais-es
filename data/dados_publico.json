@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-17T13:35:26-03:00",
-  "atualizado_br": "17/12/2026 13:35",
+  "atualizado_em": "2026-12-17T17:50:23-03:00",
+  "atualizado_br": "17/12/2026 17:50",
   "data_referencia": "2026-12-17",
   "totais": {
     "municipios_total": 78,
@@ -9,15 +9,15 @@
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 30,
     "geo_total": 123563,
-    "geo_feito": 83485,
-    "geo_pendente": 40078,
-    "pct_geo": 67.6,
-    "geo_hoje": 842,
+    "geo_feito": 84201,
+    "geo_pendente": 39362,
+    "pct_geo": 68.1,
+    "geo_hoje": 1563,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
-    "vias_total_km": 6115.3,
+    "vias_total_km": 6132.6,
     "previsao_geral": {
-      "data_prevista": "2027-02-10",
+      "data_prevista": "2027-01-29",
       "status_previsao": "Estimado"
     }
   },
@@ -167,13 +167,13 @@
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 0,
       "geo_total": 16692,
-      "geo_feito": 14213,
-      "geo_pendente": 2479,
-      "pct_geo": 85.1,
+      "geo_feito": 14750,
+      "geo_pendente": 1942,
+      "pct_geo": 88.4,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 7692,
-      "porteiras_em_geo": 6521,
-      "porteiras_pendentes": 2479,
+      "porteiras_em_geo": 7058,
+      "porteiras_pendentes": 1942,
       "final_com_erd": 0,
       "vias_km": 617.5,
       "sem_acesso_api": null,
@@ -181,7 +181,7 @@
       "prazo": "2026-12-17",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-29"
+        "data_prevista": "2026-12-24"
       }
     },
     {
@@ -194,13 +194,13 @@
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 9,
       "geo_total": 15520,
-      "geo_feito": 361,
-      "geo_pendente": 15159,
-      "pct_geo": 2.3,
+      "geo_feito": 540,
+      "geo_pendente": 14980,
+      "pct_geo": 3.5,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 361,
-      "porteiras_pendentes": 15159,
+      "porteiras_em_geo": 540,
+      "porteiras_pendentes": 14980,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -208,7 +208,7 @@
       "prazo": "2027-01-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-14"
+        "data_prevista": "2027-01-07"
       }
     },
     {
@@ -235,7 +235,7 @@
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-27"
+        "data_prevista": "2027-01-18"
       }
     },
     {
@@ -262,7 +262,7 @@
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-05"
+        "data_prevista": "2027-01-25"
       }
     },
     {
@@ -289,7 +289,7 @@
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-10"
+        "data_prevista": "2027-01-29"
       }
     }
   ],
@@ -787,18 +787,6 @@
       "prazo": "2026-12-09"
     },
     {
-      "key": "LARANJA DA TERRA",
-      "municipio": "Laranja da Terra",
-      "regional": "Sudoeste Serrana",
-      "status_painel": "Em Geoprocessamento",
-      "pct_geo": 99.5,
-      "geo_pendente": 8,
-      "final_com_erd": 0,
-      "vias_km": 15.7,
-      "sem_acesso_api": null,
-      "prazo": "2026-12-17"
-    },
-    {
       "key": "BREJETUBA",
       "municipio": "Brejetuba",
       "regional": "Sudoeste Serrana",
@@ -815,10 +803,22 @@
       "municipio": "Domingos Martins",
       "regional": "Sudoeste Serrana",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 66.0,
-      "geo_pendente": 1954,
+      "pct_geo": 75.2,
+      "geo_pendente": 1425,
       "final_com_erd": 0,
       "vias_km": 148.0,
+      "sem_acesso_api": null,
+      "prazo": "2026-12-17"
+    },
+    {
+      "key": "LARANJA DA TERRA",
+      "municipio": "Laranja da Terra",
+      "regional": "Sudoeste Serrana",
+      "status_painel": "Em Geoprocessamento",
+      "pct_geo": 100.0,
+      "geo_pendente": 0,
+      "final_com_erd": 0,
+      "vias_km": 15.7,
       "sem_acesso_api": null,
       "prazo": "2026-12-17"
     },
@@ -827,20 +827,8 @@
       "municipio": "Bom Jesus do Norte",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 33.3,
-      "geo_pendente": 128,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-05"
-    },
-    {
-      "key": "SAO JOSE DO CALCADO",
-      "municipio": "Sao Jose do Calcado",
-      "regional": "Caparaó",
-      "status_painel": "Em Geoprocessamento",
-      "pct_geo": 16.6,
-      "geo_pendente": 564,
+      "pct_geo": 50.0,
+      "geo_pendente": 96,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -851,8 +839,20 @@
       "municipio": "Jeronimo Monteiro",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 16.8,
-      "geo_pendente": 574,
+      "pct_geo": 20.0,
+      "geo_pendente": 552,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-05"
+    },
+    {
+      "key": "SAO JOSE DO CALCADO",
+      "municipio": "Sao Jose do Calcado",
+      "regional": "Caparaó",
+      "status_painel": "Em Geoprocessamento",
+      "pct_geo": 33.3,
+      "geo_pendente": 451,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -875,8 +875,8 @@
       "municipio": "Dores do Rio Preto",
       "regional": "Caparaó",
       "status_painel": "Não Iniciado",
-      "pct_geo": 8.4,
-      "geo_pendente": 755,
+      "pct_geo": 9.8,
+      "geo_pendente": 743,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -1075,24 +1075,24 @@
       "prazo": "2027-01-29"
     },
     {
-      "key": "ANCHIETA",
-      "municipio": "Anchieta",
-      "regional": "Litoral Sul",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 852,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-29"
-    },
-    {
       "key": "RIO NOVO DO SUL",
       "municipio": "Rio Novo do Sul",
       "regional": "Litoral Sul",
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
       "geo_pendente": 788,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-29"
+    },
+    {
+      "key": "ANCHIETA",
+      "municipio": "Anchieta",
+      "regional": "Litoral Sul",
+      "status_painel": "Não Iniciado",
+      "pct_geo": 0.0,
+      "geo_pendente": 852,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -1171,6 +1171,18 @@
       "prazo": "2027-02-05"
     },
     {
+      "key": "VILA VELHA",
+      "municipio": "Vila Velha",
+      "regional": "Metropolitana",
+      "status_painel": "Não Iniciado",
+      "pct_geo": 0.0,
+      "geo_pendente": 198,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-02-05"
+    },
+    {
       "key": "SERRA",
       "municipio": "Serra",
       "regional": "Metropolitana",
@@ -1183,12 +1195,12 @@
       "prazo": "2027-02-05"
     },
     {
-      "key": "VILA VELHA",
-      "municipio": "Vila Velha",
+      "key": "VIANA",
+      "municipio": "Viana",
       "regional": "Metropolitana",
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
-      "geo_pendente": 198,
+      "geo_pendente": 591,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -1203,18 +1215,6 @@
       "geo_pendente": 695,
       "final_com_erd": 0,
       "vias_km": 6.5,
-      "sem_acesso_api": null,
-      "prazo": "2027-02-05"
-    },
-    {
-      "key": "VIANA",
-      "municipio": "Viana",
-      "regional": "Metropolitana",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 591,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
       "sem_acesso_api": null,
       "prazo": "2027-02-05"
     },
