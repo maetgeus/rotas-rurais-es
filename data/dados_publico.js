@@ -1,6 +1,6 @@
 window.DADOS_PUBLICO = {
-  "atualizado_em": "2026-12-17T18:12:11-03:00",
-  "atualizado_br": "17/12/2026 18:12",
+  "atualizado_em": "2026-12-17T18:14:07-03:00",
+  "atualizado_br": "17/12/2026 18:14",
   "data_referencia": "2026-12-17",
   "totais": {
     "municipios_total": 78,
@@ -8,16 +8,16 @@ window.DADOS_PUBLICO = {
     "municipios_prox_entrega": 4,
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 30,
-    "geo_total": 123319,
-    "geo_feito": 84253,
-    "geo_pendente": 39066,
+    "geo_total": 123311,
+    "geo_feito": 84258,
+    "geo_pendente": 39053,
     "pct_geo": 68.3,
-    "geo_hoje": 1621,
+    "geo_hoje": 1631,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
     "vias_total_km": 6133.1,
     "previsao_geral": {
-      "data_prevista": "2027-02-05",
+      "data_prevista": "2027-02-08",
       "status_previsao": "Estimado"
     }
   },
@@ -166,14 +166,14 @@ window.DADOS_PUBLICO = {
       "municipios_prox_entrega": 4,
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 0,
-      "geo_total": 16448,
-      "geo_feito": 14754,
-      "geo_pendente": 1694,
-      "pct_geo": 89.7,
+      "geo_total": 16440,
+      "geo_feito": 14757,
+      "geo_pendente": 1683,
+      "pct_geo": 89.8,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 7692,
-      "porteiras_em_geo": 7062,
-      "porteiras_pendentes": 1694,
+      "porteiras_em_geo": 7065,
+      "porteiras_pendentes": 1683,
       "final_com_erd": 0,
       "vias_km": 617.5,
       "sem_acesso_api": null,
@@ -194,13 +194,13 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 9,
       "geo_total": 15520,
-      "geo_feito": 588,
-      "geo_pendente": 14932,
+      "geo_feito": 590,
+      "geo_pendente": 14930,
       "pct_geo": 3.8,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 588,
-      "porteiras_pendentes": 14932,
+      "porteiras_em_geo": 590,
+      "porteiras_pendentes": 14930,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -208,7 +208,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-14"
+        "data_prevista": "2027-01-18"
       }
     },
     {
@@ -235,7 +235,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-25"
+        "data_prevista": "2027-01-27"
       }
     },
     {
@@ -262,7 +262,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-02"
+        "data_prevista": "2027-02-03"
       }
     },
     {
@@ -289,7 +289,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-05"
+        "data_prevista": "2027-02-08"
       }
     }
   ],
@@ -804,7 +804,7 @@ window.DADOS_PUBLICO = {
       "regional": "Sudoeste Serrana",
       "status_painel": "Em Geoprocessamento",
       "pct_geo": 78.6,
-      "geo_pendente": 1177,
+      "geo_pendente": 1174,
       "final_com_erd": 0,
       "vias_km": 148.0,
       "sem_acesso_api": null,
@@ -815,8 +815,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Brejetuba",
       "regional": "Sudoeste Serrana",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 65.8,
-      "geo_pendente": 517,
+      "pct_geo": 66.3,
+      "geo_pendente": 509,
       "final_com_erd": 0,
       "vias_km": 55.4,
       "sem_acesso_api": null,
@@ -839,8 +839,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Jeronimo Monteiro",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 23.2,
-      "geo_pendente": 530,
+      "pct_geo": 23.5,
+      "geo_pendente": 528,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -931,24 +931,24 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05"
     },
     {
-      "key": "MUNIZ FREIRE",
-      "municipio": "Muniz Freire",
-      "regional": "Caparaó",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 2191,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-05"
-    },
-    {
       "key": "IUNA",
       "municipio": "Iuna",
       "regional": "Caparaó",
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
       "geo_pendente": 2186,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-05"
+    },
+    {
+      "key": "MUNIZ FREIRE",
+      "municipio": "Muniz Freire",
+      "regional": "Caparaó",
+      "status_painel": "Não Iniciado",
+      "pct_geo": 0.0,
+      "geo_pendente": 2191,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -1171,18 +1171,6 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-02-05"
     },
     {
-      "key": "VILA VELHA",
-      "municipio": "Vila Velha",
-      "regional": "Metropolitana",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 198,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-02-05"
-    },
-    {
       "key": "SERRA",
       "municipio": "Serra",
       "regional": "Metropolitana",
@@ -1195,12 +1183,12 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-02-05"
     },
     {
-      "key": "VIANA",
-      "municipio": "Viana",
+      "key": "VILA VELHA",
+      "municipio": "Vila Velha",
       "regional": "Metropolitana",
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
-      "geo_pendente": 591,
+      "geo_pendente": 198,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -1215,6 +1203,18 @@ window.DADOS_PUBLICO = {
       "geo_pendente": 695,
       "final_com_erd": 0,
       "vias_km": 6.5,
+      "sem_acesso_api": null,
+      "prazo": "2027-02-05"
+    },
+    {
+      "key": "VIANA",
+      "municipio": "Viana",
+      "regional": "Metropolitana",
+      "status_painel": "Não Iniciado",
+      "pct_geo": 0.0,
+      "geo_pendente": 591,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
       "sem_acesso_api": null,
       "prazo": "2027-02-05"
     },
