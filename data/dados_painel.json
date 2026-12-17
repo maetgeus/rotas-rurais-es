@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-17T18:00:25-03:00",
-  "atualizado_br": "17/12/2026 18:00",
+  "atualizado_em": "2026-12-17T18:02:53-03:00",
+  "atualizado_br": "17/12/2026 18:02",
   "data_referencia": "2026-12-17",
   "regional_ativa": "Caparaó",
   "api_maps_data": "14/12/2026",
@@ -11,10 +11,10 @@
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 30,
     "geo_total": 123563,
-    "geo_feito": 84223,
-    "geo_pendente": 39340,
+    "geo_feito": 84231,
+    "geo_pendente": 39332,
     "pct_geo": 68.2,
-    "geo_hoje": 1585,
+    "geo_hoje": 1594,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
@@ -24,7 +24,7 @@
     "vias_total_km": 6132.6,
     "vias_total_feicoes": 13605,
     "ritmo_7d_aparado": {
-      "media_diaria": 1194.2,
+      "media_diaria": 1196.0,
       "dias_considerados": 7,
       "amostra_7d": [
         {
@@ -53,7 +53,7 @@
         },
         {
           "data": "2026-12-17",
-          "qtd": 1585
+          "qtd": 1594
         }
       ],
       "excluido_max": 1819,
@@ -124,9 +124,9 @@
     {
       "mes": "2026-12",
       "label": "12/26",
-      "geo_mes": 15570,
+      "geo_mes": 15579,
       "entregues_mes": 11332,
-      "geo_acum": 84118,
+      "geo_acum": 84127,
       "entregues_acum": 62025
     }
   ],
@@ -278,7 +278,7 @@
     },
     {
       "data": "2026-12-17",
-      "qtd": 1585,
+      "qtd": 1594,
       "fim_de_semana": false
     }
   ],
@@ -455,13 +455,13 @@
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 9,
       "geo_total": 15520,
-      "geo_feito": 551,
-      "geo_pendente": 14969,
+      "geo_feito": 559,
+      "geo_pendente": 14961,
       "pct_geo": 3.6,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 551,
-      "porteiras_pendentes": 14969,
+      "porteiras_em_geo": 559,
+      "porteiras_pendentes": 14961,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -4001,90 +4001,6 @@
     },
     {
       "ordem": 6,
-      "key": "BREJETUBA",
-      "municipio": "Brejetuba",
-      "regional": "Sudoeste Serrana",
-      "status_planilha": "EM ANDAMENTO",
-      "proxima_fase": "",
-      "status_painel": "Em Geoprocessamento",
-      "concluido": false,
-      "prazo": "2026-12-17",
-      "geo_total": 1510,
-      "geo_feito": 993,
-      "geo_pendente": 517,
-      "pct_geo": 65.8,
-      "final_total": 0,
-      "final_com_erd": 0,
-      "final_sem_erd": 0,
-      "final_revisados": 0,
-      "taxa_nao_enderecados": null,
-      "vias_km": 55.4,
-      "sem_acesso_api": null,
-      "sem_acesso_pct": null,
-      "bolsistas": {
-        "Gabrielle": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 495,
-          "feito": 495,
-          "pendente": 0,
-          "pct": 100.0,
-          "hoje": 0
-        },
-        "Helena": {
-          "sinal": "🟡",
-          "concluido": false,
-          "total": 508,
-          "feito": 0,
-          "pendente": 508,
-          "pct": 0.0,
-          "hoje": 0
-        },
-        "Neide": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 507,
-          "feito": 507,
-          "pendente": 0,
-          "pct": 100.0,
-          "hoje": 0
-        },
-        "Helder": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Márcia": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Bete": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        }
-      },
-      "previsao": {
-        "status_previsao": "Estimado",
-        "data_prevista": "2026-12-21",
-        "bolsista_gargalo": "Helena"
-      }
-    },
-    {
-      "ordem": 6,
       "key": "DOMINGOS MARTINS",
       "municipio": "Domingos Martins",
       "regional": "Sudoeste Serrana",
@@ -4132,6 +4048,90 @@
           "pendente": 583,
           "pct": 70.5,
           "hoje": 67
+        },
+        "Helder": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Márcia": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Bete": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        }
+      },
+      "previsao": {
+        "status_previsao": "Estimado",
+        "data_prevista": "2026-12-22",
+        "bolsista_gargalo": "Helena"
+      }
+    },
+    {
+      "ordem": 6,
+      "key": "BREJETUBA",
+      "municipio": "Brejetuba",
+      "regional": "Sudoeste Serrana",
+      "status_planilha": "EM ANDAMENTO",
+      "proxima_fase": "",
+      "status_painel": "Em Geoprocessamento",
+      "concluido": false,
+      "prazo": "2026-12-17",
+      "geo_total": 1510,
+      "geo_feito": 993,
+      "geo_pendente": 517,
+      "pct_geo": 65.8,
+      "final_total": 0,
+      "final_com_erd": 0,
+      "final_sem_erd": 0,
+      "final_revisados": 0,
+      "taxa_nao_enderecados": null,
+      "vias_km": 55.4,
+      "sem_acesso_api": null,
+      "sem_acesso_pct": null,
+      "bolsistas": {
+        "Gabrielle": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 495,
+          "feito": 495,
+          "pendente": 0,
+          "pct": 100.0,
+          "hoje": 0
+        },
+        "Helena": {
+          "sinal": "🟡",
+          "concluido": false,
+          "total": 508,
+          "feito": 0,
+          "pendente": 508,
+          "pct": 0.0,
+          "hoje": 0
+        },
+        "Neide": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 507,
+          "feito": 507,
+          "pendente": 0,
+          "pct": 100.0,
+          "hoje": 0
         },
         "Helder": {
           "sinal": "🔵",
@@ -4346,9 +4346,9 @@
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 690,
-      "geo_feito": 141,
-      "geo_pendente": 549,
-      "pct_geo": 20.4,
+      "geo_feito": 143,
+      "geo_pendente": 547,
+      "pct_geo": 20.7,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4407,10 +4407,10 @@
           "sinal": "🔴",
           "concluido": false,
           "total": 116,
-          "feito": 25,
-          "pendente": 91,
-          "pct": 21.6,
-          "hoje": 25
+          "feito": 27,
+          "pendente": 89,
+          "pct": 23.3,
+          "hoje": 27
         }
       },
       "previsao": {
@@ -4598,9 +4598,9 @@
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 824,
-      "geo_feito": 89,
-      "geo_pendente": 735,
-      "pct_geo": 10.8,
+      "geo_feito": 95,
+      "geo_pendente": 729,
+      "pct_geo": 11.5,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4650,10 +4650,10 @@
           "sinal": "🟡",
           "concluido": false,
           "total": 136,
-          "feito": 89,
-          "pendente": 47,
-          "pct": 65.4,
-          "hoje": 89
+          "feito": 95,
+          "pendente": 41,
+          "pct": 69.9,
+          "hoje": 96
         },
         "Bete": {
           "sinal": "🔴",
@@ -9706,25 +9706,6 @@
               }
             },
             {
-              "key": "BREJETUBA",
-              "municipio": "Brejetuba",
-              "regional": "Sudoeste Serrana",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 508,
-              "feito": 0,
-              "pendente": 508,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2026-12-17",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-17",
-                "data_prevista": "2026-12-21",
-                "dias_uteis": 2
-              }
-            },
-            {
               "key": "DOMINGOS MARTINS",
               "municipio": "Domingos Martins",
               "regional": "Sudoeste Serrana",
@@ -9738,9 +9719,28 @@
               "prazo": "2026-12-17",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-21",
-                "data_prevista": "2026-12-29",
+                "data_inicio": "2026-12-17",
+                "data_prevista": "2026-12-22",
                 "dias_uteis": 3
+              }
+            },
+            {
+              "key": "BREJETUBA",
+              "municipio": "Brejetuba",
+              "regional": "Sudoeste Serrana",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 508,
+              "feito": 0,
+              "pendente": 508,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2026-12-17",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2026-12-22",
+                "data_prevista": "2026-12-29",
+                "dias_uteis": 2
               }
             }
           ]
@@ -13138,43 +13138,6 @@
               }
             },
             {
-              "key": "JERONIMO MONTEIRO",
-              "municipio": "Jeronimo Monteiro",
-              "regional": "Caparaó",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 115,
-              "feito": 0,
-              "pendente": 115,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-17",
-                "data_prevista": "2026-12-18",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "SAO JOSE DO CALCADO",
-              "municipio": "Sao Jose do Calcado",
-              "regional": "Caparaó",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 113,
-              "feito": 113,
-              "pendente": 0,
-              "pct": 100.0,
-              "hoje": 113,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
               "key": "DIVINO DE SAO LOURENCO",
               "municipio": "Divino de Sao Lourenco",
               "regional": "Caparaó",
@@ -13189,6 +13152,25 @@
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-18",
+                "data_prevista": "2026-12-18",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "JERONIMO MONTEIRO",
+              "municipio": "Jeronimo Monteiro",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 115,
+              "feito": 0,
+              "pendente": 115,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2026-12-17",
                 "data_prevista": "2026-12-18",
                 "dias_uteis": 1
               }
@@ -13343,6 +13325,24 @@
                 "data_inicio": "2027-01-06",
                 "data_prevista": "2027-01-07",
                 "dias_uteis": 2
+              }
+            },
+            {
+              "key": "SAO JOSE DO CALCADO",
+              "municipio": "Sao Jose do Calcado",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 113,
+              "feito": 113,
+              "pendente": 0,
+              "pct": 100.0,
+              "hoje": 113,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Concluído",
+                "data_prevista": null,
+                "dias_uteis": 0
               }
             }
           ]
@@ -13825,8 +13825,8 @@
     },
     {
       "nome": "Márcia",
-      "feito_hoje": 136,
-      "ritmo_7d_aparado": 209.2,
+      "feito_hoje": 143,
+      "ritmo_7d_aparado": 210.6,
       "ultimos_7_dias": [
         {
           "data": "2026-12-11",
@@ -13860,7 +13860,7 @@
         },
         {
           "data": "2026-12-17",
-          "qtd": 136,
+          "qtd": 143,
           "fim_de_semana": false
         }
       ],
@@ -13868,9 +13868,9 @@
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 8,
       "regional_total": 2586,
-      "regional_feito": 349,
-      "regional_pendente": 2237,
-      "meta_diaria_prazo": 280,
+      "regional_feito": 355,
+      "regional_pendente": 2231,
+      "meta_diaria_prazo": 279,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -14782,9 +14782,9 @@
           "regional": "Caparaó",
           "concluida": false,
           "total": 2586,
-          "feito": 349,
-          "pendente": 2237,
-          "pct": 13.5,
+          "feito": 355,
+          "pendente": 2231,
+          "pct": 13.7,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 8,
           "meta_diaria": 297,
@@ -14856,10 +14856,10 @@
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
               "total": 136,
-              "feito": 89,
-              "pendente": 47,
-              "pct": 65.4,
-              "hoje": 89,
+              "feito": 95,
+              "pendente": 41,
+              "pct": 69.9,
+              "hoje": 96,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -14922,7 +14922,7 @@
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-21",
                 "data_prevista": "2026-12-22",
-                "dias_uteis": 2
+                "dias_uteis": 1
               }
             },
             {
@@ -14959,7 +14959,7 @@
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-28",
-                "data_prevista": "2027-01-04",
+                "data_prevista": "2026-12-29",
                 "dias_uteis": 2
               }
             },
@@ -14977,7 +14977,7 @@
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-04",
+                "data_inicio": "2026-12-29",
                 "data_prevista": "2027-01-05",
                 "dias_uteis": 2
               }
@@ -15500,8 +15500,8 @@
     },
     {
       "nome": "Bete",
-      "feito_hoje": 202,
-      "ritmo_7d_aparado": 248.2,
+      "feito_hoje": 204,
+      "ritmo_7d_aparado": 248.6,
       "ultimos_7_dias": [
         {
           "data": "2026-12-11",
@@ -15535,7 +15535,7 @@
         },
         {
           "data": "2026-12-17",
-          "qtd": 202,
+          "qtd": 204,
           "fim_de_semana": false
         }
       ],
@@ -15543,8 +15543,8 @@
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 8,
       "regional_total": 2580,
-      "regional_feito": 57,
-      "regional_pendente": 2523,
+      "regional_feito": 59,
+      "regional_pendente": 2521,
       "meta_diaria_prazo": 316,
       "regionais": [
         {
@@ -16457,9 +16457,9 @@
           "regional": "Caparaó",
           "concluida": false,
           "total": 2580,
-          "feito": 57,
-          "pendente": 2523,
-          "pct": 2.2,
+          "feito": 59,
+          "pendente": 2521,
+          "pct": 2.3,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 8,
           "meta_diaria": 323,
@@ -16477,10 +16477,10 @@
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 116,
-              "feito": 25,
-              "pendente": 91,
-              "pct": 21.6,
-              "hoje": 25,
+              "feito": 27,
+              "pendente": 89,
+              "pct": 23.3,
+              "hoje": 27,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -16506,24 +16506,6 @@
                 "data_inicio": "2026-12-18",
                 "data_prevista": "2026-12-18",
                 "dias_uteis": 1
-              }
-            },
-            {
-              "key": "BOM JESUS DO NORTE",
-              "municipio": "Bom Jesus do Norte",
-              "regional": "Caparaó",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 32,
-              "feito": 32,
-              "pendente": 0,
-              "pct": 100.0,
-              "hoje": 32,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
               }
             },
             {
@@ -16695,6 +16677,24 @@
                 "data_inicio": "2027-01-07",
                 "data_prevista": "2027-01-08",
                 "dias_uteis": 2
+              }
+            },
+            {
+              "key": "BOM JESUS DO NORTE",
+              "municipio": "Bom Jesus do Norte",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 32,
+              "feito": 32,
+              "pendente": 0,
+              "pct": 100.0,
+              "hoje": 32,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Concluído",
+                "data_prevista": null,
+                "dias_uteis": 0
               }
             }
           ]
