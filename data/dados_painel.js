@@ -1,6 +1,6 @@
 window.DADOS_PAINEL = {
-  "atualizado_em": "2026-12-17T18:05:24-03:00",
-  "atualizado_br": "17/12/2026 18:05",
+  "atualizado_em": "2026-12-17T18:08:39-03:00",
+  "atualizado_br": "17/12/2026 18:08",
   "data_referencia": "2026-12-17",
   "regional_ativa": "Caparaó",
   "api_maps_data": "14/12/2026",
@@ -11,20 +11,20 @@ window.DADOS_PAINEL = {
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 30,
     "geo_total": 123563,
-    "geo_feito": 84243,
-    "geo_pendente": 39320,
+    "geo_feito": 84251,
+    "geo_pendente": 39312,
     "pct_geo": 68.2,
-    "geo_hoje": 1605,
+    "geo_hoje": 1613,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
     "taxa_nao_enderecados": 10.56,
     "final_revisados": 3495,
     "pct_revisados": 5.04,
-    "vias_total_km": 6132.6,
-    "vias_total_feicoes": 13605,
+    "vias_total_km": 6133.1,
+    "vias_total_feicoes": 13607,
     "ritmo_7d_aparado": {
-      "media_diaria": 1198.2,
+      "media_diaria": 1199.8,
       "dias_considerados": 7,
       "amostra_7d": [
         {
@@ -53,7 +53,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-17",
-          "qtd": 1605
+          "qtd": 1613
         }
       ],
       "excluido_max": 1819,
@@ -124,9 +124,9 @@ window.DADOS_PAINEL = {
     {
       "mes": "2026-12",
       "label": "12/26",
-      "geo_mes": 15590,
+      "geo_mes": 15598,
       "entregues_mes": 11332,
-      "geo_acum": 84138,
+      "geo_acum": 84146,
       "entregues_acum": 62025
     }
   ],
@@ -278,7 +278,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2026-12-17",
-      "qtd": 1605,
+      "qtd": 1613,
       "fim_de_semana": false
     }
   ],
@@ -455,13 +455,13 @@ window.DADOS_PAINEL = {
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 9,
       "geo_total": 15520,
-      "geo_feito": 571,
-      "geo_pendente": 14949,
+      "geo_feito": 579,
+      "geo_pendente": 14941,
       "pct_geo": 3.7,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 571,
-      "porteiras_pendentes": 14949,
+      "porteiras_em_geo": 579,
+      "porteiras_pendentes": 14941,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -3833,6 +3833,90 @@ window.DADOS_PAINEL = {
     },
     {
       "ordem": 6,
+      "key": "LARANJA DA TERRA",
+      "municipio": "Laranja da Terra",
+      "regional": "Sudoeste Serrana",
+      "status_planilha": "EM ANDAMENTO",
+      "proxima_fase": "",
+      "status_painel": "Em Geoprocessamento",
+      "concluido": false,
+      "prazo": "2026-12-17",
+      "geo_total": 1751,
+      "geo_feito": 1751,
+      "geo_pendente": 0,
+      "pct_geo": 100.0,
+      "final_total": 0,
+      "final_com_erd": 0,
+      "final_sem_erd": 0,
+      "final_revisados": 0,
+      "taxa_nao_enderecados": null,
+      "vias_km": 15.7,
+      "sem_acesso_api": null,
+      "sem_acesso_pct": null,
+      "bolsistas": {
+        "Gabrielle": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Helena": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Neide": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Helder": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Márcia": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Bete": {
+          "sinal": "🟡",
+          "concluido": false,
+          "total": 1751,
+          "feito": 1751,
+          "pendente": 0,
+          "pct": 100.0,
+          "hoje": 145
+        }
+      },
+      "previsao": {
+        "status_previsao": "Concluído",
+        "data_prevista": null,
+        "dias_uteis": 0
+      }
+    },
+    {
+      "ordem": 6,
       "key": "MARECHAL FLORIANO",
       "municipio": "Marechal Floriano",
       "regional": "Sudoeste Serrana",
@@ -4168,90 +4252,6 @@ window.DADOS_PAINEL = {
       }
     },
     {
-      "ordem": 6,
-      "key": "LARANJA DA TERRA",
-      "municipio": "Laranja da Terra",
-      "regional": "Sudoeste Serrana",
-      "status_planilha": "EM ANDAMENTO",
-      "proxima_fase": "",
-      "status_painel": "Em Geoprocessamento",
-      "concluido": false,
-      "prazo": "2026-12-17",
-      "geo_total": 1751,
-      "geo_feito": 1751,
-      "geo_pendente": 0,
-      "pct_geo": 100.0,
-      "final_total": 0,
-      "final_com_erd": 0,
-      "final_sem_erd": 0,
-      "final_revisados": 0,
-      "taxa_nao_enderecados": null,
-      "vias_km": 15.7,
-      "sem_acesso_api": null,
-      "sem_acesso_pct": null,
-      "bolsistas": {
-        "Gabrielle": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Helena": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Neide": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Helder": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Márcia": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Bete": {
-          "sinal": "🟡",
-          "concluido": false,
-          "total": 1751,
-          "feito": 1751,
-          "pendente": 0,
-          "pct": 100.0,
-          "hoje": 145
-        }
-      },
-      "previsao": {
-        "status_previsao": "Concluído",
-        "data_prevista": null,
-        "dias_uteis": 0
-      }
-    },
-    {
       "ordem": 7,
       "key": "BOM JESUS DO NORTE",
       "municipio": "Bom Jesus do Norte",
@@ -4346,9 +4346,9 @@ window.DADOS_PAINEL = {
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 690,
-      "geo_feito": 147,
-      "geo_pendente": 543,
-      "pct_geo": 21.3,
+      "geo_feito": 153,
+      "geo_pendente": 537,
+      "pct_geo": 22.2,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4407,10 +4407,10 @@ window.DADOS_PAINEL = {
           "sinal": "🔴",
           "concluido": false,
           "total": 116,
-          "feito": 31,
-          "pendente": 85,
-          "pct": 26.7,
-          "hoje": 31
+          "feito": 37,
+          "pendente": 79,
+          "pct": 31.9,
+          "hoje": 37
         }
       },
       "previsao": {
@@ -4598,9 +4598,9 @@ window.DADOS_PAINEL = {
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 824,
-      "geo_feito": 103,
-      "geo_pendente": 721,
-      "pct_geo": 12.5,
+      "geo_feito": 105,
+      "geo_pendente": 719,
+      "pct_geo": 12.7,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4650,10 +4650,10 @@ window.DADOS_PAINEL = {
           "sinal": "🟡",
           "concluido": false,
           "total": 136,
-          "feito": 103,
-          "pendente": 33,
-          "pct": 75.7,
-          "hoje": 103
+          "feito": 105,
+          "pendente": 31,
+          "pct": 77.2,
+          "hoje": 105
         },
         "Bete": {
           "sinal": "🔴",
@@ -13138,6 +13138,24 @@ window.DADOS_PAINEL = {
               }
             },
             {
+              "key": "SAO JOSE DO CALCADO",
+              "municipio": "Sao Jose do Calcado",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 113,
+              "feito": 113,
+              "pendente": 0,
+              "pct": 100.0,
+              "hoje": 113,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Concluído",
+                "data_prevista": null,
+                "dias_uteis": 0
+              }
+            },
+            {
               "key": "DIVINO DE SAO LOURENCO",
               "municipio": "Divino de Sao Lourenco",
               "regional": "Caparaó",
@@ -13325,24 +13343,6 @@ window.DADOS_PAINEL = {
                 "data_inicio": "2027-01-06",
                 "data_prevista": "2027-01-07",
                 "dias_uteis": 2
-              }
-            },
-            {
-              "key": "SAO JOSE DO CALCADO",
-              "municipio": "Sao Jose do Calcado",
-              "regional": "Caparaó",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 113,
-              "feito": 113,
-              "pendente": 0,
-              "pct": 100.0,
-              "hoje": 113,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
               }
             }
           ]
@@ -13825,8 +13825,8 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Márcia",
-      "feito_hoje": 150,
-      "ritmo_7d_aparado": 212.0,
+      "feito_hoje": 152,
+      "ritmo_7d_aparado": 212.4,
       "ultimos_7_dias": [
         {
           "data": "2026-12-11",
@@ -13860,7 +13860,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-17",
-          "qtd": 150,
+          "qtd": 152,
           "fim_de_semana": false
         }
       ],
@@ -13868,8 +13868,8 @@ window.DADOS_PAINEL = {
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 8,
       "regional_total": 2586,
-      "regional_feito": 363,
-      "regional_pendente": 2223,
+      "regional_feito": 365,
+      "regional_pendente": 2221,
       "meta_diaria_prazo": 278,
       "regionais": [
         {
@@ -14782,9 +14782,9 @@ window.DADOS_PAINEL = {
           "regional": "Caparaó",
           "concluida": false,
           "total": 2586,
-          "feito": 363,
-          "pendente": 2223,
-          "pct": 14.0,
+          "feito": 365,
+          "pendente": 2221,
+          "pct": 14.1,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 8,
           "meta_diaria": 297,
@@ -14856,10 +14856,10 @@ window.DADOS_PAINEL = {
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
               "total": 136,
-              "feito": 103,
-              "pendente": 33,
-              "pct": 75.7,
-              "hoje": 103,
+              "feito": 105,
+              "pendente": 31,
+              "pct": 77.2,
+              "hoje": 105,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -15500,8 +15500,8 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Bete",
-      "feito_hoje": 208,
-      "ritmo_7d_aparado": 249.4,
+      "feito_hoje": 214,
+      "ritmo_7d_aparado": 250.6,
       "ultimos_7_dias": [
         {
           "data": "2026-12-11",
@@ -15535,7 +15535,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-17",
-          "qtd": 208,
+          "qtd": 214,
           "fim_de_semana": false
         }
       ],
@@ -15543,9 +15543,9 @@ window.DADOS_PAINEL = {
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 8,
       "regional_total": 2580,
-      "regional_feito": 63,
-      "regional_pendente": 2517,
-      "meta_diaria_prazo": 315,
+      "regional_feito": 69,
+      "regional_pendente": 2511,
+      "meta_diaria_prazo": 314,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -16398,6 +16398,24 @@ window.DADOS_PAINEL = {
               }
             },
             {
+              "key": "LARANJA DA TERRA",
+              "municipio": "Laranja da Terra",
+              "regional": "Sudoeste Serrana",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 1751,
+              "feito": 1751,
+              "pendente": 0,
+              "pct": 100.0,
+              "hoje": 145,
+              "prazo": "2026-12-17",
+              "previsao": {
+                "status_previsao": "Concluído",
+                "data_prevista": null,
+                "dias_uteis": 0
+              }
+            },
+            {
               "key": "MARECHAL FLORIANO",
               "municipio": "Marechal Floriano",
               "regional": "Sudoeste Serrana",
@@ -16432,24 +16450,6 @@ window.DADOS_PAINEL = {
                 "data_prevista": null,
                 "dias_uteis": 0
               }
-            },
-            {
-              "key": "LARANJA DA TERRA",
-              "municipio": "Laranja da Terra",
-              "regional": "Sudoeste Serrana",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 1751,
-              "feito": 1751,
-              "pendente": 0,
-              "pct": 100.0,
-              "hoje": 145,
-              "prazo": "2026-12-17",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
             }
           ]
         },
@@ -16457,9 +16457,9 @@ window.DADOS_PAINEL = {
           "regional": "Caparaó",
           "concluida": false,
           "total": 2580,
-          "feito": 63,
-          "pendente": 2517,
-          "pct": 2.4,
+          "feito": 69,
+          "pendente": 2511,
+          "pct": 2.7,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 8,
           "meta_diaria": 323,
@@ -16471,16 +16471,34 @@ window.DADOS_PAINEL = {
           },
           "municipios": [
             {
+              "key": "BOM JESUS DO NORTE",
+              "municipio": "Bom Jesus do Norte",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 32,
+              "feito": 32,
+              "pendente": 0,
+              "pct": 100.0,
+              "hoje": 32,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Concluído",
+                "data_prevista": null,
+                "dias_uteis": 0
+              }
+            },
+            {
               "key": "JERONIMO MONTEIRO",
               "municipio": "Jeronimo Monteiro",
               "regional": "Caparaó",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 116,
-              "feito": 31,
-              "pendente": 85,
-              "pct": 26.7,
-              "hoje": 31,
+              "feito": 37,
+              "pendente": 79,
+              "pct": 31.9,
+              "hoje": 37,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -16677,24 +16695,6 @@ window.DADOS_PAINEL = {
                 "data_inicio": "2027-01-07",
                 "data_prevista": "2027-01-08",
                 "dias_uteis": 2
-              }
-            },
-            {
-              "key": "BOM JESUS DO NORTE",
-              "municipio": "Bom Jesus do Norte",
-              "regional": "Caparaó",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 32,
-              "feito": 32,
-              "pendente": 0,
-              "pct": 100.0,
-              "hoje": 32,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
               }
             }
           ]
