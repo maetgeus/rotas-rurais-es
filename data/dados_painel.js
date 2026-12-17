@@ -1,6 +1,6 @@
 window.DADOS_PAINEL = {
-  "atualizado_em": "2026-12-17T18:10:25-03:00",
-  "atualizado_br": "17/12/2026 18:10",
+  "atualizado_em": "2026-12-17T18:12:11-03:00",
+  "atualizado_br": "17/12/2026 18:12",
   "data_referencia": "2026-12-17",
   "regional_ativa": "Sudoeste Serrana",
   "api_maps_data": "14/12/2026",
@@ -11,10 +11,10 @@ window.DADOS_PAINEL = {
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 30,
     "geo_total": 123319,
-    "geo_feito": 84249,
-    "geo_pendente": 39070,
+    "geo_feito": 84253,
+    "geo_pendente": 39066,
     "pct_geo": 68.3,
-    "geo_hoje": 1617,
+    "geo_hoje": 1621,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
@@ -24,7 +24,7 @@ window.DADOS_PAINEL = {
     "vias_total_km": 6133.1,
     "vias_total_feicoes": 13607,
     "ritmo_7d_aparado": {
-      "media_diaria": 1199.4,
+      "media_diaria": 1200.2,
       "dias_considerados": 7,
       "amostra_7d": [
         {
@@ -53,7 +53,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-17",
-          "qtd": 1617
+          "qtd": 1621
         }
       ],
       "excluido_max": 1819,
@@ -124,9 +124,9 @@ window.DADOS_PAINEL = {
     {
       "mes": "2026-12",
       "label": "12/26",
-      "geo_mes": 15596,
+      "geo_mes": 15600,
       "entregues_mes": 11332,
-      "geo_acum": 84144,
+      "geo_acum": 84148,
       "entregues_acum": 62025
     }
   ],
@@ -278,7 +278,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2026-12-17",
-      "qtd": 1617,
+      "qtd": 1621,
       "fim_de_semana": false
     }
   ],
@@ -455,13 +455,13 @@ window.DADOS_PAINEL = {
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 9,
       "geo_total": 15520,
-      "geo_feito": 584,
-      "geo_pendente": 14936,
+      "geo_feito": 588,
+      "geo_pendente": 14932,
       "pct_geo": 3.8,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 584,
-      "porteiras_pendentes": 14936,
+      "porteiras_em_geo": 588,
+      "porteiras_pendentes": 14932,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -3665,6 +3665,90 @@ window.DADOS_PAINEL = {
     },
     {
       "ordem": 6,
+      "key": "LARANJA DA TERRA",
+      "municipio": "Laranja da Terra",
+      "regional": "Sudoeste Serrana",
+      "status_planilha": "EM ANDAMENTO",
+      "proxima_fase": "",
+      "status_painel": "Em Geoprocessamento",
+      "concluido": false,
+      "prazo": "2026-12-17",
+      "geo_total": 1751,
+      "geo_feito": 1751,
+      "geo_pendente": 0,
+      "pct_geo": 100.0,
+      "final_total": 0,
+      "final_com_erd": 0,
+      "final_sem_erd": 0,
+      "final_revisados": 0,
+      "taxa_nao_enderecados": null,
+      "vias_km": 15.7,
+      "sem_acesso_api": null,
+      "sem_acesso_pct": null,
+      "bolsistas": {
+        "Gabrielle": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Helena": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Neide": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Helder": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Márcia": {
+          "sinal": "🔵",
+          "concluido": true,
+          "total": 0,
+          "feito": 0,
+          "pendente": 0,
+          "pct": null,
+          "hoje": 0
+        },
+        "Bete": {
+          "sinal": "🟡",
+          "concluido": false,
+          "total": 1751,
+          "feito": 1751,
+          "pendente": 0,
+          "pct": 100.0,
+          "hoje": 145
+        }
+      },
+      "previsao": {
+        "status_previsao": "Concluído",
+        "data_prevista": null,
+        "dias_uteis": 0
+      }
+    },
+    {
+      "ordem": 6,
       "key": "AFONSO CLAUDIO",
       "municipio": "Afonso Claudio",
       "regional": "Sudoeste Serrana",
@@ -3823,90 +3907,6 @@ window.DADOS_PAINEL = {
           "pendente": 0,
           "pct": null,
           "hoje": 0
-        }
-      },
-      "previsao": {
-        "status_previsao": "Concluído",
-        "data_prevista": null,
-        "dias_uteis": 0
-      }
-    },
-    {
-      "ordem": 6,
-      "key": "LARANJA DA TERRA",
-      "municipio": "Laranja da Terra",
-      "regional": "Sudoeste Serrana",
-      "status_planilha": "EM ANDAMENTO",
-      "proxima_fase": "",
-      "status_painel": "Em Geoprocessamento",
-      "concluido": false,
-      "prazo": "2026-12-17",
-      "geo_total": 1751,
-      "geo_feito": 1751,
-      "geo_pendente": 0,
-      "pct_geo": 100.0,
-      "final_total": 0,
-      "final_com_erd": 0,
-      "final_sem_erd": 0,
-      "final_revisados": 0,
-      "taxa_nao_enderecados": null,
-      "vias_km": 15.7,
-      "sem_acesso_api": null,
-      "sem_acesso_pct": null,
-      "bolsistas": {
-        "Gabrielle": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Helena": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Neide": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Helder": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Márcia": {
-          "sinal": "🔵",
-          "concluido": true,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pct": null,
-          "hoje": 0
-        },
-        "Bete": {
-          "sinal": "🟡",
-          "concluido": false,
-          "total": 1751,
-          "feito": 1751,
-          "pendente": 0,
-          "pct": 100.0,
-          "hoje": 145
         }
       },
       "previsao": {
@@ -4346,9 +4346,9 @@ window.DADOS_PAINEL = {
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 690,
-      "geo_feito": 156,
-      "geo_pendente": 534,
-      "pct_geo": 22.6,
+      "geo_feito": 160,
+      "geo_pendente": 530,
+      "pct_geo": 23.2,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4407,10 +4407,10 @@ window.DADOS_PAINEL = {
           "sinal": "🔴",
           "concluido": false,
           "total": 116,
-          "feito": 40,
-          "pendente": 76,
-          "pct": 34.5,
-          "hoje": 40
+          "feito": 44,
+          "pendente": 72,
+          "pct": 37.9,
+          "hoje": 44
         }
       },
       "previsao": {
@@ -8102,14 +8102,14 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "JERONIMO MONTEIRO",
-              "municipio": "Jeronimo Monteiro",
+              "key": "SAO JOSE DO CALCADO",
+              "municipio": "Sao Jose do Calcado",
               "regional": "Caparaó",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 114,
+              "total": 112,
               "feito": 0,
-              "pendente": 114,
+              "pendente": 112,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-05",
@@ -8121,14 +8121,14 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "SAO JOSE DO CALCADO",
-              "municipio": "Sao Jose do Calcado",
+              "key": "JERONIMO MONTEIRO",
+              "municipio": "Jeronimo Monteiro",
               "regional": "Caparaó",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 112,
+              "total": 114,
               "feito": 0,
-              "pendente": 112,
+              "pendente": 114,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-05",
@@ -8482,20 +8482,20 @@ window.DADOS_PAINEL = {
           },
           "municipios": [
             {
-              "key": "ANCHIETA",
-              "municipio": "Anchieta",
+              "key": "PIUMA",
+              "municipio": "Piuma",
               "regional": "Litoral Sul",
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
-              "total": 142,
+              "total": 25,
               "feito": 0,
-              "pendente": 142,
+              "pendente": 25,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
+                "data_inicio": "2027-01-11",
                 "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
@@ -8520,25 +8520,6 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "PIUMA",
-              "municipio": "Piuma",
-              "regional": "Litoral Sul",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 25,
-              "feito": 0,
-              "pendente": 25,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-29",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-11",
-                "data_prevista": "2027-01-12",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "RIO NOVO DO SUL",
               "municipio": "Rio Novo do Sul",
               "regional": "Litoral Sul",
@@ -8547,6 +8528,25 @@ window.DADOS_PAINEL = {
               "total": 132,
               "feito": 0,
               "pendente": 132,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-29",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-12",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "ANCHIETA",
+              "municipio": "Anchieta",
+              "regional": "Litoral Sul",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 142,
+              "feito": 0,
+              "pendente": 142,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-29",
@@ -8671,6 +8671,25 @@ window.DADOS_PAINEL = {
               }
             },
             {
+              "key": "VILA VELHA",
+              "municipio": "Vila Velha",
+              "regional": "Metropolitana",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 33,
+              "feito": 0,
+              "pendente": 33,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-02-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-18",
+                "dias_uteis": 1
+              }
+            },
+            {
               "key": "CARIACICA",
               "municipio": "Cariacica",
               "regional": "Metropolitana",
@@ -8679,25 +8698,6 @@ window.DADOS_PAINEL = {
               "total": 84,
               "feito": 0,
               "pendente": 84,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-02-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-18",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "FUNDAO",
-              "municipio": "Fundao",
-              "regional": "Metropolitana",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 116,
-              "feito": 0,
-              "pendente": 116,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-02-05",
@@ -8747,20 +8747,20 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "VILA VELHA",
-              "municipio": "Vila Velha",
+              "key": "FUNDAO",
+              "municipio": "Fundao",
               "regional": "Metropolitana",
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
-              "total": 33,
+              "total": 116,
               "feito": 0,
-              "pendente": 33,
+              "pendente": 116,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-15",
+                "data_inicio": "2027-01-18",
                 "data_prevista": "2027-01-18",
                 "dias_uteis": 1
               }
@@ -9782,14 +9782,14 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "JERONIMO MONTEIRO",
-              "municipio": "Jeronimo Monteiro",
+              "key": "SAO JOSE DO CALCADO",
+              "municipio": "Sao Jose do Calcado",
               "regional": "Caparaó",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 114,
+              "total": 113,
               "feito": 0,
-              "pendente": 114,
+              "pendente": 113,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-05",
@@ -9801,14 +9801,14 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "SAO JOSE DO CALCADO",
-              "municipio": "Sao Jose do Calcado",
+              "key": "JERONIMO MONTEIRO",
+              "municipio": "Jeronimo Monteiro",
               "regional": "Caparaó",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 113,
+              "total": 114,
               "feito": 0,
-              "pendente": 113,
+              "pendente": 114,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-05",
@@ -10162,25 +10162,6 @@ window.DADOS_PAINEL = {
           },
           "municipios": [
             {
-              "key": "MARATAIZES",
-              "municipio": "Marataizes",
-              "regional": "Litoral Sul",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 82,
-              "feito": 0,
-              "pendente": 82,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-29",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-26",
-                "data_prevista": "2027-01-26",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "PIUMA",
               "municipio": "Piuma",
               "regional": "Litoral Sul",
@@ -10195,6 +10176,25 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-25",
+                "data_prevista": "2027-01-26",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "MARATAIZES",
+              "municipio": "Marataizes",
+              "regional": "Litoral Sul",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 82,
+              "feito": 0,
+              "pendente": 82,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-29",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-26",
                 "data_prevista": "2027-01-26",
                 "dias_uteis": 1
               }
@@ -10351,6 +10351,25 @@ window.DADOS_PAINEL = {
               }
             },
             {
+              "key": "VILA VELHA",
+              "municipio": "Vila Velha",
+              "regional": "Metropolitana",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 34,
+              "feito": 0,
+              "pendente": 34,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-02-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-02-01",
+                "data_prevista": "2027-02-02",
+                "dias_uteis": 1
+              }
+            },
+            {
               "key": "CARIACICA",
               "municipio": "Cariacica",
               "regional": "Metropolitana",
@@ -10389,21 +10408,21 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "VILA VELHA",
-              "municipio": "Vila Velha",
+              "key": "VIANA",
+              "municipio": "Viana",
               "regional": "Metropolitana",
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
-              "total": 34,
+              "total": 98,
               "feito": 0,
-              "pendente": 34,
+              "pendente": 98,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-02-01",
-                "data_prevista": "2027-02-02",
+                "data_inicio": "2027-02-02",
+                "data_prevista": "2027-02-03",
                 "dias_uteis": 1
               }
             },
@@ -10422,25 +10441,6 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-02-03",
-                "data_prevista": "2027-02-03",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "VIANA",
-              "municipio": "Viana",
-              "regional": "Metropolitana",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 98,
-              "feito": 0,
-              "pendente": 98,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-02-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-02-02",
                 "data_prevista": "2027-02-03",
                 "dias_uteis": 1
               }
@@ -11461,14 +11461,14 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "JERONIMO MONTEIRO",
-              "municipio": "Jeronimo Monteiro",
+              "key": "SAO JOSE DO CALCADO",
+              "municipio": "Sao Jose do Calcado",
               "regional": "Caparaó",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 115,
+              "total": 113,
               "feito": 0,
-              "pendente": 115,
+              "pendente": 113,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-05",
@@ -11480,14 +11480,14 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "SAO JOSE DO CALCADO",
-              "municipio": "Sao Jose do Calcado",
+              "key": "JERONIMO MONTEIRO",
+              "municipio": "Jeronimo Monteiro",
               "regional": "Caparaó",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 113,
+              "total": 115,
               "feito": 0,
-              "pendente": 113,
+              "pendente": 115,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-05",
@@ -11841,25 +11841,6 @@ window.DADOS_PAINEL = {
           },
           "municipios": [
             {
-              "key": "MARATAIZES",
-              "municipio": "Marataizes",
-              "regional": "Litoral Sul",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 81,
-              "feito": 0,
-              "pendente": 81,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-29",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-20",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "PIUMA",
               "municipio": "Piuma",
               "regional": "Litoral Sul",
@@ -11874,6 +11855,25 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-20",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "MARATAIZES",
+              "municipio": "Marataizes",
+              "regional": "Litoral Sul",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 81,
+              "feito": 0,
+              "pendente": 81,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-29",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-20",
                 "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
@@ -12030,6 +12030,25 @@ window.DADOS_PAINEL = {
               }
             },
             {
+              "key": "VILA VELHA",
+              "municipio": "Vila Velha",
+              "regional": "Metropolitana",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 33,
+              "feito": 0,
+              "pendente": 33,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-02-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-26",
+                "data_prevista": "2027-01-27",
+                "dias_uteis": 1
+              }
+            },
+            {
               "key": "CARIACICA",
               "municipio": "Cariacica",
               "regional": "Metropolitana",
@@ -12068,21 +12087,21 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "VILA VELHA",
-              "municipio": "Vila Velha",
+              "key": "VIANA",
+              "municipio": "Viana",
               "regional": "Metropolitana",
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
-              "total": 33,
+              "total": 98,
               "feito": 0,
-              "pendente": 33,
+              "pendente": 98,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-26",
-                "data_prevista": "2027-01-27",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-28",
                 "dias_uteis": 1
               }
             },
@@ -12101,25 +12120,6 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-28",
-                "data_prevista": "2027-01-28",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "VIANA",
-              "municipio": "Viana",
-              "regional": "Metropolitana",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 98,
-              "feito": 0,
-              "pendente": 98,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-02-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-27",
                 "data_prevista": "2027-01-28",
                 "dias_uteis": 1
               }
@@ -13156,25 +13156,6 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "DIVINO DE SAO LOURENCO",
-              "municipio": "Divino de Sao Lourenco",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 131,
-              "feito": 0,
-              "pendente": 131,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-18",
-                "data_prevista": "2026-12-18",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "JERONIMO MONTEIRO",
               "municipio": "Jeronimo Monteiro",
               "regional": "Caparaó",
@@ -13189,6 +13170,25 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-17",
+                "data_prevista": "2026-12-18",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "DIVINO DE SAO LOURENCO",
+              "municipio": "Divino de Sao Lourenco",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 131,
+              "feito": 0,
+              "pendente": 131,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2026-12-18",
                 "data_prevista": "2026-12-18",
                 "dias_uteis": 1
               }
@@ -13213,25 +13213,6 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "GUACUI",
-              "municipio": "Guacui",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 212,
-              "feito": 0,
-              "pendente": 212,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-22",
-                "data_prevista": "2026-12-22",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "IBITIRAMA",
               "municipio": "Ibitirama",
               "regional": "Caparaó",
@@ -13246,6 +13227,25 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2026-12-21",
+                "data_prevista": "2026-12-22",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "GUACUI",
+              "municipio": "Guacui",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 212,
+              "feito": 0,
+              "pendente": 212,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2026-12-22",
                 "data_prevista": "2026-12-22",
                 "dias_uteis": 1
               }
@@ -13517,25 +13517,6 @@ window.DADOS_PAINEL = {
           },
           "municipios": [
             {
-              "key": "MARATAIZES",
-              "municipio": "Marataizes",
-              "regional": "Litoral Sul",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 81,
-              "feito": 0,
-              "pendente": 81,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-29",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-19",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "PIUMA",
               "municipio": "Piuma",
               "regional": "Litoral Sul",
@@ -13550,6 +13531,25 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-18",
+                "data_prevista": "2027-01-19",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "MARATAIZES",
+              "municipio": "Marataizes",
+              "regional": "Litoral Sul",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 81,
+              "feito": 0,
+              "pendente": 81,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-29",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-19",
                 "data_prevista": "2027-01-19",
                 "dias_uteis": 1
               }
@@ -13706,6 +13706,25 @@ window.DADOS_PAINEL = {
               }
             },
             {
+              "key": "VILA VELHA",
+              "municipio": "Vila Velha",
+              "regional": "Metropolitana",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 32,
+              "feito": 0,
+              "pendente": 32,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-02-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-25",
+                "data_prevista": "2027-01-26",
+                "dias_uteis": 1
+              }
+            },
+            {
               "key": "CARIACICA",
               "municipio": "Cariacica",
               "regional": "Metropolitana",
@@ -13744,21 +13763,21 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "VILA VELHA",
-              "municipio": "Vila Velha",
+              "key": "VIANA",
+              "municipio": "Viana",
               "regional": "Metropolitana",
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
-              "total": 32,
+              "total": 99,
               "feito": 0,
-              "pendente": 32,
+              "pendente": 99,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-25",
-                "data_prevista": "2027-01-26",
+                "data_inicio": "2027-01-26",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -13777,25 +13796,6 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-27",
-                "data_prevista": "2027-01-27",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "VIANA",
-              "municipio": "Viana",
-              "regional": "Metropolitana",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 99,
-              "feito": 0,
-              "pendente": 99,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-02-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-26",
                 "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
@@ -15192,25 +15192,6 @@ window.DADOS_PAINEL = {
           },
           "municipios": [
             {
-              "key": "MARATAIZES",
-              "municipio": "Marataizes",
-              "regional": "Litoral Sul",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 81,
-              "feito": 0,
-              "pendente": 81,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-29",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-25",
-                "data_prevista": "2027-01-25",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "PIUMA",
               "municipio": "Piuma",
               "regional": "Litoral Sul",
@@ -15230,21 +15211,21 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "ANCHIETA",
-              "municipio": "Anchieta",
+              "key": "MARATAIZES",
+              "municipio": "Marataizes",
               "regional": "Litoral Sul",
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
-              "total": 143,
+              "total": 81,
               "feito": 0,
-              "pendente": 143,
+              "pendente": 81,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-26",
-                "data_prevista": "2027-01-26",
+                "data_inicio": "2027-01-25",
+                "data_prevista": "2027-01-25",
                 "dias_uteis": 1
               }
             },
@@ -15263,6 +15244,25 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-25",
+                "data_prevista": "2027-01-26",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "ANCHIETA",
+              "municipio": "Anchieta",
+              "regional": "Litoral Sul",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 143,
+              "feito": 0,
+              "pendente": 143,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-29",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-26",
                 "data_prevista": "2027-01-26",
                 "dias_uteis": 1
               }
@@ -15381,25 +15381,6 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "CARIACICA",
-              "municipio": "Cariacica",
-              "regional": "Metropolitana",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 87,
-              "feito": 0,
-              "pendente": 87,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-02-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-02-03",
-                "data_prevista": "2027-02-03",
-                "dias_uteis": 1
-              }
-            },
-            {
               "key": "VILA VELHA",
               "municipio": "Vila Velha",
               "regional": "Metropolitana",
@@ -15414,6 +15395,25 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-02-02",
+                "data_prevista": "2027-02-03",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "CARIACICA",
+              "municipio": "Cariacica",
+              "regional": "Metropolitana",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 87,
+              "feito": 0,
+              "pendente": 87,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-02-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-02-03",
                 "data_prevista": "2027-02-03",
                 "dias_uteis": 1
               }
@@ -15500,8 +15500,8 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Bete",
-      "feito_hoje": 217,
-      "ritmo_7d_aparado": 251.2,
+      "feito_hoje": 221,
+      "ritmo_7d_aparado": 252.0,
       "ultimos_7_dias": [
         {
           "data": "2026-12-11",
@@ -15535,7 +15535,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-17",
-          "qtd": 217,
+          "qtd": 221,
           "fim_de_semana": false
         }
       ],
@@ -15543,9 +15543,9 @@ window.DADOS_PAINEL = {
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 8,
       "regional_total": 2580,
-      "regional_feito": 72,
-      "regional_pendente": 2508,
-      "meta_diaria_prazo": 314,
+      "regional_feito": 76,
+      "regional_pendente": 2504,
+      "meta_diaria_prazo": 313,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -16457,9 +16457,9 @@ window.DADOS_PAINEL = {
           "regional": "Caparaó",
           "concluida": false,
           "total": 2580,
-          "feito": 72,
-          "pendente": 2508,
-          "pct": 2.8,
+          "feito": 76,
+          "pendente": 2504,
+          "pct": 2.9,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 8,
           "meta_diaria": 323,
@@ -16495,10 +16495,10 @@ window.DADOS_PAINEL = {
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 116,
-              "feito": 40,
-              "pendente": 76,
-              "pct": 34.5,
-              "hoje": 40,
+              "feito": 44,
+              "pendente": 72,
+              "pct": 37.9,
+              "hoje": 44,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -16712,8 +16712,8 @@ window.DADOS_PAINEL = {
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2027-01-08",
-            "data_prevista": "2027-01-20",
-            "dias_uteis": 8
+            "data_prevista": "2027-01-19",
+            "dias_uteis": 7
           },
           "municipios": [
             {
@@ -16845,7 +16845,7 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-20",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 2
               }
             }
@@ -16863,30 +16863,11 @@ window.DADOS_PAINEL = {
           "meta_diaria": 53,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-20",
-            "data_prevista": "2027-01-28",
+            "data_inicio": "2027-01-19",
+            "data_prevista": "2027-01-27",
             "dias_uteis": 6
           },
           "municipios": [
-            {
-              "key": "MARATAIZES",
-              "municipio": "Marataizes",
-              "regional": "Litoral Sul",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 81,
-              "feito": 0,
-              "pendente": 81,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-01-29",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-21",
-                "dias_uteis": 1
-              }
-            },
             {
               "key": "PIUMA",
               "municipio": "Piuma",
@@ -16901,8 +16882,27 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-20",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "MARATAIZES",
+              "municipio": "Marataizes",
+              "regional": "Litoral Sul",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 81,
+              "feito": 0,
+              "pendente": 81,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-29",
+              "previsao": {
+                "status_previsao": "Estimado",
                 "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-21",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -16920,8 +16920,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -16939,8 +16939,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-22",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 1
               }
             },
@@ -16958,8 +16958,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-22",
-                "data_prevista": "2027-01-25",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -16977,8 +16977,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-25",
-                "data_prevista": "2027-01-25",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -16996,8 +16996,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-25",
-                "data_prevista": "2027-01-26",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-25",
                 "dias_uteis": 1
               }
             },
@@ -17015,8 +17015,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-26",
-                "data_prevista": "2027-01-28",
+                "data_inicio": "2027-01-25",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 2
               }
             }
@@ -17034,8 +17034,8 @@ window.DADOS_PAINEL = {
           "meta_diaria": 21,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-28",
-            "data_prevista": "2027-02-02",
+            "data_inicio": "2027-01-27",
+            "data_prevista": "2027-02-01",
             "dias_uteis": 3
           },
           "municipios": [
@@ -17058,6 +17058,25 @@ window.DADOS_PAINEL = {
               }
             },
             {
+              "key": "VILA VELHA",
+              "municipio": "Vila Velha",
+              "regional": "Metropolitana",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 33,
+              "feito": 0,
+              "pendente": 33,
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-02-05",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-28",
+                "dias_uteis": 1
+              }
+            },
+            {
               "key": "CARIACICA",
               "municipio": "Cariacica",
               "regional": "Metropolitana",
@@ -17071,8 +17090,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-29",
-                "data_prevista": "2027-01-29",
+                "data_inicio": "2027-01-28",
+                "data_prevista": "2027-01-28",
                 "dias_uteis": 1
               }
             },
@@ -17090,20 +17109,20 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-29",
-                "data_prevista": "2027-01-29",
+                "data_inicio": "2027-01-28",
+                "data_prevista": "2027-01-28",
                 "dias_uteis": 1
               }
             },
             {
-              "key": "VILA VELHA",
-              "municipio": "Vila Velha",
+              "key": "VIANA",
+              "municipio": "Viana",
               "regional": "Metropolitana",
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
-              "total": 33,
+              "total": 99,
               "feito": 0,
-              "pendente": 33,
+              "pendente": 99,
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-02-05",
@@ -17128,27 +17147,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-02-01",
-                "data_prevista": "2027-02-01",
-                "dias_uteis": 1
-              }
-            },
-            {
-              "key": "VIANA",
-              "municipio": "Viana",
-              "regional": "Metropolitana",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 99,
-              "feito": 0,
-              "pendente": 99,
-              "pct": 0.0,
-              "hoje": 0,
-              "prazo": "2027-02-05",
-              "previsao": {
-                "status_previsao": "Estimado",
                 "data_inicio": "2027-01-29",
-                "data_prevista": "2027-02-01",
+                "data_prevista": "2027-01-29",
                 "dias_uteis": 1
               }
             },
@@ -17166,8 +17166,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-02-01",
-                "data_prevista": "2027-02-02",
+                "data_inicio": "2027-01-29",
+                "data_prevista": "2027-02-01",
                 "dias_uteis": 1
               }
             }
