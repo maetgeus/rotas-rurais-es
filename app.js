@@ -516,9 +516,9 @@ function renderPrevisaoGeral() {
         const rowCls = isDone ? "row-done" : "";
         const semAc = m.sem_acesso_api !== null && m.sem_acesso_api !== undefined ? fmtInt(m.sem_acesso_api) : "-";
         const faltam = m.geo_pendente_real !== undefined ? m.geo_pendente_real : m.geo_pendente;
-        const faltamHtml = faltam > 0
-          ? `<button type="button" class="faltam-btn ${isDone ? "faltam-warn" : ""}" data-mun-key="${m.key}" title="Clique para ver os 20 primeiros códigos pendentes">${fmtInt(faltam)}</button>`
-          : fmtInt(0);
+        const faltamHtml = isDone && faltam > 0
+          ? `<button type="button" class="faltam-btn faltam-warn" data-mun-key="${m.key}" title="Clique para ver os 20 primeiros códigos pendentes">${fmtInt(faltam)}</button>`
+          : fmtInt(faltam);
         return `
         <tr class="${rowCls}">
           <td><strong>${m.municipio}</strong></td>
@@ -863,9 +863,9 @@ function renderPrevisaoInd(b) {
           ? `<span class="pill pill-green">Concluído</span>`
           : prevPill(m.previsao, m.prazo, emAnd);
         const faltam = m.pendente_real !== undefined ? m.pendente_real : m.pendente;
-        const faltamHtml = faltam > 0
-          ? `<button type="button" class="faltam-btn ${isDone ? "faltam-warn" : ""}" data-mun-key="${m.key}" title="Clique para ver os 20 primeiros códigos pendentes">${fmtInt(faltam)}</button>`
-          : fmtInt(0);
+        const faltamHtml = isDone && faltam > 0
+          ? `<button type="button" class="faltam-btn faltam-warn" data-mun-key="${m.key}" title="Clique para ver os 20 primeiros códigos pendentes">${fmtInt(faltam)}</button>`
+          : fmtInt(faltam);
         return `
         <tr class="${rowCls}">
           <td><strong>${m.municipio}</strong></td>
