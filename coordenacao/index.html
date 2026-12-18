@@ -7,7 +7,7 @@
   <title>Coordenação — Rotas Rurais ES</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css?v=4" />
   <style>
     .coord-page {
@@ -19,121 +19,306 @@
       .coord-page { padding: 16px 14px 40px; }
     }
 
-    /* Cards dos 6 bolsistas */
+    /* Grade de cartas 3D */
     .bols-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-      margin-bottom: 24px;
+      gap: 18px;
+      margin-bottom: 26px;
     }
-    @media (max-width: 1020px) {
+    @media (max-width: 1100px) {
       .bols-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 640px) {
       .bols-grid { grid-template-columns: 1fr; }
     }
-    .b-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px 20px;
+
+    .card-scene {
+      perspective: 1200px;
+      height: 228px;
+      cursor: pointer;
+      transition: opacity 0.22s ease, transform 0.2s ease;
+    }
+    .card-scene:hover {
+      transform: translateY(-3px);
+    }
+    .card-scene.dimmed {
+      opacity: 0.4;
+    }
+    .card-scene.dimmed:hover {
+      opacity: 0.85;
+    }
+
+    .card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.58s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .card-scene.flipped .card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .card-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 18px;
+      padding: 18px 20px 16px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
-      cursor: pointer;
-      transition: border-color 0.15s ease, opacity 0.15s ease, transform 0.12s ease;
+      justify-content: space-between;
+      overflow: hidden;
+      background:
+        radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--accent) 16%, transparent) 0%, transparent 60%),
+        linear-gradient(155deg, var(--surface) 0%, var(--surface-alt) 100%);
+      border: 1px solid color-mix(in srgb, var(--accent) 32%, var(--border));
+      box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.24),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
     }
-    .b-card:hover {
-      border-color: #475569;
-      transform: translateY(-1px);
+    .card-face::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 35%, transparent));
     }
-    .b-card.dimmed {
-      opacity: 0.42;
+    .card-face::after {
+      content: "";
+      position: absolute;
+      inset: -40% -20%;
+      background: linear-gradient(115deg, transparent 42%, rgba(255, 255, 255, 0.05) 50%, transparent 58%);
+      transform: translateX(-60%);
+      transition: transform 0.65s ease;
+      pointer-events: none;
     }
-    .b-card-head {
+    .card-scene:hover .card-face::after {
+      transform: translateX(60%);
+    }
+
+    .card-back {
+      transform: rotateY(180deg);
+      border-color: var(--accent);
+      box-shadow:
+        0 12px 32px color-mix(in srgb, var(--accent) 22%, rgba(0, 0, 0, 0.35)),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    /* Cabeçalho da carta */
+    .c-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
+      position: relative;
+      z-index: 1;
     }
-    .b-name-wrap {
+    .c-id {
       display: flex;
       align-items: center;
-      gap: 9px;
+      gap: 10px;
       min-width: 0;
     }
-    .b-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 999px;
-      flex: 0 0 10px;
+    .c-rank {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      font-size: 12px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 28px;
+      background: color-mix(in srgb, var(--accent) 18%, var(--surface));
+      border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+      color: var(--accent);
+      letter-spacing: -0.02em;
     }
-    .b-name {
-      font-size: 15.5px;
-      font-weight: 700;
+    .c-rank.rank-1 {
+      background: linear-gradient(135deg, rgba(250, 204, 21, 0.25), rgba(245, 158, 11, 0.12));
+      border-color: rgba(250, 204, 21, 0.6);
+      color: #fde047;
+    }
+    .c-rank.rank-2 {
+      background: linear-gradient(135deg, rgba(226, 232, 240, 0.2), rgba(148, 163, 184, 0.1));
+      border-color: rgba(203, 213, 225, 0.5);
+      color: #e2e8f0;
+    }
+    .c-rank.rank-3 {
+      background: linear-gradient(135deg, rgba(251, 146, 60, 0.22), rgba(194, 65, 12, 0.1));
+      border-color: rgba(251, 146, 60, 0.5);
+      color: #fdba74;
+    }
+    .c-name {
+      font-size: 16.5px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
       color: var(--text);
     }
+
     .trend-pill {
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
-      padding: 3px 9px;
+      padding: 4px 9px;
       border-radius: 999px;
       white-space: nowrap;
       display: inline-flex;
       align-items: center;
       gap: 4px;
+      letter-spacing: 0.01em;
     }
     .trend-up {
-      background: rgba(16, 185, 129, 0.14);
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(16, 185, 129, 0.35);
       color: #34d399;
     }
     .trend-down {
-      background: rgba(239, 68, 68, 0.14);
+      background: rgba(239, 68, 68, 0.16);
+      border: 1px solid rgba(239, 68, 68, 0.35);
       color: #f87171;
     }
     .trend-flat {
       background: rgba(148, 163, 184, 0.14);
+      border: 1px solid rgba(148, 163, 184, 0.28);
       color: var(--muted);
     }
-    .b-metrics {
+
+    /* Stats da frente */
+    .c-stats {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
+      position: relative;
+      z-index: 1;
     }
-    .b-metric-label {
-      font-size: 11px;
-      font-weight: 600;
+    .c-stat-box {
+      background: rgba(15, 23, 42, 0.28);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+    [data-theme="light"] .c-stat-box {
+      background: rgba(241, 245, 249, 0.75);
+      border-color: rgba(15, 23, 42, 0.08);
+    }
+    .c-stat-label {
+      font-size: 10.5px;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.06em;
       color: var(--muted);
-      margin-bottom: 3px;
+      margin-bottom: 4px;
     }
-    .b-metric-val {
-      font-size: 24px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
+    .c-stat-val {
+      font-size: 25px;
+      font-weight: 900;
+      letter-spacing: -0.025em;
       color: var(--text);
-      line-height: 1.1;
+      line-height: 1.05;
     }
-    .b-metric-val small {
-      font-size: 12.5px;
+    .c-stat-val.accent {
+      color: var(--accent);
+    }
+    .c-stat-val small {
+      font-size: 12px;
       font-weight: 600;
       color: var(--muted);
       margin-left: 2px;
     }
-    .b-foot {
+
+    /* Barra de meta do dia */
+    .c-meta-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      position: relative;
+      z-index: 1;
+    }
+    .c-meta-track {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.16);
+      overflow: hidden;
+    }
+    .c-meta-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 70%, #ffffff));
+      transition: width 0.35s ease;
+    }
+    .c-foot {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--muted);
-      padding-top: 10px;
-      border-top: 1px solid var(--row-border);
     }
-    .b-foot strong {
+    .c-foot strong {
       color: var(--text);
       font-weight: 600;
     }
+    .c-flip-hint {
+      font-size: 11px;
+      color: var(--accent);
+      font-weight: 600;
+      opacity: 0.85;
+    }
+
+    /* Verso da carta */
+    .back-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      position: relative;
+      z-index: 1;
+    }
+    .back-item {
+      background: rgba(15, 23, 42, 0.34);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 10px;
+      padding: 8px 11px;
+    }
+    [data-theme="light"] .back-item {
+      background: rgba(241, 245, 249, 0.85);
+      border-color: rgba(15, 23, 42, 0.08);
+    }
+    .back-label {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+    .back-val {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.2;
+    }
+    .back-val small {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-left: 3px;
+    }
+    .back-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--muted);
+      padding-top: 6px;
+      border-top: 1px solid rgba(148, 163, 184, 0.14);
+      position: relative;
+      z-index: 1;
+    }
+    .back-foot strong { color: var(--text); }
 
     /* Painel do gráfico de evolução */
     .chart-controls {
@@ -141,68 +326,6 @@
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
-    }
-    .filter-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-bottom: 16px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--row-border);
-    }
-    .bols-chips {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .bols-chip {
-      border: 1px solid var(--border);
-      background: var(--surface-alt);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 12.5px;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 999px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      transition: all 0.14s ease;
-    }
-    .bols-chip:hover {
-      border-color: #64748b;
-    }
-    .bols-chip.off {
-      opacity: 0.35;
-      background: transparent;
-    }
-    .bols-chip .c-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 999px;
-    }
-    .quick-btns {
-      display: flex;
-      gap: 6px;
-    }
-    .quick-btn {
-      border: 1px solid var(--border);
-      background: transparent;
-      color: var(--muted);
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 600;
-      padding: 5px 10px;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-    .quick-btn:hover {
-      color: var(--text);
-      border-color: #64748b;
     }
     .coord-chart-box {
       position: relative;
@@ -230,7 +353,7 @@
 
     <section class="panel">
       <div class="panel-head wrap">
-        <h2>Evolução por Bolsista</h2>
+        <h2 id="chart-title">Evolução por Bolsista</h2>
         <div class="chart-controls">
           <div class="toggle-group" id="mode-toggle">
             <button class="toggle-btn active" data-mode="diario">Diário</button>
@@ -251,6 +374,6 @@
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
-  <script src="coordenacao.js?v=3"></script>
+  <script src="coordenacao.js?v=4"></script>
 </body>
 </html>

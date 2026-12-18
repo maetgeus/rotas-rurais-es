@@ -14,7 +14,7 @@ let DATA = null;
 let chartCoord = null;
 let chartMode = "diario"; // "diario" | "acum"
 let chartDays = 15;       // 7 | 15 | 30
-let activeBols = new Set();
+let focusedBols = null;   // null = todos no gráfico; string = só essa pessoa (e card virado!)
 
 function fmtInt(n) {
   if (n === null || n === undefined || Number.isNaN(Number(n))) return "-";
@@ -30,6 +30,12 @@ function fmtShortDate(iso) {
   if (!iso) return "-";
   const [, m, d] = iso.split("-");
   return `${d}/${m}`;
+}
+
+function fmtFullDate(iso) {
+  if (!iso) return "-";
+  const [y, m, d] = iso.split("-");
+  return `${d}/${m}/${y}`;
 }
 
 function getColor(nome, idx) {
@@ -77,69 +83,153 @@ function renderTrendBadge(t) {
   const pct = t.variacao_pct || 0;
   const sign = pct > 0 ? "+" : "";
   if (t.direcao === "ascendente") {
-    return `<span class="trend-pill trend-up" title="Média recente (${fmtDec(t.media_recente, 0)}/d) vs anterior (${fmtDec(t.media_anterior, 0)}/d)">↗ Ascendente ${sign}${fmtDec(pct, 0)}%</span>`;
+    return `<span class="trend-pill trend-up">↗ ${sign}${fmtDec(pct, 0)}%</span>`;
   }
   if (t.direcao === "descendente") {
-    return `<span class="trend-pill trend-down" title="Média recente (${fmtDec(t.media_recente, 0)}/d) vs anterior (${fmtDec(t.media_anterior, 0)}/d)">↘ Descendente ${fmtDec(pct, 0)}%</span>`;
+    return `<span class="trend-pill trend-down">↘ ${fmtDec(pct, 0)}%</span>`;
   }
-  return `<span class="trend-pill trend-flat" title="Média recente (${fmtDec(t.media_recente, 0)}/d) vs anterior (${fmtDec(t.media_anterior, 0)}/d)">→ Estável ${sign}${fmtDec(pct, 0)}%</span>`;
+  return `<span class="trend-pill trend-flat">→ ${sign}${fmtDec(pct, 0)}%</span>`;
 }
 
 function getBolsistasOrdenados() {
   return [...DATA.bolsistas].sort((a, b) => (b.ritmo_7d_aparado || 0) - (a.ritmo_7d_aparado || 0));
 }
 
+function computeBackStats(b) {
+  const serie = b.ultimos_30_dias || b.ultimos_7_dias || [];
+  let total30 = 0;
+  let bestQtd = 0;
+  let bestDate = null;
+  let activeDays = 0;
+  serie.forEach((d) => {
+    const q = Number(d.qtd || 0);
+    total30 += q;
+    if (q > 0) activeDays += 1;
+    if (q > bestQtd) {
+      bestQtd = q;
+      bestDate = d.data;
+    }
+  });
+  const regAtualObj = (b.regionais || []).find((r) => r.regional === b.regional_atual);
+  const prevReg = regAtualObj && regAtualObj.previsao ? regAtualObj.previsao.data_prevista : null;
+  const pctReg = regAtualObj ? regAtualObj.pct : null;
+  return { total30, bestQtd, bestDate, activeDays, prevReg, pctReg };
+}
+
 function renderCards() {
   const wrap = document.getElementById("bols-grid");
-  wrap.innerHTML = getBolsistasOrdenados()
+  const lista = getBolsistasOrdenados();
+
+  wrap.innerHTML = lista
     .map((b, idx) => {
+      const rank = idx + 1;
       const col = getColor(b.nome, idx);
-      const isOn = activeBols.has(b.nome);
+      const isFlipped = focusedBols === b.nome;
+      const isDimmed = focusedBols !== null && !isFlipped;
+      const metaPct = b.meta_diaria_prazo > 0
+        ? Math.min(100, Math.round((b.feito_hoje / b.meta_diaria_prazo) * 100))
+        : 100;
+      const stats = computeBackStats(b);
+      const t = b.tendencia || {};
+      const rankCls = rank <= 3 ? `rank-${rank}` : "";
+
       return `
-        <article class="b-card ${isOn ? "" : "dimmed"}" data-bols="${b.nome}" title="Clique para filtrar no gráfico (clique novamente para ver todos)">
-          <div class="b-card-head">
-            <div class="b-name-wrap">
-              <span class="b-dot" style="background:${col}"></span>
-              <span class="b-name">${b.nome}</span>
-            </div>
-            ${renderTrendBadge(b.tendencia)}
+        <div class="card-scene ${isFlipped ? "flipped" : ""} ${isDimmed ? "dimmed" : ""}" style="--accent:${col}" data-bols="${b.nome}">
+          <div class="card-inner">
+            <!-- FRENTE -->
+            <article class="card-face card-front">
+              <div class="c-head">
+                <div class="c-id">
+                  <span class="c-rank ${rankCls}">#${rank}</span>
+                  <span class="c-name">${b.nome}</span>
+                </div>
+                ${renderTrendBadge(t)}
+              </div>
+
+              <div class="c-stats">
+                <div class="c-stat-box">
+                  <div class="c-stat-label">Hoje</div>
+                  <div class="c-stat-val accent">${fmtInt(b.feito_hoje)}</div>
+                </div>
+                <div class="c-stat-box">
+                  <div class="c-stat-label">Ritmo</div>
+                  <div class="c-stat-val">${fmtDec(b.ritmo_7d_aparado, 0)}<small>/dia</small></div>
+                </div>
+              </div>
+
+              <div class="c-meta-bar">
+                <div class="c-meta-track">
+                  <div class="c-meta-fill" style="width:${metaPct}%"></div>
+                </div>
+                <div class="c-foot">
+                  <span>${b.regional_atual || "-"} · Meta <strong>${fmtInt(b.meta_diaria_prazo)}</strong></span>
+                  <span class="c-flip-hint">Detalhes ↻</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- VERSO -->
+            <article class="card-face card-back">
+              <div class="c-head">
+                <div class="c-id">
+                  <span class="c-rank ${rankCls}">#${rank}</span>
+                  <span class="c-name">${b.nome}</span>
+                </div>
+                <span class="c-flip-hint">← Todos</span>
+              </div>
+
+              <div class="back-grid">
+                <div class="back-item">
+                  <div class="back-label">Melhor dia (30d)</div>
+                  <div class="back-val">${fmtInt(stats.bestQtd)}<small>${stats.bestDate ? fmtShortDate(stats.bestDate) : ""}</small></div>
+                </div>
+                <div class="back-item">
+                  <div class="back-label">Total 30 dias</div>
+                  <div class="back-val">${fmtInt(stats.total30)}<small>${stats.activeDays}d</small></div>
+                </div>
+                <div class="back-item">
+                  <div class="back-label">Faltam (${b.regional_atual || "-"})</div>
+                  <div class="back-val">${fmtInt(b.regional_pendente)}<small>${stats.pctReg !== null ? `${fmtDec(stats.pctReg, 0)}%` : ""}</small></div>
+                </div>
+                <div class="back-item">
+                  <div class="back-label">Previsão Regional</div>
+                  <div class="back-val">${stats.prevReg ? fmtShortDate(stats.prevReg) : "Concluído"}<small>${b.prazo_regional ? `prazo ${fmtShortDate(b.prazo_regional)}` : ""}</small></div>
+                </div>
+              </div>
+
+              <div class="back-foot">
+                <span>Tendência: <strong>${fmtDec(t.media_recente || 0, 0)}/d</strong> vs ${fmtDec(t.media_anterior || 0, 0)}/d</span>
+                <span><strong>${metaPct}%</strong> da meta hoje</span>
+              </div>
+            </article>
           </div>
-          <div class="b-metrics">
-            <div>
-              <div class="b-metric-label">Hoje</div>
-              <div class="b-metric-val">${fmtInt(b.feito_hoje)}</div>
-            </div>
-            <div>
-              <div class="b-metric-label">Ritmo</div>
-              <div class="b-metric-val">${fmtDec(b.ritmo_7d_aparado, 0)}<small>/dia</small></div>
-            </div>
-          </div>
-          <div class="b-foot">
-            <span>${b.regional_atual || "-"}</span>
-            <span>Meta: <strong>${fmtInt(b.meta_diaria_prazo)}/dia</strong></span>
-          </div>
-        </article>
+        </div>
       `;
     })
     .join("");
 
-  wrap.querySelectorAll(".b-card").forEach((card) => {
-    card.addEventListener("click", (e) => selectBolsista(card.dataset.bols, e.ctrlKey || e.metaKey || e.shiftKey));
+  wrap.querySelectorAll(".card-scene").forEach((el) => {
+    el.addEventListener("click", () => {
+      const nome = el.dataset.bols;
+      focusedBols = focusedBols === nome ? null : nome;
+      updateCardStates();
+      renderChart();
+    });
   });
 }
 
-function selectBolsista(nome, multi = false) {
-  if (multi) {
-    if (activeBols.has(nome)) activeBols.delete(nome);
-    else activeBols.add(nome);
-  } else if (activeBols.size === 1 && activeBols.has(nome)) {
-    // Clicar novamente no único selecionado volta a mostrar todos
-    DATA.bolsistas.forEach((b) => activeBols.add(b.nome));
-  } else {
-    activeBols = new Set([nome]);
+function updateCardStates() {
+  document.querySelectorAll(".card-scene").forEach((el) => {
+    const nome = el.dataset.bols;
+    const isFlipped = focusedBols === nome;
+    const isDimmed = focusedBols !== null && !isFlipped;
+    el.classList.toggle("flipped", isFlipped);
+    el.classList.toggle("dimmed", isDimmed);
+  });
+  const titleEl = document.getElementById("chart-title");
+  if (titleEl) {
+    titleEl.textContent = focusedBols ? `Evolução — ${focusedBols}` : "Evolução por Bolsista";
   }
-  renderCards();
-  renderChart();
 }
 
 function renderChart() {
@@ -147,15 +237,16 @@ function renderChart() {
   if (chartCoord) chartCoord.destroy();
   const pal = themePalette();
 
-  const refBols = DATA.bolsistas[0];
+  const lista = getBolsistasOrdenados();
+  const refBols = lista[0];
   const baseSerie = (refBols && (refBols.ultimos_30_dias || refBols.ultimos_7_dias)) || [];
   const slice = baseSerie.slice(-chartDays);
   const labels = slice.map((d) => fmtShortDate(d.data));
   const wkFlags = slice.map((d) => Boolean(d.fim_de_semana));
 
   const datasets = [];
-  DATA.bolsistas.forEach((b, idx) => {
-    if (!activeBols.has(b.nome)) return;
+  lista.forEach((b, idx) => {
+    if (focusedBols !== null && b.nome !== focusedBols) return;
     const col = getColor(b.nome, idx);
     const serie = (b.ultimos_30_dias || b.ultimos_7_dias || []).slice(-chartDays);
     let dataPoints;
@@ -173,12 +264,12 @@ function renderChart() {
       label: b.nome,
       data: dataPoints,
       borderColor: col,
-      backgroundColor: col,
-      borderWidth: 2.5,
-      pointRadius: chartDays <= 15 ? 3.5 : 2,
-      pointHoverRadius: 5.5,
+      backgroundColor: focusedBols ? `${col}22` : col,
+      borderWidth: focusedBols ? 3 : 2.5,
+      pointRadius: chartDays <= 15 ? 3.8 : 2.2,
+      pointHoverRadius: 6,
       tension: 0.25,
-      fill: false,
+      fill: Boolean(focusedBols),
     });
   });
 
@@ -239,6 +330,7 @@ async function silentRefresh() {
     DATA = novo;
     document.getElementById("meta-updated").textContent = `Última alteração em ${DATA.atualizado_br}`;
     renderCards();
+    updateCardStates();
     renderChart();
   } catch (_e) {}
 }
@@ -282,9 +374,9 @@ async function init() {
     document.getElementById("meta-updated").textContent = "Erro ao carregar dados";
     return;
   }
-  DATA.bolsistas.forEach((b) => activeBols.add(b.nome));
   document.getElementById("meta-updated").textContent = `Última alteração em ${DATA.atualizado_br}`;
   renderCards();
+  updateCardStates();
   renderChart();
   setInterval(silentRefresh, 30000);
 }
