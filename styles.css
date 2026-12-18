@@ -801,7 +801,26 @@ body {
 
 @media (max-width: 1200px) {
   .kpi-row-5 { grid-template-columns: repeat(3, 1fr); }
-  .kpi-row-geral { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 1200px) and (min-width: 641px) {
+  .kpi-row-geral {
+    grid-template-columns: 1.35fr 1fr;
+    grid-template-rows: auto auto;
+    align-items: stretch;
+  }
+  .kpi-row-geral .kpi:first-child {
+    grid-row: 1 / span 2;
+    justify-content: center;
+  }
+  .kpi-row-geral .kpi:nth-child(2),
+  .kpi-row-geral .kpi:nth-child(3) {
+    padding: 16px 20px;
+  }
+  .kpi-row-geral .kpi:nth-child(2) .kpi-num,
+  .kpi-row-geral .kpi:nth-child(3) .kpi-num {
+    font-size: 26px;
+  }
 }
 
 @media (max-width: 1080px) {

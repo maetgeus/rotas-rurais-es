@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <header class="topbar">
@@ -38,7 +38,8 @@
       <div class="split-main">
         <div class="panel map-panel">
           <div class="panel-head">
-            <h2>Espírito Santo</h2>
+            <h2 id="map-es-title">Espírito Santo</h2>
+            <button id="btn-reset-map" class="btn-back hidden" type="button">Ver ES inteiro</button>
           </div>
           <div id="map-es"></div>
           <div class="legend-row">
@@ -180,6 +181,6 @@
   <script src="data/ufs_vizinhas.js"></script>
   <script src="data/municipios_es.js"></script>
   <script src="data/dados_painel.js"></script>
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>

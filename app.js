@@ -245,49 +245,99 @@ function renderKPIsGeral() {
     `<strong>${t.municipios_entregues} de ${t.municipios_total}</strong> municípios entregues`;
 }
 
+const ES_BOUNDS = [[-21.62, -42.45], [-17.55, -39.55]];
+let mapRegBounds = {};
+let mapGeralLayer = null;
+let selectedMapRegional = null;
+let mapGeralNeedsRender = false;
+let mapIndNeedsRender = false;
+
 function renderMapGeral() {
-  if (mapGeral) mapGeral.remove();
-  mapGeral = L.map("map-es", { zoomControl: true, scrollWheelZoom: false });
+  const el = document.getElementById("map-es");
+  if (!el || !el.offsetWidth || !el.offsetHeight) {
+    mapGeralNeedsRender = true;
+    return;
+  }
+  mapGeralNeedsRender = false;
+  if (mapGeral) {
+    mapGeral.remove();
+    mapGeral = null;
+  }
+  mapGeral = L.map("map-es", { zoomControl: true, scrollWheelZoom: true });
   addNeighborStates(mapGeral);
 
   const byKey = {};
   DATA.municipios.forEach((m) => { byKey[m.key] = m; });
 
+  mapRegBounds = {};
   const pal = themePalette();
-  const layer = L.geoJSON(GEOJSON, {
+  mapGeralLayer = L.geoJSON(GEOJSON, {
     style: (feat) => {
       const m = byKey[norm(feat.properties.nm_mun)];
       const st = m ? m.status_painel : "Não Iniciado";
       const fill = st === "Não Iniciado" ? pal.pendColor : (STATUS_COLORS[st] || pal.pendColor);
+      const dimmed = selectedMapRegional && (!m || m.regional !== selectedMapRegional);
       return {
         fillColor: fill,
-        weight: 1,
+        weight: selectedMapRegional && m && m.regional === selectedMapRegional ? 1.8 : 1,
         opacity: 1,
         color: pal.munStroke,
-        fillOpacity: 0.96,
+        fillOpacity: dimmed ? 0.28 : 0.96,
       };
     },
     onEachFeature: (feat, lyr) => {
       const m = byKey[norm(feat.properties.nm_mun)];
       if (!m) return;
+      if (m.regional) {
+        if (!mapRegBounds[m.regional]) mapRegBounds[m.regional] = L.latLngBounds(lyr.getBounds());
+        else mapRegBounds[m.regional].extend(lyr.getBounds());
+      }
       const html = `
         <div style="font-family:Inter,sans-serif;font-size:12.5px;line-height:1.5;min-width:170px">
           <div style="font-weight:700;font-size:13.5px;color:#0f172a">${m.municipio}</div>
           <div style="color:#64748b;margin-bottom:6px">${m.regional}</div>
           <div>Avanço: <strong>${fmtDec(m.pct_geo, 1)}%</strong></div>
-          <div>Faltam: <strong>${fmtInt(m.geo_pendente)}</strong></div>
+          <div>Faltam: <strong>${fmtInt(m.geo_pendente_real !== undefined ? m.geo_pendente_real : m.geo_pendente)}</strong></div>
           ${m.vias_km > 0 ? `<div>Vias: <strong>${fmtDec(m.vias_km, 1)} km</strong></div>` : ""}
           ${m.sem_acesso_api !== null && m.sem_acesso_api !== undefined ? `<div>Sem acesso: <strong>${fmtInt(m.sem_acesso_api)}</strong></div>` : ""}
         </div>`;
       lyr.bindTooltip(html, { sticky: true });
       lyr.on({
         mouseover: (e) => e.target.setStyle({ weight: 2, color: "#0f172a" }),
-        mouseout: (e) => layer.resetStyle(e.target),
+        mouseout: (e) => mapGeralLayer.resetStyle(e.target),
       });
     },
   }).addTo(mapGeral);
 
-  mapGeral.fitBounds([[-21.62, -42.45], [-17.55, -39.55]], { padding: [10, 10] });
+  if (selectedMapRegional && mapRegBounds[selectedMapRegional]) {
+    mapGeral.fitBounds(mapRegBounds[selectedMapRegional], { padding: [24, 24] });
+  } else {
+    mapGeral.fitBounds(ES_BOUNDS, { padding: [10, 10] });
+  }
+}
+
+function focusRegionalNoMapa(regNome) {
+  if (!mapGeral || !mapGeralLayer) return;
+  const btnReset = document.getElementById("btn-reset-map");
+  const titleEl = document.getElementById("map-es-title");
+
+  if (!regNome || selectedMapRegional === regNome) {
+    selectedMapRegional = null;
+    if (btnReset) btnReset.classList.add("hidden");
+    if (titleEl) titleEl.textContent = "Espírito Santo";
+    mapGeralLayer.eachLayer((lyr) => mapGeralLayer.resetStyle(lyr));
+    mapGeral.flyToBounds(ES_BOUNDS, { padding: [10, 10], duration: 0.55 });
+    return;
+  }
+
+  selectedMapRegional = regNome;
+  if (btnReset) btnReset.classList.remove("hidden");
+  if (titleEl) titleEl.textContent = regNome;
+  mapGeralLayer.eachLayer((lyr) => mapGeralLayer.resetStyle(lyr));
+  const bnds = mapRegBounds[regNome];
+  if (bnds && bnds.isValid()) {
+    mapGeral.flyToBounds(bnds, { padding: [26, 26], duration: 0.55 });
+  }
 }
 
 function renderChartRegionais() {
@@ -311,6 +361,28 @@ function renderChartRegionais() {
       indexAxis: "y",
       responsive: true,
       maintainAspectRatio: false,
+      onHover: (event, elements, chart) => {
+        const yScale = chart.scales.y;
+        const pos = Chart.helpers.getRelativePosition(event, chart);
+        const overLabel = pos.y >= yScale.top && pos.y <= yScale.bottom && pos.x <= yScale.right;
+        event.native.target.style.cursor = (elements.length || overLabel) ? "pointer" : "default";
+      },
+      onClick: (event, elements, chart) => {
+        let idx = -1;
+        if (elements && elements.length) {
+          idx = elements[0].index;
+        } else {
+          const yScale = chart.scales.y;
+          const pos = Chart.helpers.getRelativePosition(event, chart);
+          if (pos.y >= yScale.top && pos.y <= yScale.bottom) {
+            const val = yScale.getValueForPixel(pos.y);
+            if (val !== undefined && val >= 0 && val < regs.length) idx = Math.round(val);
+          }
+        }
+        if (idx >= 0 && regs[idx]) {
+          focusRegionalNoMapa(regs[idx].regional);
+        }
+      },
       plugins: {
         legend: { position: "bottom", labels: { boxWidth: 10, padding: 16, font: { size: 12 }, color: pal.tickStrong } },
         tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${fmtInt(c.parsed.x)}` } },
@@ -672,8 +744,17 @@ function renderIndividual() {
 }
 
 function renderMapIndividual(b) {
-  if (mapInd) mapInd.remove();
-  mapInd = L.map("map-ind", { zoomControl: true, scrollWheelZoom: false });
+  const el = document.getElementById("map-ind");
+  if (!el || !el.offsetWidth || !el.offsetHeight) {
+    mapIndNeedsRender = true;
+    return;
+  }
+  mapIndNeedsRender = false;
+  if (mapInd) {
+    mapInd.remove();
+    mapInd = null;
+  }
+  mapInd = L.map("map-ind", { zoomControl: true, scrollWheelZoom: true });
   addNeighborStates(mapInd);
 
   const byKey = {};
@@ -978,12 +1059,26 @@ function setupEvents() {
       document.querySelectorAll(".view").forEach((v) => v.classList.remove("active"));
       btn.classList.add("active");
       document.getElementById(`tab-${btn.dataset.tab}`).classList.add("active");
-      if (btn.dataset.tab === "geral" && mapGeral) {
-        setTimeout(() => mapGeral.invalidateSize(), 60);
+      if (btn.dataset.tab === "geral") {
+        setTimeout(() => {
+          if (mapGeralNeedsRender || !mapGeral) {
+            renderMapGeral();
+          } else {
+            mapGeral.invalidateSize();
+          }
+        }, 60);
       }
       if (btn.dataset.tab === "individual") {
         renderIndividual();
-        if (mapInd) setTimeout(() => mapInd.invalidateSize(), 60);
+        setTimeout(() => {
+          const bAtual = getBolsistaAtual();
+          if (bAtual && (mapIndNeedsRender || !mapInd)) {
+            renderMapIndividual(bAtual);
+          } else if (mapInd) {
+            mapInd.invalidateSize();
+            mapInd.fitBounds(ES_BOUNDS, { padding: [10, 10] });
+          }
+        }, 120);
       }
     });
   });
@@ -1000,6 +1095,11 @@ function setupEvents() {
   document.getElementById("btn-theme").addEventListener("click", () => {
     applyTheme(isDark() ? "light" : "dark");
   });
+
+  const btnResetMap = document.getElementById("btn-reset-map");
+  if (btnResetMap) {
+    btnResetMap.addEventListener("click", () => focusRegionalNoMapa(null));
+  }
 
   document.getElementById("btn-back-geral").addEventListener("click", () => {
     drillRegGeral = null;
