@@ -139,21 +139,20 @@ function renderCards() {
             <!-- FRENTE -->
             <article class="card-face card-front">
               <div class="c-head">
-                <div class="c-id">
-                  <span class="c-rank ${rankCls}">#${rank}</span>
-                  <span class="c-name">${b.nome}</span>
-                </div>
+                <span class="c-rank ${rankCls}">#${rank}</span>
                 ${renderTrendBadge(t)}
               </div>
 
+              <div class="c-name">${b.nome}</div>
+
               <div class="c-stats">
-                <div class="c-stat-box">
+                <div>
                   <div class="c-stat-label">Hoje</div>
                   <div class="c-stat-val accent">${fmtInt(b.feito_hoje)}</div>
                 </div>
-                <div class="c-stat-box">
+                <div>
                   <div class="c-stat-label">Ritmo</div>
-                  <div class="c-stat-val">${fmtDec(b.ritmo_7d_aparado, 0)}<small>/dia</small></div>
+                  <div class="c-stat-val">${fmtDec(b.ritmo_7d_aparado, 0)}<small>/d</small></div>
                 </div>
               </div>
 
@@ -162,44 +161,36 @@ function renderCards() {
                   <div class="c-meta-fill" style="width:${metaPct}%"></div>
                 </div>
                 <div class="c-foot">
-                  <span>${b.regional_atual || "-"} · Meta <strong>${fmtInt(b.meta_diaria_prazo)}</strong></span>
-                  <span class="c-flip-hint">Detalhes ↻</span>
+                  <span>Meta <strong>${fmtInt(b.meta_diaria_prazo)}</strong></span>
+                  <span>${metaPct}%</span>
                 </div>
               </div>
             </article>
 
-            <!-- VERSO -->
+            <!-- VERSO (limpo, sem repetir a frente) -->
             <article class="card-face card-back">
               <div class="c-head">
-                <div class="c-id">
-                  <span class="c-rank ${rankCls}">#${rank}</span>
-                  <span class="c-name">${b.nome}</span>
-                </div>
-                <span class="c-flip-hint">← Todos</span>
+                <span class="c-name">${b.nome}</span>
+                <span class="back-close">✕</span>
               </div>
 
-              <div class="back-grid">
-                <div class="back-item">
-                  <div class="back-label">Melhor dia (30d)</div>
-                  <div class="back-val">${fmtInt(stats.bestQtd)}<small>${stats.bestDate ? fmtShortDate(stats.bestDate) : ""}</small></div>
+              <div class="back-rows">
+                <div class="back-row">
+                  <span class="back-label">Regional</span>
+                  <span class="back-val">${b.regional_atual || "-"}</span>
                 </div>
-                <div class="back-item">
-                  <div class="back-label">Total 30 dias</div>
-                  <div class="back-val">${fmtInt(stats.total30)}<small>${stats.activeDays}d</small></div>
+                <div class="back-row">
+                  <span class="back-label">Previsão</span>
+                  <span class="back-val accent">${stats.prevReg ? fmtShortDate(stats.prevReg) : "Concluído"}</span>
                 </div>
-                <div class="back-item">
-                  <div class="back-label">Faltam (${b.regional_atual || "-"})</div>
-                  <div class="back-val">${fmtInt(b.regional_pendente)}<small>${stats.pctReg !== null ? `${fmtDec(stats.pctReg, 0)}%` : ""}</small></div>
+                <div class="back-row">
+                  <span class="back-label">Faltam</span>
+                  <span class="back-val">${fmtInt(b.regional_pendente)}</span>
                 </div>
-                <div class="back-item">
-                  <div class="back-label">Previsão Regional</div>
-                  <div class="back-val">${stats.prevReg ? fmtShortDate(stats.prevReg) : "Concluído"}<small>${b.prazo_regional ? `prazo ${fmtShortDate(b.prazo_regional)}` : ""}</small></div>
+                <div class="back-row">
+                  <span class="back-label">Recorde 30d</span>
+                  <span class="back-val">${fmtInt(stats.bestQtd)}</span>
                 </div>
-              </div>
-
-              <div class="back-foot">
-                <span>Tendência: <strong>${fmtDec(t.media_recente || 0, 0)}/d</strong> vs ${fmtDec(t.media_anterior || 0, 0)}/d</span>
-                <span><strong>${metaPct}%</strong> da meta hoje</span>
               </div>
             </article>
           </div>
