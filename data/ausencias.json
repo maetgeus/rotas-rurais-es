@@ -1,0 +1,42 @@
+{
+  "atualizado_em": "2026-12-18T11:10:00-03:00",
+  "dias_nao_uteis_gerais": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "ausencias_bolsistas": {
+    "Gabrielle": [],
+    "Helena": [],
+    "Neide": [],
+    "Helder": [
+      {
+        "inicio": "2026-12-28",
+        "fim": "2027-01-11",
+        "motivo": "Férias"
+      }
+    ],
+    "Márcia": [
+      {
+        "inicio": "2026-12-28",
+        "fim": "2026-12-29",
+        "motivo": "Ausência"
+      },
+      {
+        "inicio": "2027-01-04",
+        "fim": "2027-01-04",
+        "motivo": "Ausência"
+      }
+    ],
+    "Bete": [
+      {
+        "inicio": "2026-12-28",
+        "fim": "2026-12-29",
+        "motivo": "Ausência"
+      }
+    ]
+  }
+}

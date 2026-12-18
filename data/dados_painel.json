@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-18T11:10:25-03:00",
-  "atualizado_br": "18/12/2026 11:10",
+  "atualizado_em": "2026-12-18T11:11:06-03:00",
+  "atualizado_br": "18/12/2026 11:11",
   "data_referencia": "2026-12-18",
-  "regional_ativa": "Sudoeste Serrana",
+  "regional_ativa": "Caparaó",
   "api_maps_data": "14/12/2026",
   "totais": {
     "municipios_total": 78,
@@ -11,10 +11,10 @@
     "municipios_andamento": 7,
     "municipios_nao_iniciado": 28,
     "geo_total": 123229,
-    "geo_feito": 85017,
-    "geo_pendente": 38212,
+    "geo_feito": 85019,
+    "geo_pendente": 38210,
     "pct_geo": 69.0,
-    "geo_hoje": 204,
+    "geo_hoje": 207,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
@@ -24,7 +24,7 @@
     "vias_total_km": 6169.9,
     "vias_total_feicoes": 13712,
     "ritmo_7d_aparado": {
-      "media_diaria": 1249.4,
+      "media_diaria": 1250.0,
       "dias_considerados": 7,
       "amostra_7d": [
         {
@@ -53,7 +53,7 @@
         },
         {
           "data": "2026-12-18",
-          "qtd": 204
+          "qtd": 207
         }
       ],
       "excluido_max": 2294,
@@ -141,9 +141,9 @@
       "mes": "2027-01",
       "label": "01/27",
       "periodo": "10/12 a 09/01",
-      "geo_mes": 8692,
+      "geo_mes": 8695,
       "entregues_mes": 0,
-      "geo_acum": 85009,
+      "geo_acum": 85012,
       "entregues_acum": 62025
     }
   ],
@@ -295,7 +295,7 @@
     },
     {
       "data": "2026-12-18",
-      "qtd": 204,
+      "qtd": 207,
       "fim_de_semana": false
     }
   ],
@@ -478,14 +478,14 @@
       "municipios_andamento": 5,
       "municipios_nao_iniciado": 7,
       "geo_total": 15520,
-      "geo_feito": 743,
-      "geo_pendente": 14777,
-      "geo_pendente_real": 14777,
+      "geo_feito": 745,
+      "geo_pendente": 14775,
+      "geo_pendente_real": 14775,
       "pct_geo": 4.8,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 743,
-      "porteiras_pendentes": 14777,
+      "porteiras_em_geo": 745,
+      "porteiras_pendentes": 14775,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -5222,11 +5222,11 @@
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 690,
-      "geo_feito": 285,
-      "geo_pendente": 405,
-      "geo_pendente_real": 405,
+      "geo_feito": 287,
+      "geo_pendente": 403,
+      "geo_pendente_real": 403,
       "geo_pendente_codigos": [],
-      "pct_geo": 41.3,
+      "pct_geo": 41.6,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -5273,12 +5273,12 @@
           "sinal": "🟡",
           "concluido": false,
           "total": 115,
-          "feito": 90,
-          "pendente": 25,
-          "pendente_real": 25,
+          "feito": 91,
+          "pendente": 24,
+          "pendente_real": 24,
           "pendente_codigos": [],
-          "pct": 78.3,
-          "hoje": 90
+          "pct": 79.1,
+          "hoje": 92
         },
         "Márcia": {
           "sinal": "🔵",
@@ -5295,12 +5295,12 @@
           "sinal": "🔴",
           "concluido": false,
           "total": 116,
-          "feito": 79,
-          "pendente": 37,
-          "pendente_real": 37,
+          "feito": 80,
+          "pendente": 36,
+          "pendente_real": 36,
           "pendente_codigos": [],
-          "pct": 68.1,
-          "hoje": 27
+          "pct": 69.0,
+          "hoje": 28
         }
       },
       "previsao": {
@@ -13800,7 +13800,7 @@
     },
     {
       "nome": "Helder",
-      "feito_hoje": 90,
+      "feito_hoje": 92,
       "ritmo_7d_aparado": 242.2,
       "ultimos_7_dias": [
         {
@@ -13835,7 +13835,7 @@
         },
         {
           "data": "2026-12-18",
-          "qtd": 90,
+          "qtd": 92,
           "fim_de_semana": false
         }
       ],
@@ -13843,8 +13843,8 @@
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 3,
       "regional_total": 2578,
-      "regional_feito": 235,
-      "regional_pendente": 2343,
+      "regional_feito": 236,
+      "regional_pendente": 2342,
       "meta_diaria_prazo": 781,
       "regionais": [
         {
@@ -14851,13 +14851,13 @@
           "regional": "Caparaó",
           "concluida": false,
           "total": 2578,
-          "feito": 235,
-          "pendente": 2343,
-          "pendente_real": 2343,
-          "pct": 9.1,
+          "feito": 236,
+          "pendente": 2342,
+          "pendente_real": 2342,
+          "pct": 9.2,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 3,
-          "meta_diaria": 811,
+          "meta_diaria": 812,
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2026-12-18",
@@ -14912,12 +14912,12 @@
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 115,
-              "feito": 90,
-              "pendente": 25,
-              "pendente_real": 25,
+              "feito": 91,
+              "pendente": 24,
+              "pendente_real": 24,
               "pendente_codigos": [],
-              "pct": 78.3,
-              "hoje": 90,
+              "pct": 79.1,
+              "hoje": 92,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -17482,7 +17482,7 @@
     },
     {
       "nome": "Bete",
-      "feito_hoje": 27,
+      "feito_hoje": 28,
       "ritmo_7d_aparado": 227.2,
       "ultimos_7_dias": [
         {
@@ -17517,7 +17517,7 @@
         },
         {
           "data": "2026-12-18",
-          "qtd": 27,
+          "qtd": 28,
           "fim_de_semana": false
         }
       ],
@@ -17525,8 +17525,8 @@
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 5,
       "regional_total": 2580,
-      "regional_feito": 111,
-      "regional_pendente": 2469,
+      "regional_feito": 112,
+      "regional_pendente": 2468,
       "meta_diaria_prazo": 494,
       "regionais": [
         {
@@ -18533,9 +18533,9 @@
           "regional": "Caparaó",
           "concluida": false,
           "total": 2580,
-          "feito": 111,
-          "pendente": 2469,
-          "pendente_real": 2469,
+          "feito": 112,
+          "pendente": 2468,
+          "pendente_real": 2468,
           "pct": 4.3,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 5,
@@ -18574,12 +18574,12 @@
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 116,
-              "feito": 79,
-              "pendente": 37,
-              "pendente_real": 37,
+              "feito": 80,
+              "pendente": 36,
+              "pendente_real": 36,
               "pendente_codigos": [],
-              "pct": 68.1,
-              "hoje": 27,
+              "pct": 69.0,
+              "hoje": 28,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
