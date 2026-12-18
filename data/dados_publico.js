@@ -1,6 +1,6 @@
 window.DADOS_PUBLICO = {
-  "atualizado_em": "2026-12-18T11:35:25-03:00",
-  "atualizado_br": "18/12/2026 11:35",
+  "atualizado_em": "2026-12-18T11:37:11-03:00",
+  "atualizado_br": "18/12/2026 11:37",
   "data_referencia": "2026-12-18",
   "totais": {
     "municipios_total": 78,
@@ -9,15 +9,15 @@ window.DADOS_PUBLICO = {
     "municipios_andamento": 7,
     "municipios_nao_iniciado": 28,
     "geo_total": 123229,
-    "geo_feito": 85069,
-    "geo_pendente": 38160,
+    "geo_feito": 85076,
+    "geo_pendente": 38153,
     "pct_geo": 69.0,
-    "geo_hoje": 264,
+    "geo_hoje": 271,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
     "vias_total_km": 6171.4,
     "previsao_geral": {
-      "data_prevista": "2027-02-15",
+      "data_prevista": "2027-02-11",
       "status_previsao": "Estimado"
     }
   },
@@ -200,14 +200,14 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 5,
       "municipios_nao_iniciado": 7,
       "geo_total": 15520,
-      "geo_feito": 795,
-      "geo_pendente": 14725,
-      "geo_pendente_real": 14725,
-      "pct_geo": 5.1,
+      "geo_feito": 802,
+      "geo_pendente": 14718,
+      "geo_pendente_real": 14718,
+      "pct_geo": 5.2,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 795,
-      "porteiras_pendentes": 14725,
+      "porteiras_em_geo": 802,
+      "porteiras_pendentes": 14718,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -215,7 +215,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-20"
+        "data_prevista": "2027-01-15"
       }
     },
     {
@@ -243,7 +243,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-02"
+        "data_prevista": "2027-01-28"
       }
     },
     {
@@ -271,7 +271,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-10"
+        "data_prevista": "2027-02-08"
       }
     },
     {
@@ -299,7 +299,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-15"
+        "data_prevista": "2027-02-11"
       }
     }
   ],
@@ -873,8 +873,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Jeronimo Monteiro",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 47.4,
-      "geo_pendente": 363,
+      "pct_geo": 48.4,
+      "geo_pendente": 356,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -905,18 +905,6 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05"
     },
     {
-      "key": "GUACUI",
-      "municipio": "Guacui",
-      "regional": "Caparaó",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 1272,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-05"
-    },
-    {
       "key": "IRUPI",
       "municipio": "Irupi",
       "regional": "Caparaó",
@@ -941,12 +929,12 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05"
     },
     {
-      "key": "IUNA",
-      "municipio": "Iuna",
+      "key": "GUACUI",
+      "municipio": "Guacui",
       "regional": "Caparaó",
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
-      "geo_pendente": 2186,
+      "geo_pendente": 1272,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -959,6 +947,18 @@ window.DADOS_PUBLICO = {
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
       "geo_pendente": 2191,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-05"
+    },
+    {
+      "key": "IUNA",
+      "municipio": "Iuna",
+      "regional": "Caparaó",
+      "status_painel": "Não Iniciado",
+      "pct_geo": 0.0,
+      "geo_pendente": 2186,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -1085,24 +1085,24 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-29"
     },
     {
-      "key": "RIO NOVO DO SUL",
-      "municipio": "Rio Novo do Sul",
-      "regional": "Litoral Sul",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 788,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-29"
-    },
-    {
       "key": "ANCHIETA",
       "municipio": "Anchieta",
       "regional": "Litoral Sul",
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
       "geo_pendente": 852,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-29"
+    },
+    {
+      "key": "RIO NOVO DO SUL",
+      "municipio": "Rio Novo do Sul",
+      "regional": "Litoral Sul",
+      "status_painel": "Não Iniciado",
+      "pct_geo": 0.0,
+      "geo_pendente": 788,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,

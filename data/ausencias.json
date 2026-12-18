@@ -1,42 +1,113 @@
 {
-  "atualizado_em": "2026-12-18T11:10:00-03:00",
-  "dias_nao_uteis_gerais": [
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-  ],
+  "atualizado_em": "2026-12-18T14:29:24.286Z",
   "ausencias_bolsistas": {
-    "Gabrielle": [],
-    "Helena": [],
-    "Neide": [],
+    "Bete": [
+      {
+        "fim": "2026-12-25",
+        "inicio": "2026-12-24",
+        "motivo": "Ausência"
+      },
+      {
+        "fim": "2027-01-01",
+        "inicio": "2026-12-28",
+        "motivo": "Ausência"
+      },
+      {
+        "fim": "2027-01-25",
+        "inicio": "2027-01-25",
+        "motivo": "Ausência"
+      }
+    ],
+    "Neide": [
+      {
+        "fim": "2026-12-25",
+        "inicio": "2026-12-23",
+        "motivo": "Ausência"
+      },
+      {
+        "fim": "2027-01-01",
+        "inicio": "2026-12-30",
+        "motivo": "Ausência"
+      }
+    ],
     "Helder": [
       {
-        "inicio": "2026-12-28",
+        "fim": "2026-12-25",
+        "inicio": "2026-12-24",
+        "motivo": "Ausência"
+      },
+      {
         "fim": "2027-01-11",
-        "motivo": "Férias"
+        "inicio": "2026-12-28",
+        "motivo": "Ausência"
+      },
+      {
+        "fim": "2027-01-25",
+        "inicio": "2027-01-25",
+        "motivo": "Ausência"
+      }
+    ],
+    "Helena": [
+      {
+        "fim": "2026-12-25",
+        "inicio": "2026-12-23",
+        "motivo": "Ausência"
+      },
+      {
+        "fim": "2027-01-01",
+        "inicio": "2026-12-30",
+        "motivo": "Ausência"
+      },
+      {
+        "fim": "2027-01-25",
+        "inicio": "2027-01-25",
+        "motivo": "Ausência"
       }
     ],
     "Márcia": [
       {
-        "inicio": "2026-12-28",
-        "fim": "2026-12-29",
+        "fim": "2026-12-25",
+        "inicio": "2026-12-24",
         "motivo": "Ausência"
       },
       {
-        "inicio": "2027-01-04",
+        "fim": "2027-01-01",
+        "inicio": "2026-12-28",
+        "motivo": "Ausência"
+      },
+      {
         "fim": "2027-01-04",
+        "inicio": "2027-01-04",
+        "motivo": "Ausência"
+      },
+      {
+        "fim": "2027-01-25",
+        "inicio": "2027-01-25",
         "motivo": "Ausência"
       }
     ],
-    "Bete": [
+    "Gabrielle": [
       {
-        "inicio": "2026-12-28",
-        "fim": "2026-12-29",
+        "fim": "2026-12-25",
+        "inicio": "2026-12-23",
+        "motivo": "Ausência"
+      },
+      {
+        "fim": "2027-01-01",
+        "inicio": "2026-12-30",
+        "motivo": "Ausência"
+      },
+      {
+        "fim": "2027-01-04",
+        "inicio": "2027-01-04",
+        "motivo": "Ausência"
+      },
+      {
+        "fim": "2027-01-25",
+        "inicio": "2027-01-25",
         "motivo": "Ausência"
       }
     ]
-  }
+  },
+  "dias_nao_uteis_gerais": []
 }
