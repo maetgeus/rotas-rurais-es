@@ -423,39 +423,22 @@
           <p class="f-main-sub" id="person-sub">Clique nos dias do calendário para marcar ou desmarcar.</p>
         </div>
         <div class="f-nav-row">
-          <button id="btn-toggle-range" class="f-range-toggle" type="button">+ Período</button>
           <button id="cal-prev" class="f-nav-btn" type="button" aria-label="Mês anterior">‹</button>
           <button id="cal-next" class="f-nav-btn" type="button" aria-label="Próximo mês">›</button>
         </div>
       </div>
 
-      <form id="range-bar" class="f-range-bar hidden">
-        <div>
-          <label for="inp-ini">De</label>
-          <input id="inp-ini" type="date" required />
-        </div>
-        <div>
-          <label for="inp-fim">Até</label>
-          <input id="inp-fim" type="date" required />
-        </div>
-        <button class="f-save-btn" type="submit" style="padding:8px 16px">Marcar período</button>
-      </form>
-
       <div id="calendars" class="f-cals"></div>
 
       <div class="f-chips-wrap">
         <div class="f-chips-head">
-          <span id="chips-label">Períodos marcados</span>
-          <div class="f-legend">
-            <span><i style="background:#f59e0b"></i>Ausência</span>
-            <span><i style="background:#64748b"></i>Recesso geral</span>
-          </div>
+          <span id="chips-label">Dias marcados</span>
         </div>
         <div id="chips-list" class="f-chips"></div>
       </div>
     </section>
   </main>
 
-  <script src="ferias.js?v=2"></script>
+  <script src="ferias.js?v=3"></script>
 </body>
 </html>

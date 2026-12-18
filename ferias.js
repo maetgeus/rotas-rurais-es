@@ -124,26 +124,14 @@ function renderSidebar() {
           <span class="f-avatar">${b[0]}</span>
           <span>${b}</span>
         </span>
-        <span class="f-badge ${n ? "" : "zero"}">${n ? `${n}d` : "—"}</span>
+        ${n ? `<span class="f-badge">${n}d</span>` : ""}
       </button>
     `;
   }).join("");
 
-  const gCount = countBusinessDays(GERAIS);
-  const gActive = selectedPerson === "__GERAL__" ? "active" : "";
-
   wrap.innerHTML = `
-    <div class="f-side-label">Equipe</div>
+    <div class="f-side-label">Bolsistas</div>
     ${rows}
-    <div class="f-divider"></div>
-    <div class="f-side-label">Calendário</div>
-    <button type="button" class="f-person ${gActive}" data-id="__GERAL__">
-      <span class="f-person-left">
-        <span class="f-avatar">★</span>
-        <span>Recesso Geral</span>
-      </span>
-      <span class="f-badge geral-b">${gCount}d</span>
-    </button>
   `;
 
   wrap.querySelectorAll(".f-person").forEach((btn) => {
@@ -155,8 +143,7 @@ function renderSidebar() {
 }
 
 function buildMonthHtml(year, month0) {
-  const isGeral = selectedPerson === "__GERAL__";
-  const personSet = isGeral ? new Set() : POR_BOLSISTA[selectedPerson];
+  const personSet = POR_BOLSISTA[selectedPerson];
   const firstDow = new Date(year, month0, 1).getDay();
   const totalDays = new Date(year, month0 + 1, 0).getDate();
 
@@ -167,14 +154,11 @@ function buildMonthHtml(year, month0) {
   for (let d = 1; d <= totalDays; d++) {
     const iso = toIso(year, month0, d);
     const wk = isWeekendIso(iso);
-    const inG = GERAIS.has(iso);
     const inP = personSet.has(iso);
 
     let cls = "f-day";
     if (wk) cls += " weekend";
-    else if (isGeral && inG) cls += " is-selected-geral";
-    else if (!isGeral && inP) cls += " is-selected";
-    else if (inG) cls += " is-geral";
+    else if (inP) cls += " is-selected";
 
     daysHtml += `<button type="button" class="${cls}" data-iso="${iso}" ${wk ? "disabled" : ""}>${d}</button>`;
   }
@@ -191,14 +175,12 @@ function buildMonthHtml(year, month0) {
 }
 
 function renderCalendars() {
-  const isGeral = selectedPerson === "__GERAL__";
-  const target = isGeral ? GERAIS : POR_BOLSISTA[selectedPerson];
+  const target = POR_BOLSISTA[selectedPerson];
   const n = countBusinessDays(target);
 
-  document.getElementById("person-title").textContent = isGeral ? "Recesso Geral" : selectedPerson;
-  document.getElementById("person-sub").textContent = isGeral
-    ? `${n} dia(s) útil(eis) marcados como recesso ou feriado para toda a equipe.`
-    : `${n} dia(s) útil(eis) de ausência marcados. Clique nos dias para alternar.`;
+  document.getElementById("person-title").textContent = selectedPerson;
+  document.getElementById("person-sub").textContent =
+    `${n} dia(s) útil(eis) marcados. Clique nos dias do calendário para marcar ou desmarcar.`;
 
   const m2Year = baseMonth === 11 ? baseYear + 1 : baseYear;
   const m2Month = (baseMonth + 1) % 12;
@@ -211,8 +193,7 @@ function renderCalendars() {
 }
 
 function renderChips() {
-  const isGeral = selectedPerson === "__GERAL__";
-  const target = isGeral ? GERAIS : POR_BOLSISTA[selectedPerson];
+  const target = POR_BOLSISTA[selectedPerson];
   const ranges = compactToRanges(target);
   const wrap = document.getElementById("chips-list");
 
@@ -227,7 +208,7 @@ function renderChips() {
         ? fmtShort(r.inicio)
         : `${fmtShort(r.inicio)} → ${fmtShort(r.fim)}`;
       return `
-        <span class="f-chip ${isGeral ? "geral-chip" : ""}">
+        <span class="f-chip">
           <span>${label}</span>
           <button type="button" data-ini="${r.inicio}" data-fim="${r.fim}" title="Remover">×</button>
         </span>
@@ -293,7 +274,7 @@ async function saveToCloud() {
 
   const payload = {
     atualizado_em: new Date().toISOString(),
-    dias_nao_uteis_gerais: Array.from(GERAIS).sort(),
+    dias_nao_uteis_gerais: [],
     ausencias_bolsistas: {},
   };
   BOLSISTAS.forEach((b) => {
@@ -355,32 +336,6 @@ function setupEvents() {
     baseMonth += 1;
     if (baseMonth > 11) { baseMonth = 0; baseYear += 1; }
     renderCalendars();
-  });
-
-  document.getElementById("btn-toggle-range").addEventListener("click", () => {
-    document.getElementById("range-bar").classList.toggle("hidden");
-  });
-
-  document.getElementById("range-bar").addEventListener("submit", (e) => {
-    e.preventDefault();
-    const ini = document.getElementById("inp-ini").value;
-    const fim = document.getElementById("inp-fim").value || ini;
-    if (!ini) return;
-    const a = ini <= fim ? ini : fim;
-    const b = ini <= fim ? fim : ini;
-    const target = selectedPerson === "__GERAL__" ? GERAIS : POR_BOLSISTA[selectedPerson];
-    let cur = a;
-    let guard = 0;
-    while (cur <= b && guard < 400) {
-      if (!isWeekendIso(cur)) target.add(cur);
-      cur = nextDayIso(cur);
-      guard++;
-    }
-    document.getElementById("inp-ini").value = "";
-    document.getElementById("inp-fim").value = "";
-    document.getElementById("range-bar").classList.add("hidden");
-    setDirty(true);
-    renderAll();
   });
 
   document.getElementById("btn-save").addEventListener("click", saveToCloud);
