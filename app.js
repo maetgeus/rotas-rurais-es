@@ -371,7 +371,16 @@ function renderChartEvolucao() {
         interaction: { mode: "index", intersect: false },
         plugins: {
           legend: { position: "bottom", labels: { boxWidth: 10, padding: 18, font: { size: 12 }, color: pal.tickStrong } },
-          tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${fmtInt(c.parsed.y)}` } },
+          tooltip: {
+            callbacks: {
+              title: (items) => {
+                const idx = items && items.length ? items[0].dataIndex : -1;
+                const m = idx >= 0 ? DATA.evolucao_mensal[idx] : null;
+                return m && m.periodo ? `${m.label} (${m.periodo})` : (items[0] ? items[0].label : "");
+              },
+              label: (c) => ` ${c.dataset.label}: ${fmtInt(c.parsed.y)}`,
+            },
+          },
         },
         scales: {
           y: {
@@ -458,6 +467,8 @@ function renderPrevisaoGeral() {
         const fillCls = isDone ? "done" : r.pct_geo > 0 ? "active" : "";
         const rowCls = isDone ? "row-done" : "";
         const semAc = r.sem_acesso_api !== null && r.sem_acesso_api !== undefined ? fmtInt(r.sem_acesso_api) : "-";
+        const faltamReg = r.geo_pendente_real !== undefined ? r.geo_pendente_real : r.geo_pendente;
+        const faltamCls = isDone && faltamReg > 0 ? "num faltam-warn-text" : "num";
         return `
         <tr class="reg-row ${rowCls}" data-reg="${r.regional}">
           <td><strong>${r.regional}</strong><span class="arrow-right">›</span></td>
@@ -467,7 +478,7 @@ function renderPrevisaoGeral() {
               <span class="bar-pct">${fmtDec(r.pct_geo, 0)}%</span>
             </div>
           </td>
-          <td class="num">${fmtInt(r.geo_pendente)}</td>
+          <td class="${faltamCls}">${fmtInt(faltamReg)}</td>
           <td class="num">${r.vias_km > 0 ? fmtDec(r.vias_km, 1) : "-"}</td>
           <td class="num">${semAc}</td>
           <td>${fmtDate(r.prazo)}</td>
@@ -504,6 +515,10 @@ function renderPrevisaoGeral() {
         const mCls = isDone ? "done" : m.pct_geo > 0 ? "active" : "";
         const rowCls = isDone ? "row-done" : "";
         const semAc = m.sem_acesso_api !== null && m.sem_acesso_api !== undefined ? fmtInt(m.sem_acesso_api) : "-";
+        const faltam = m.geo_pendente_real !== undefined ? m.geo_pendente_real : m.geo_pendente;
+        const faltamHtml = faltam > 0
+          ? `<button type="button" class="faltam-btn ${isDone ? "faltam-warn" : ""}" data-mun-key="${m.key}" title="Clique para ver os 20 primeiros códigos pendentes">${fmtInt(faltam)}</button>`
+          : fmtInt(0);
         return `
         <tr class="${rowCls}">
           <td><strong>${m.municipio}</strong></td>
@@ -513,7 +528,7 @@ function renderPrevisaoGeral() {
               <span class="bar-pct">${fmtDec(m.pct_geo, 0)}%</span>
             </div>
           </td>
-          <td class="num">${fmtInt(m.geo_pendente)}</td>
+          <td class="num">${faltamHtml}</td>
           <td class="num">${m.vias_km > 0 ? fmtDec(m.vias_km, 1) : "-"}</td>
           <td class="num">${semAc}</td>
           <td>${fmtDate(m.prazo)}</td>
@@ -521,6 +536,15 @@ function renderPrevisaoGeral() {
         </tr>`;
       })
       .join("");
+
+    tbody.querySelectorAll(".faltam-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const m = muns.find((x) => x.key === btn.dataset.munKey);
+        if (!m) return;
+        const faltam = m.geo_pendente_real !== undefined ? m.geo_pendente_real : m.geo_pendente;
+        abrirModalPendentes(m.municipio, faltam, m.geo_pendente_codigos || []);
+      });
+    });
   }
 }
 
@@ -790,6 +814,8 @@ function renderPrevisaoInd(b) {
         const emAnd = !isDone && r.feito > 0;
         const fillCls = isDone ? "done" : r.pct > 0 ? "active" : "";
         const rowCls = isDone ? "row-done" : "";
+        const faltamReg = r.pendente_real !== undefined ? r.pendente_real : r.pendente;
+        const faltamCls = isDone && faltamReg > 0 ? "num faltam-warn-text" : "num";
         return `
         <tr class="reg-row ${rowCls}" data-reg="${r.regional}">
           <td><strong>${r.regional}</strong><span class="arrow-right">›</span></td>
@@ -799,7 +825,7 @@ function renderPrevisaoInd(b) {
               <span class="bar-pct">${fmtDec(r.pct, 0)}%</span>
             </div>
           </td>
-          <td class="num">${fmtInt(r.pendente)}</td>
+          <td class="${faltamCls}">${fmtInt(faltamReg)}</td>
           <td>${fmtDate(r.prazo)}</td>
           <td>${prevPill(r.previsao, r.prazo, emAnd)}</td>
         </tr>`;
@@ -836,6 +862,10 @@ function renderPrevisaoInd(b) {
         const prevCell = isDone
           ? `<span class="pill pill-green">Concluído</span>`
           : prevPill(m.previsao, m.prazo, emAnd);
+        const faltam = m.pendente_real !== undefined ? m.pendente_real : m.pendente;
+        const faltamHtml = faltam > 0
+          ? `<button type="button" class="faltam-btn ${isDone ? "faltam-warn" : ""}" data-mun-key="${m.key}" title="Clique para ver os 20 primeiros códigos pendentes">${fmtInt(faltam)}</button>`
+          : fmtInt(0);
         return `
         <tr class="${rowCls}">
           <td><strong>${m.municipio}</strong></td>
@@ -845,13 +875,57 @@ function renderPrevisaoInd(b) {
               <span class="bar-pct">${fmtDec(pct, 0)}%</span>
             </div>
           </td>
-          <td class="num">${fmtInt(m.pendente)}</td>
+          <td class="num">${faltamHtml}</td>
           <td>${fmtDate(m.prazo)}</td>
           <td>${prevCell}</td>
         </tr>`;
       })
       .join("");
+
+    tbody.querySelectorAll(".faltam-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const m = muns.find((x) => x.key === btn.dataset.munKey);
+        if (!m) return;
+        const faltam = m.pendente_real !== undefined ? m.pendente_real : m.pendente;
+        abrirModalPendentes(`${m.municipio} · ${b.nome}`, faltam, m.pendente_codigos || []);
+      });
+    });
   }
+}
+
+let modalCodigosAtuais = [];
+
+function abrirModalPendentes(titulo, totalFaltam, codigos) {
+  const modal = document.getElementById("pend-modal");
+  const titleEl = document.getElementById("pend-modal-title");
+  const subEl = document.getElementById("pend-modal-sub");
+  const bodyEl = document.getElementById("pend-modal-body");
+  const copyBtn = document.getElementById("pend-modal-copy");
+  if (!modal) return;
+
+  modalCodigosAtuais = Array.isArray(codigos) ? codigos.slice(0, 20) : [];
+  titleEl.textContent = `Pontos pendentes — ${titulo}`;
+
+  if (modalCodigosAtuais.length > 0) {
+    subEl.textContent = `Exibindo os ${modalCodigosAtuais.length} primeiros códigos de ${fmtInt(totalFaltam)} pendentes no ArcGIS.`;
+    bodyEl.innerHTML = `<ol class="cod-list">${modalCodigosAtuais
+      .map((c, i) => `<li><span class="cod-idx">${i + 1}.</span><span>${c}</span></li>`)
+      .join("")}</ol>`;
+    copyBtn.disabled = false;
+    copyBtn.textContent = "Copiar códigos";
+  } else {
+    subEl.textContent = `${fmtInt(totalFaltam)} pendentes previstos (ainda sem pontos carregados no ArcGIS para este município).`;
+    bodyEl.innerHTML = `<p class="modal-empty">Nenhum código (cod_imovel) pendente encontrado na camada do ArcGIS.</p>`;
+    copyBtn.disabled = true;
+    copyBtn.textContent = "Copiar códigos";
+  }
+
+  modal.classList.remove("hidden");
+}
+
+function fecharModalPendentes() {
+  const modal = document.getElementById("pend-modal");
+  if (modal) modal.classList.add("hidden");
 }
 
 function setupEvents() {
@@ -900,6 +974,29 @@ function setupEvents() {
     drillRegInd = null;
     renderIndividual();
   });
+
+  const modal = document.getElementById("pend-modal");
+  if (modal) {
+    document.getElementById("pend-modal-close").addEventListener("click", fecharModalPendentes);
+    document.getElementById("pend-modal-ok").addEventListener("click", fecharModalPendentes);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) fecharModalPendentes();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !modal.classList.contains("hidden")) fecharModalPendentes();
+    });
+    document.getElementById("pend-modal-copy").addEventListener("click", async () => {
+      if (!modalCodigosAtuais.length) return;
+      const btn = document.getElementById("pend-modal-copy");
+      try {
+        await navigator.clipboard.writeText(modalCodigosAtuais.join("\n"));
+        btn.textContent = "Copiado!";
+        setTimeout(() => { btn.textContent = "Copiar códigos"; }, 1800);
+      } catch (_e) {
+        btn.textContent = "Selecione e copie";
+      }
+    });
+  }
 
   document.getElementById("btn-reg-prev").addEventListener("click", () => {
     if (selectedIndRegIdx > 0) {
