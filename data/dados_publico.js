@@ -1,6 +1,6 @@
 window.DADOS_PUBLICO = {
-  "atualizado_em": "2026-12-18T14:45:56-03:00",
-  "atualizado_br": "18/12/2026 14:45",
+  "atualizado_em": "2026-12-18T15:30:25-03:00",
+  "atualizado_br": "18/12/2026 15:30",
   "data_referencia": "2026-12-18",
   "totais": {
     "municipios_total": 78,
@@ -9,15 +9,15 @@ window.DADOS_PUBLICO = {
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 28,
     "geo_total": 123229,
-    "geo_feito": 85641,
-    "geo_pendente": 37588,
-    "pct_geo": 69.5,
-    "geo_hoje": 837,
+    "geo_feito": 85793,
+    "geo_pendente": 37436,
+    "pct_geo": 69.6,
+    "geo_hoje": 990,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
-    "vias_total_km": 6205.1,
+    "vias_total_km": 6209.2,
     "previsao_geral": {
-      "data_prevista": "2027-02-09",
+      "data_prevista": "2027-02-10",
       "status_previsao": "Estimado"
     }
   },
@@ -172,14 +172,14 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 1,
       "municipios_nao_iniciado": 0,
       "geo_total": 16358,
-      "geo_feito": 15433,
-      "geo_pendente": 925,
-      "geo_pendente_real": 925,
-      "pct_geo": 94.3,
+      "geo_feito": 15441,
+      "geo_pendente": 917,
+      "geo_pendente_real": 917,
+      "pct_geo": 94.4,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 10871,
-      "porteiras_em_geo": 4562,
-      "porteiras_pendentes": 925,
+      "porteiras_em_geo": 4570,
+      "porteiras_pendentes": 917,
       "final_com_erd": 0,
       "vias_km": 617.5,
       "sem_acesso_api": null,
@@ -200,14 +200,14 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 5,
       "municipios_nao_iniciado": 7,
       "geo_total": 15520,
-      "geo_feito": 1297,
-      "geo_pendente": 14223,
-      "geo_pendente_real": 14223,
-      "pct_geo": 8.4,
+      "geo_feito": 1441,
+      "geo_pendente": 14079,
+      "geo_pendente_real": 14079,
+      "pct_geo": 9.3,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 1297,
-      "porteiras_pendentes": 14223,
+      "porteiras_em_geo": 1441,
+      "porteiras_pendentes": 14079,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -243,7 +243,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-27"
+        "data_prevista": "2027-01-28"
       }
     },
     {
@@ -271,7 +271,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-04"
+        "data_prevista": "2027-02-05"
       }
     },
     {
@@ -299,7 +299,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-09"
+        "data_prevista": "2027-02-10"
       }
     }
   ],
@@ -825,8 +825,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Domingos Martins",
       "regional": "Sudoeste Serrana",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 83.1,
-      "geo_pendente": 925,
+      "pct_geo": 83.3,
+      "geo_pendente": 917,
       "final_com_erd": 0,
       "vias_km": 148.0,
       "sem_acesso_api": null,
@@ -849,8 +849,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Sao Jose do Calcado",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 58.6,
-      "geo_pendente": 280,
+      "pct_geo": 64.9,
+      "geo_pendente": 237,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -861,8 +861,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Divino de Sao Lourenco",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 13.3,
-      "geo_pendente": 701,
+      "pct_geo": 21.3,
+      "geo_pendente": 637,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -885,8 +885,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Dores do Rio Preto",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 24.8,
-      "geo_pendente": 620,
+      "pct_geo": 29.2,
+      "geo_pendente": 583,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -917,18 +917,6 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05"
     },
     {
-      "key": "IRUPI",
-      "municipio": "Irupi",
-      "regional": "Caparaó",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 1391,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-05"
-    },
-    {
       "key": "IBATIBA",
       "municipio": "Ibatiba",
       "regional": "Caparaó",
@@ -947,6 +935,18 @@ window.DADOS_PUBLICO = {
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
       "geo_pendente": 2191,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-05"
+    },
+    {
+      "key": "IRUPI",
+      "municipio": "Irupi",
+      "regional": "Caparaó",
+      "status_painel": "Não Iniciado",
+      "pct_geo": 0.0,
+      "geo_pendente": 1391,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
