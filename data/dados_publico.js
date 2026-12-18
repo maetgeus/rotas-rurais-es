@@ -1,6 +1,6 @@
 window.DADOS_PUBLICO = {
-  "atualizado_em": "2026-12-18T16:35:25-03:00",
-  "atualizado_br": "18/12/2026 16:35",
+  "atualizado_em": "2026-12-18T17:05:25-03:00",
+  "atualizado_br": "18/12/2026 17:05",
   "data_referencia": "2026-12-18",
   "totais": {
     "municipios_total": 78,
@@ -9,15 +9,15 @@ window.DADOS_PUBLICO = {
     "municipios_andamento": 7,
     "municipios_nao_iniciado": 27,
     "geo_total": 123229,
-    "geo_feito": 85935,
-    "geo_pendente": 37294,
-    "pct_geo": 69.7,
-    "geo_hoje": 1131,
+    "geo_feito": 85964,
+    "geo_pendente": 37265,
+    "pct_geo": 69.8,
+    "geo_hoje": 1161,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
-    "vias_total_km": 6213.3,
+    "vias_total_km": 6215.2,
     "previsao_geral": {
-      "data_prevista": "2027-02-10",
+      "data_prevista": "2027-02-09",
       "status_previsao": "Estimado"
     }
   },
@@ -172,14 +172,14 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 1,
       "municipios_nao_iniciado": 0,
       "geo_total": 16358,
-      "geo_feito": 15451,
-      "geo_pendente": 907,
-      "geo_pendente_real": 907,
+      "geo_feito": 15462,
+      "geo_pendente": 896,
+      "geo_pendente_real": 896,
       "pct_geo": 94.5,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 10871,
-      "porteiras_em_geo": 4580,
-      "porteiras_pendentes": 907,
+      "porteiras_em_geo": 4591,
+      "porteiras_pendentes": 896,
       "final_com_erd": 0,
       "vias_km": 617.5,
       "sem_acesso_api": null,
@@ -200,14 +200,14 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 6,
       "municipios_nao_iniciado": 6,
       "geo_total": 15520,
-      "geo_feito": 1573,
-      "geo_pendente": 13947,
-      "geo_pendente_real": 13947,
-      "pct_geo": 10.1,
+      "geo_feito": 1591,
+      "geo_pendente": 13929,
+      "geo_pendente_real": 13929,
+      "pct_geo": 10.3,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 1573,
-      "porteiras_pendentes": 13947,
+      "porteiras_em_geo": 1591,
+      "porteiras_pendentes": 13929,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -215,7 +215,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-15"
+        "data_prevista": "2027-01-14"
       }
     },
     {
@@ -243,7 +243,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-28"
+        "data_prevista": "2027-01-27"
       }
     },
     {
@@ -271,7 +271,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-05"
+        "data_prevista": "2027-02-04"
       }
     },
     {
@@ -299,7 +299,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-10"
+        "data_prevista": "2027-02-09"
       }
     }
   ],
@@ -825,8 +825,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Domingos Martins",
       "regional": "Sudoeste Serrana",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 83.5,
-      "geo_pendente": 907,
+      "pct_geo": 83.7,
+      "geo_pendente": 896,
       "final_com_erd": 0,
       "vias_km": 148.0,
       "sem_acesso_api": null,
@@ -861,8 +861,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Divino de Sao Lourenco",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 32.1,
-      "geo_pendente": 549,
+      "pct_geo": 34.4,
+      "geo_pendente": 531,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -917,24 +917,12 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05"
     },
     {
-      "key": "IBATIBA",
-      "municipio": "Ibatiba",
+      "key": "IUNA",
+      "municipio": "Iuna",
       "regional": "Caparaó",
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
-      "geo_pendente": 1721,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-05"
-    },
-    {
-      "key": "MUNIZ FREIRE",
-      "municipio": "Muniz Freire",
-      "regional": "Caparaó",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 2191,
+      "geo_pendente": 2186,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -953,12 +941,24 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05"
     },
     {
-      "key": "IUNA",
-      "municipio": "Iuna",
+      "key": "IBATIBA",
+      "municipio": "Ibatiba",
       "regional": "Caparaó",
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
-      "geo_pendente": 2186,
+      "geo_pendente": 1721,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-05"
+    },
+    {
+      "key": "MUNIZ FREIRE",
+      "municipio": "Muniz Freire",
+      "regional": "Caparaó",
+      "status_painel": "Não Iniciado",
+      "pct_geo": 0.0,
+      "geo_pendente": 2191,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
