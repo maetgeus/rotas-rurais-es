@@ -1,6 +1,6 @@
 window.DADOS_PUBLICO = {
-  "atualizado_em": "2026-12-18T10:59:47-03:00",
-  "atualizado_br": "18/12/2026 10:59",
+  "atualizado_em": "2026-12-18T11:10:25-03:00",
+  "atualizado_br": "18/12/2026 11:10",
   "data_referencia": "2026-12-18",
   "totais": {
     "municipios_total": 78,
@@ -9,15 +9,15 @@ window.DADOS_PUBLICO = {
     "municipios_andamento": 7,
     "municipios_nao_iniciado": 28,
     "geo_total": 123229,
-    "geo_feito": 84984,
-    "geo_pendente": 38245,
+    "geo_feito": 85017,
+    "geo_pendente": 38212,
     "pct_geo": 69.0,
-    "geo_hoje": 171,
+    "geo_hoje": 204,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
-    "vias_total_km": 6169.7,
+    "vias_total_km": 6169.9,
     "previsao_geral": {
-      "data_prevista": "2027-02-12",
+      "data_prevista": "2027-02-15",
       "status_previsao": "Estimado"
     }
   },
@@ -200,14 +200,14 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 5,
       "municipios_nao_iniciado": 7,
       "geo_total": 15520,
-      "geo_feito": 710,
-      "geo_pendente": 14810,
-      "geo_pendente_real": 14810,
-      "pct_geo": 4.6,
+      "geo_feito": 743,
+      "geo_pendente": 14777,
+      "geo_pendente_real": 14777,
+      "pct_geo": 4.8,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 710,
-      "porteiras_pendentes": 14810,
+      "porteiras_em_geo": 743,
+      "porteiras_pendentes": 14777,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -215,7 +215,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-20"
+        "data_prevista": "2027-01-21"
       }
     },
     {
@@ -243,7 +243,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-01"
+        "data_prevista": "2027-02-02"
       }
     },
     {
@@ -271,7 +271,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-09"
+        "data_prevista": "2027-02-10"
       }
     },
     {
@@ -299,7 +299,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-12"
+        "data_prevista": "2027-02-15"
       }
     }
   ],
@@ -861,8 +861,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Divino de Sao Lourenco",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 0.0,
-      "geo_pendente": 809,
+      "pct_geo": 0.1,
+      "geo_pendente": 808,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -873,8 +873,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Jeronimo Monteiro",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 36.7,
-      "geo_pendente": 437,
+      "pct_geo": 41.3,
+      "geo_pendente": 405,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
