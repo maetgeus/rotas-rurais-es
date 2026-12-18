@@ -1,6 +1,6 @@
 window.DADOS_PAINEL = {
-  "atualizado_em": "2026-12-18T11:11:06-03:00",
-  "atualizado_br": "18/12/2026 11:11",
+  "atualizado_em": "2026-12-18T11:20:24-03:00",
+  "atualizado_br": "18/12/2026 11:20",
   "data_referencia": "2026-12-18",
   "regional_ativa": "Caparaó",
   "api_maps_data": "14/12/2026",
@@ -11,20 +11,20 @@ window.DADOS_PAINEL = {
     "municipios_andamento": 7,
     "municipios_nao_iniciado": 28,
     "geo_total": 123229,
-    "geo_feito": 85019,
-    "geo_pendente": 38210,
+    "geo_feito": 85042,
+    "geo_pendente": 38187,
     "pct_geo": 69.0,
-    "geo_hoje": 207,
+    "geo_hoje": 229,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
     "taxa_nao_enderecados": 10.56,
     "final_revisados": 3495,
     "pct_revisados": 5.04,
-    "vias_total_km": 6169.9,
-    "vias_total_feicoes": 13712,
+    "vias_total_km": 6170.1,
+    "vias_total_feicoes": 13713,
     "ritmo_7d_aparado": {
-      "media_diaria": 1250.0,
+      "media_diaria": 1254.4,
       "dias_considerados": 7,
       "amostra_7d": [
         {
@@ -53,7 +53,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-18",
-          "qtd": 207
+          "qtd": 229
         }
       ],
       "excluido_max": 2294,
@@ -141,9 +141,9 @@ window.DADOS_PAINEL = {
       "mes": "2027-01",
       "label": "01/27",
       "periodo": "10/12 a 09/01",
-      "geo_mes": 8695,
+      "geo_mes": 8717,
       "entregues_mes": 0,
-      "geo_acum": 85012,
+      "geo_acum": 85034,
       "entregues_acum": 62025
     }
   ],
@@ -295,7 +295,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2026-12-18",
-      "qtd": 207,
+      "qtd": 229,
       "fim_de_semana": false
     }
   ],
@@ -478,14 +478,14 @@ window.DADOS_PAINEL = {
       "municipios_andamento": 5,
       "municipios_nao_iniciado": 7,
       "geo_total": 15520,
-      "geo_feito": 745,
-      "geo_pendente": 14775,
-      "geo_pendente_real": 14775,
-      "pct_geo": 4.8,
+      "geo_feito": 768,
+      "geo_pendente": 14752,
+      "geo_pendente_real": 14752,
+      "pct_geo": 4.9,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 745,
-      "porteiras_pendentes": 14775,
+      "porteiras_em_geo": 768,
+      "porteiras_pendentes": 14752,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -5124,11 +5124,11 @@ window.DADOS_PAINEL = {
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 809,
-      "geo_feito": 1,
-      "geo_pendente": 808,
-      "geo_pendente_real": 808,
+      "geo_feito": 2,
+      "geo_pendente": 807,
+      "geo_pendente_real": 807,
       "geo_pendente_codigos": [],
-      "pct_geo": 0.1,
+      "pct_geo": 0.2,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -5186,12 +5186,12 @@ window.DADOS_PAINEL = {
           "sinal": "🟡",
           "concluido": false,
           "total": 137,
-          "feito": 1,
-          "pendente": 136,
-          "pendente_real": 136,
+          "feito": 2,
+          "pendente": 135,
+          "pendente_real": 135,
           "pendente_codigos": [],
-          "pct": 0.7,
-          "hoje": 1
+          "pct": 1.5,
+          "hoje": 2
         },
         "Bete": {
           "sinal": "🔴",
@@ -5222,11 +5222,11 @@ window.DADOS_PAINEL = {
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 690,
-      "geo_feito": 287,
-      "geo_pendente": 403,
-      "geo_pendente_real": 403,
+      "geo_feito": 309,
+      "geo_pendente": 381,
+      "geo_pendente_real": 381,
       "geo_pendente_codigos": [],
-      "pct_geo": 41.6,
+      "pct_geo": 44.8,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -5273,12 +5273,12 @@ window.DADOS_PAINEL = {
           "sinal": "🟡",
           "concluido": false,
           "total": 115,
-          "feito": 91,
-          "pendente": 24,
-          "pendente_real": 24,
+          "feito": 101,
+          "pendente": 14,
+          "pendente_real": 14,
           "pendente_codigos": [],
-          "pct": 79.1,
-          "hoje": 92
+          "pct": 87.8,
+          "hoje": 101
         },
         "Márcia": {
           "sinal": "🔵",
@@ -5295,12 +5295,12 @@ window.DADOS_PAINEL = {
           "sinal": "🔴",
           "concluido": false,
           "total": 116,
-          "feito": 80,
-          "pendente": 36,
-          "pendente_real": 36,
+          "feito": 92,
+          "pendente": 24,
+          "pendente_real": 24,
           "pendente_codigos": [],
-          "pct": 69.0,
-          "hoje": 28
+          "pct": 79.3,
+          "hoje": 40
         }
       },
       "previsao": {
@@ -13800,7 +13800,7 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Helder",
-      "feito_hoje": 92,
+      "feito_hoje": 101,
       "ritmo_7d_aparado": 242.2,
       "ultimos_7_dias": [
         {
@@ -13835,7 +13835,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-18",
-          "qtd": 92,
+          "qtd": 101,
           "fim_de_semana": false
         }
       ],
@@ -13843,9 +13843,9 @@ window.DADOS_PAINEL = {
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 3,
       "regional_total": 2578,
-      "regional_feito": 236,
-      "regional_pendente": 2342,
-      "meta_diaria_prazo": 781,
+      "regional_feito": 246,
+      "regional_pendente": 2332,
+      "meta_diaria_prazo": 778,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -14851,13 +14851,13 @@ window.DADOS_PAINEL = {
           "regional": "Caparaó",
           "concluida": false,
           "total": 2578,
-          "feito": 236,
-          "pendente": 2342,
-          "pendente_real": 2342,
-          "pct": 9.2,
+          "feito": 246,
+          "pendente": 2332,
+          "pendente_real": 2332,
+          "pct": 9.5,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 3,
-          "meta_diaria": 812,
+          "meta_diaria": 811,
           "previsao": {
             "status_previsao": "Estimado",
             "data_inicio": "2026-12-18",
@@ -14912,12 +14912,12 @@ window.DADOS_PAINEL = {
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 115,
-              "feito": 91,
-              "pendente": 24,
-              "pendente_real": 24,
+              "feito": 101,
+              "pendente": 14,
+              "pendente_real": 14,
               "pendente_codigos": [],
-              "pct": 79.1,
-              "hoje": 92,
+              "pct": 87.8,
+              "hoje": 101,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -15642,7 +15642,7 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Márcia",
-      "feito_hoje": 1,
+      "feito_hoje": 2,
       "ritmo_7d_aparado": 218.6,
       "ultimos_7_dias": [
         {
@@ -15677,7 +15677,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-18",
-          "qtd": 1,
+          "qtd": 2,
           "fim_de_semana": false
         }
       ],
@@ -15685,9 +15685,9 @@ window.DADOS_PAINEL = {
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 4,
       "regional_total": 2586,
-      "regional_feito": 397,
-      "regional_pendente": 2189,
-      "meta_diaria_prazo": 548,
+      "regional_feito": 398,
+      "regional_pendente": 2188,
+      "meta_diaria_prazo": 547,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -16693,9 +16693,9 @@ window.DADOS_PAINEL = {
           "regional": "Caparaó",
           "concluida": false,
           "total": 2586,
-          "feito": 397,
-          "pendente": 2189,
-          "pendente_real": 2189,
+          "feito": 398,
+          "pendente": 2188,
+          "pendente_real": 2188,
           "pct": 15.4,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 4,
@@ -16794,12 +16794,12 @@ window.DADOS_PAINEL = {
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 137,
-              "feito": 1,
-              "pendente": 136,
-              "pendente_real": 136,
+              "feito": 2,
+              "pendente": 135,
+              "pendente_real": 135,
               "pendente_codigos": [],
-              "pct": 0.7,
-              "hoje": 1,
+              "pct": 1.5,
+              "hoje": 2,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -17482,7 +17482,7 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Bete",
-      "feito_hoje": 28,
+      "feito_hoje": 40,
       "ritmo_7d_aparado": 227.2,
       "ultimos_7_dias": [
         {
@@ -17517,7 +17517,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-18",
-          "qtd": 28,
+          "qtd": 40,
           "fim_de_semana": false
         }
       ],
@@ -17525,9 +17525,9 @@ window.DADOS_PAINEL = {
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 5,
       "regional_total": 2580,
-      "regional_feito": 112,
-      "regional_pendente": 2468,
-      "meta_diaria_prazo": 494,
+      "regional_feito": 124,
+      "regional_pendente": 2456,
+      "meta_diaria_prazo": 492,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -18533,10 +18533,10 @@ window.DADOS_PAINEL = {
           "regional": "Caparaó",
           "concluida": false,
           "total": 2580,
-          "feito": 112,
-          "pendente": 2468,
-          "pendente_real": 2468,
-          "pct": 4.3,
+          "feito": 124,
+          "pendente": 2456,
+          "pendente_real": 2456,
+          "pct": 4.8,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 5,
           "meta_diaria": 500,
@@ -18574,12 +18574,12 @@ window.DADOS_PAINEL = {
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 116,
-              "feito": 80,
-              "pendente": 36,
-              "pendente_real": 36,
+              "feito": 92,
+              "pendente": 24,
+              "pendente_real": 24,
               "pendente_codigos": [],
-              "pct": 69.0,
-              "hoje": 28,
+              "pct": 79.3,
+              "hoje": 40,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
