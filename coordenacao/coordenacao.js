@@ -120,7 +120,7 @@ function renderCards() {
     .join("");
 
   wrap.querySelectorAll(".b-card").forEach((card) => {
-    card.addEventListener("click", () => toggleBolsista(card.dataset.bols));
+    card.addEventListener("click", (e) => selectBolsista(card.dataset.bols, e.ctrlKey || e.metaKey || e.shiftKey));
   });
 }
 
@@ -140,13 +140,20 @@ function renderChips() {
     .join("");
 
   wrap.querySelectorAll(".bols-chip").forEach((btn) => {
-    btn.addEventListener("click", () => toggleBolsista(btn.dataset.bols));
+    btn.addEventListener("click", (e) => selectBolsista(btn.dataset.bols, e.ctrlKey || e.metaKey || e.shiftKey));
   });
 }
 
-function toggleBolsista(nome) {
-  if (activeBols.has(nome)) activeBols.delete(nome);
-  else activeBols.add(nome);
+function selectBolsista(nome, multi = false) {
+  if (multi) {
+    if (activeBols.has(nome)) activeBols.delete(nome);
+    else activeBols.add(nome);
+  } else if (activeBols.size === 1 && activeBols.has(nome)) {
+    // Clicar novamente no único selecionado volta a mostrar todos
+    DATA.bolsistas.forEach((b) => activeBols.add(b.nome));
+  } else {
+    activeBols = new Set([nome]);
+  }
   renderCards();
   renderChips();
   renderChart();
