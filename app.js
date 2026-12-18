@@ -289,8 +289,22 @@ function renderMapGeral() {
       const m = byKey[norm(feat.properties.nm_mun)];
       if (!m) return;
       if (m.regional) {
-        if (!mapRegBounds[m.regional]) mapRegBounds[m.regional] = L.latLngBounds(lyr.getBounds());
-        else mapRegBounds[m.regional].extend(lyr.getBounds());
+        // Ignora ilhas oceânicas (ex.: Trindade e Martim Vaz, em Vitória, lng > -39) no cálculo de zoom
+        const addCoords = (coords) => {
+          if (!Array.isArray(coords) || !coords.length) return;
+          if (typeof coords[0] === "number") {
+            const [lng, lat] = coords;
+            if (lng < -39.0) {
+              if (!mapRegBounds[m.regional]) mapRegBounds[m.regional] = L.latLngBounds([lat, lng], [lat, lng]);
+              else mapRegBounds[m.regional].extend([lat, lng]);
+            }
+          } else {
+            coords.forEach(addCoords);
+          }
+        };
+        if (feat.geometry && feat.geometry.coordinates) {
+          addCoords(feat.geometry.coordinates);
+        }
       }
       const html = `
         <div style="font-family:Inter,sans-serif;font-size:12.5px;line-height:1.5;min-width:170px">
