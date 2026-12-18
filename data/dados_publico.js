@@ -1,6 +1,6 @@
 window.DADOS_PUBLICO = {
-  "atualizado_em": "2026-12-18T11:45:25-03:00",
-  "atualizado_br": "18/12/2026 11:45",
+  "atualizado_em": "2026-12-18T11:47:25-03:00",
+  "atualizado_br": "18/12/2026 11:47",
   "data_referencia": "2026-12-18",
   "totais": {
     "municipios_total": 78,
@@ -9,15 +9,15 @@ window.DADOS_PUBLICO = {
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 28,
     "geo_total": 123229,
-    "geo_feito": 85085,
-    "geo_pendente": 38144,
-    "pct_geo": 69.0,
-    "geo_hoje": 280,
+    "geo_feito": 85094,
+    "geo_pendente": 38135,
+    "pct_geo": 69.1,
+    "geo_hoje": 291,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
     "vias_total_km": 6171.4,
     "previsao_geral": {
-      "data_prevista": "2027-02-11",
+      "data_prevista": "2027-02-10",
       "status_previsao": "Estimado"
     }
   },
@@ -200,14 +200,14 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 5,
       "municipios_nao_iniciado": 7,
       "geo_total": 15520,
-      "geo_feito": 811,
-      "geo_pendente": 14709,
-      "geo_pendente_real": 14709,
-      "pct_geo": 5.2,
+      "geo_feito": 820,
+      "geo_pendente": 14700,
+      "geo_pendente_real": 14700,
+      "pct_geo": 5.3,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 811,
-      "porteiras_pendentes": 14709,
+      "porteiras_em_geo": 820,
+      "porteiras_pendentes": 14700,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -243,7 +243,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-28"
+        "data_prevista": "2027-01-27"
       }
     },
     {
@@ -271,7 +271,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-08"
+        "data_prevista": "2027-02-05"
       }
     },
     {
@@ -299,7 +299,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-11"
+        "data_prevista": "2027-02-10"
       }
     }
   ],
@@ -861,8 +861,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Divino de Sao Lourenco",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 2.3,
-      "geo_pendente": 790,
+      "pct_geo": 3.5,
+      "geo_pendente": 781,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
