@@ -109,6 +109,62 @@
         inset 0 1px 0 rgba(255, 255, 255, 0.08);
     }
 
+    /* Carta Especial Dourada (1º Lugar) */
+    @keyframes goldShimmer {
+      0% { transform: translateX(-110%) rotate(18deg); }
+      35%, 100% { transform: translateX(160%) rotate(18deg); }
+    }
+    .card-scene.is-leader .card-face {
+      background:
+        radial-gradient(130% 95% at 100% 0%, rgba(250, 204, 21, 0.26) 0%, transparent 58%),
+        radial-gradient(90% 80% at 0% 100%, rgba(245, 158, 11, 0.14) 0%, transparent 60%),
+        linear-gradient(155deg, #1b1710 0%, #111827 55%, #19140c 100%);
+      border: 1px solid rgba(250, 204, 21, 0.65);
+      box-shadow:
+        0 10px 30px rgba(245, 158, 11, 0.22),
+        0 0 0 1px rgba(253, 224, 71, 0.18),
+        inset 0 1px 0 rgba(254, 240, 138, 0.32);
+    }
+    [data-theme="light"] .card-scene.is-leader .card-face {
+      background:
+        radial-gradient(130% 95% at 100% 0%, rgba(250, 204, 21, 0.28) 0%, transparent 60%),
+        linear-gradient(155deg, #fffbeb 0%, #fef3c7 100%);
+      border: 1px solid rgba(217, 119, 6, 0.55);
+      box-shadow: 0 10px 26px rgba(217, 119, 6, 0.16);
+    }
+    .card-scene.is-leader .card-face::before {
+      height: 3.5px;
+      background: linear-gradient(90deg, #fef08a, #f59e0b, #fde047, #d97706);
+    }
+    .card-scene.is-leader .card-face::after {
+      background: linear-gradient(105deg, transparent 35%, rgba(254, 240, 138, 0.14) 50%, transparent 65%);
+      animation: goldShimmer 5.5s ease-in-out infinite;
+    }
+    .card-scene.is-leader .c-rank.rank-1 {
+      background: linear-gradient(135deg, #fde047, #d97706);
+      border-color: #fef08a;
+      color: #1c1304;
+      box-shadow: 0 2px 10px rgba(250, 204, 21, 0.4);
+      padding: 0 8px;
+      gap: 3px;
+    }
+    .card-scene.is-leader .c-name {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .c-line-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--accent);
+      flex: 0 0 8px;
+      box-shadow: 0 0 8px var(--accent);
+    }
+    .card-scene.is-leader .c-meta-fill {
+      background: linear-gradient(90deg, #f59e0b, #fde047);
+    }
+
     /* Topo da carta */
     .c-head {
       display: flex;
@@ -340,6 +396,6 @@
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
-  <script src="coordenacao.js?v=5"></script>
+  <script src="coordenacao.js?v=6"></script>
 </body>
 </html>

@@ -133,17 +133,20 @@ function renderCards() {
       const t = b.tendencia || {};
       const rankCls = rank <= 3 ? `rank-${rank}` : "";
 
+      const isLeader = rank === 1;
+      const rankLabel = isLeader ? `👑 #1` : `#${rank}`;
+
       return `
-        <div class="card-scene ${isFlipped ? "flipped" : ""} ${isDimmed ? "dimmed" : ""}" style="--accent:${col}" data-bols="${b.nome}">
+        <div class="card-scene ${isLeader ? "is-leader" : ""} ${isFlipped ? "flipped" : ""} ${isDimmed ? "dimmed" : ""}" style="--accent:${col}" data-bols="${b.nome}">
           <div class="card-inner">
             <!-- FRENTE -->
             <article class="card-face card-front">
               <div class="c-head">
-                <span class="c-rank ${rankCls}">#${rank}</span>
+                <span class="c-rank ${rankCls}">${rankLabel}</span>
                 ${renderTrendBadge(t)}
               </div>
 
-              <div class="c-name">${b.nome}</div>
+              <div class="c-name">${isLeader ? `<span class="c-line-dot" title="Cor da linha no gráfico"></span>` : ""}${b.nome}</div>
 
               <div class="c-stats">
                 <div>
