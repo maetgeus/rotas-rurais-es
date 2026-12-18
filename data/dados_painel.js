@@ -1,8 +1,8 @@
 window.DADOS_PAINEL = {
-  "atualizado_em": "2026-12-18T15:40:25-03:00",
+  "atualizado_em": "2026-12-18T15:40:34-03:00",
   "atualizado_br": "18/12/2026 15:40",
   "data_referencia": "2026-12-18",
-  "regional_ativa": "Sudoeste Serrana",
+  "regional_ativa": "Caparaó",
   "api_maps_data": "14/12/2026",
   "totais": {
     "municipios_total": 78,
@@ -14,7 +14,7 @@ window.DADOS_PAINEL = {
     "geo_feito": 85826,
     "geo_pendente": 37403,
     "pct_geo": 69.6,
-    "geo_hoje": 1022,
+    "geo_hoje": 1023,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
@@ -24,7 +24,7 @@ window.DADOS_PAINEL = {
     "vias_total_km": 6209.6,
     "vias_total_feicoes": 13825,
     "ritmo_7d_aparado": {
-      "media_diaria": 1412.8,
+      "media_diaria": 1413.0,
       "dias_considerados": 7,
       "amostra_7d": [
         {
@@ -53,7 +53,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-18",
-          "qtd": 1022
+          "qtd": 1023
         }
       ],
       "excluido_max": 2294,
@@ -299,7 +299,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2026-12-18",
-      "qtd": 1022,
+      "qtd": 1023,
       "fim_de_semana": false
     }
   ],
@@ -5172,7 +5172,7 @@ window.DADOS_PAINEL = {
           "pendente_real": 25,
           "pendente_codigos": [],
           "pct": 81.8,
-          "hoje": 112
+          "hoje": 113
         },
         "Bete": {
           "sinal": "🔴",
@@ -15600,8 +15600,8 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Márcia",
-      "feito_hoje": 112,
-      "ritmo_7d_aparado": 237.0,
+      "feito_hoje": 113,
+      "ritmo_7d_aparado": 237.2,
       "ultimos_7_dias": [
         {
           "data": "2026-12-12",
@@ -15635,7 +15635,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-18",
-          "qtd": 112,
+          "qtd": 113,
           "fim_de_semana": false
         }
       ],
@@ -16757,7 +16757,7 @@ window.DADOS_PAINEL = {
               "pendente_real": 25,
               "pendente_codigos": [],
               "pct": 81.8,
-              "hoje": 112,
+              "hoje": 113,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
