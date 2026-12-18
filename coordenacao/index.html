@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Coordenação — Rotas Rurais ES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css?v=2" />
+  <style>
+    .coord-page {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 28px 56px;
+    }
+    @media (max-width: 640px) {
+      .coord-page { padding: 16px 14px 40px; }
+    }
+
+    /* Cards dos 6 bolsistas */
+    .bols-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 1020px) {
+      .bols-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .bols-grid { grid-template-columns: 1fr; }
+    }
+    .b-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, opacity 0.15s ease, transform 0.12s ease;
+    }
+    .b-card:hover {
+      border-color: #475569;
+      transform: translateY(-1px);
+    }
+    .b-card.dimmed {
+      opacity: 0.42;
+    }
+    .b-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .b-name-wrap {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+    .b-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      flex: 0 0 10px;
+    }
+    .b-name {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .trend-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .trend-up {
+      background: rgba(16, 185, 129, 0.14);
+      color: #34d399;
+    }
+    .trend-down {
+      background: rgba(239, 68, 68, 0.14);
+      color: #f87171;
+    }
+    .trend-flat {
+      background: rgba(148, 163, 184, 0.14);
+      color: var(--muted);
+    }
+    .b-metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .b-metric-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+    .b-metric-val {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      line-height: 1.1;
+    }
+    .b-metric-val small {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-left: 2px;
+    }
+    .b-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 10px;
+      border-top: 1px solid var(--row-border);
+    }
+    .b-foot strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Painel do gráfico de evolução */
+    .chart-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--row-border);
+    }
+    .bols-chips {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .bols-chip {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.14s ease;
+    }
+    .bols-chip:hover {
+      border-color: #64748b;
+    }
+    .bols-chip.off {
+      opacity: 0.35;
+      background: transparent;
+    }
+    .bols-chip .c-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+    }
+    .quick-btns {
+      display: flex;
+      gap: 6px;
+    }
+    .quick-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .quick-btn:hover {
+      color: var(--text);
+      border-color: #64748b;
+    }
+    .coord-chart-box {
+      position: relative;
+      height: 400px;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">ES</div>
+        <span class="brand-title">Rotas Rurais · Coordenação</span>
+      </div>
+      <div class="topbar-right">
+        <div class="updated-tag" id="meta-updated">Carregando...</div>
+        <button id="btn-theme" class="theme-btn" title="Alternar tema" aria-label="Alternar tema">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="coord-page">
+    <section class="bols-grid" id="bols-grid"></section>
+
+    <section class="panel">
+      <div class="panel-head wrap">
+        <h2>Evolução por Bolsista</h2>
+        <div class="chart-controls">
+          <div class="toggle-group" id="mode-toggle">
+            <button class="toggle-btn active" data-mode="diario">Diário</button>
+            <button class="toggle-btn" data-mode="acum">Acumulado</button>
+          </div>
+          <div class="toggle-group" id="range-toggle">
+            <button class="toggle-btn" data-days="7">7d</button>
+            <button class="toggle-btn active" data-days="15">15d</button>
+            <button class="toggle-btn" data-days="30">30d</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="bols-chips" id="bols-chips"></div>
+        <div class="quick-btns">
+          <button type="button" class="quick-btn" id="btn-all">Todos</button>
+          <button type="button" class="quick-btn" id="btn-none">Limpar</button>
+        </div>
+      </div>
+
+      <div class="coord-chart-box">
+        <canvas id="chart-coord"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="coordenacao.js?v=1"></script>
+</body>
+</html>

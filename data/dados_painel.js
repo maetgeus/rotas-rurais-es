@@ -1,8 +1,8 @@
 window.DADOS_PAINEL = {
-  "atualizado_em": "2026-12-18T15:50:26-03:00",
-  "atualizado_br": "18/12/2026 15:50",
+  "atualizado_em": "2026-12-18T15:51:27-03:00",
+  "atualizado_br": "18/12/2026 15:51",
   "data_referencia": "2026-12-18",
-  "regional_ativa": "Sudoeste Serrana",
+  "regional_ativa": "Caparaó",
   "api_maps_data": "14/12/2026",
   "totais": {
     "municipios_total": 78,
@@ -11,20 +11,20 @@ window.DADOS_PAINEL = {
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 28,
     "geo_total": 123229,
-    "geo_feito": 85861,
-    "geo_pendente": 37368,
+    "geo_feito": 85863,
+    "geo_pendente": 37366,
     "pct_geo": 69.7,
-    "geo_hoje": 1057,
+    "geo_hoje": 1060,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
     "taxa_nao_enderecados": 10.56,
     "final_revisados": 3495,
     "pct_revisados": 5.04,
-    "vias_total_km": 6209.7,
-    "vias_total_feicoes": 13826,
+    "vias_total_km": 6209.8,
+    "vias_total_feicoes": 13827,
     "ritmo_7d_aparado": {
-      "media_diaria": 1419.8,
+      "media_diaria": 1420.4,
       "dias_considerados": 7,
       "amostra_7d": [
         {
@@ -53,7 +53,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-18",
-          "qtd": 1057
+          "qtd": 1060
         }
       ],
       "excluido_max": 2294,
@@ -141,13 +141,13 @@ window.DADOS_PAINEL = {
       "mes": "2027-01",
       "label": "01/27",
       "periodo": "10/12 a 09/01",
-      "geo_mes": 9544,
+      "geo_mes": 9548,
       "entregues_mes": 0,
-      "geo_acum": 85861,
+      "geo_acum": 85865,
       "entregues_acum": 62025,
       "data_fechamento": "2027-01-09",
-      "entregues_previsto_mes": 21032,
-      "entregues_previsto_acum": 83057,
+      "entregues_previsto_mes": 21034,
+      "entregues_previsto_acum": 83059,
       "entregues_previsto_muns": 15
     }
   ],
@@ -299,7 +299,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2026-12-18",
-      "qtd": 1057,
+      "qtd": 1060,
       "fim_de_semana": false
     }
   ],
@@ -482,14 +482,14 @@ window.DADOS_PAINEL = {
       "municipios_andamento": 5,
       "municipios_nao_iniciado": 7,
       "geo_total": 15520,
-      "geo_feito": 1509,
-      "geo_pendente": 14011,
-      "geo_pendente_real": 14011,
+      "geo_feito": 1511,
+      "geo_pendente": 14009,
+      "geo_pendente_real": 14009,
       "pct_geo": 9.7,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 1509,
-      "porteiras_pendentes": 14011,
+      "porteiras_em_geo": 1511,
+      "porteiras_pendentes": 14009,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -5105,11 +5105,11 @@ window.DADOS_PAINEL = {
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 809,
-      "geo_feito": 215,
-      "geo_pendente": 594,
-      "geo_pendente_real": 594,
+      "geo_feito": 216,
+      "geo_pendente": 593,
+      "geo_pendente_real": 593,
       "geo_pendente_codigos": [],
-      "pct_geo": 26.6,
+      "pct_geo": 26.7,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -5178,12 +5178,12 @@ window.DADOS_PAINEL = {
           "sinal": "🔴",
           "concluido": false,
           "total": 134,
-          "feito": 24,
-          "pendente": 110,
-          "pendente_real": 110,
+          "feito": 25,
+          "pendente": 109,
+          "pendente_real": 109,
           "pendente_codigos": [],
-          "pct": 17.9,
-          "hoje": 24
+          "pct": 18.7,
+          "hoje": 26
         }
       },
       "previsao": {
@@ -5301,11 +5301,11 @@ window.DADOS_PAINEL = {
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 824,
-      "geo_feito": 255,
-      "geo_pendente": 569,
-      "geo_pendente_real": 569,
+      "geo_feito": 256,
+      "geo_pendente": 568,
+      "geo_pendente_real": 568,
       "geo_pendente_codigos": [],
-      "pct_geo": 30.9,
+      "pct_geo": 31.1,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -5352,12 +5352,12 @@ window.DADOS_PAINEL = {
           "sinal": "🟡",
           "concluido": false,
           "total": 138,
-          "feito": 119,
-          "pendente": 19,
-          "pendente_real": 19,
+          "feito": 120,
+          "pendente": 18,
+          "pendente_real": 18,
           "pendente_codigos": [],
-          "pct": 86.2,
-          "hoje": 119
+          "pct": 87.0,
+          "hoje": 120
         },
         "Márcia": {
           "sinal": "🔵",
@@ -8236,7 +8236,165 @@ window.DADOS_PAINEL = {
       "nome": "Gabrielle",
       "feito_hoje": 407,
       "ritmo_7d_aparado": 492.2,
+      "tendencia": {
+        "direcao": "descendente",
+        "variacao_pct": -6.9,
+        "media_recente": 428.0,
+        "media_anterior": 459.5
+      },
       "ultimos_7_dias": [
+        {
+          "data": "2026-12-12",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-13",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-14",
+          "qtd": 769,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-15",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 481,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 34,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-18",
+          "qtd": 407,
+          "fim_de_semana": false
+        }
+      ],
+      "ultimos_30_dias": [
+        {
+          "data": "2026-11-19",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-20",
+          "qtd": 45,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-21",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-22",
+          "qtd": 106,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-23",
+          "qtd": 210,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-24",
+          "qtd": 369,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-26",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-27",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-28",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-29",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-30",
+          "qtd": 220,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-01",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-02",
+          "qtd": 255,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-03",
+          "qtd": 121,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-04",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-05",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-06",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-07",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-08",
+          "qtd": 380,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-09",
+          "qtd": 913,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-10",
+          "qtd": 424,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-11",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
         {
           "data": "2026-12-12",
           "qtd": 0,
@@ -10077,7 +10235,165 @@ window.DADOS_PAINEL = {
       "nome": "Helena",
       "feito_hoje": 35,
       "ritmo_7d_aparado": 255.0,
+      "tendencia": {
+        "direcao": "ascendente",
+        "variacao_pct": 108.0,
+        "media_recente": 560.7,
+        "media_anterior": 269.5
+      },
       "ultimos_7_dias": [
+        {
+          "data": "2026-12-12",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-13",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-14",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-15",
+          "qtd": 207,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 1332,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-18",
+          "qtd": 35,
+          "fim_de_semana": false
+        }
+      ],
+      "ultimos_30_dias": [
+        {
+          "data": "2026-11-19",
+          "qtd": 605,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-20",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-21",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-22",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-23",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-24",
+          "qtd": 600,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-26",
+          "qtd": 393,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-27",
+          "qtd": 480,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-28",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-29",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-30",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-01",
+          "qtd": 414,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-02",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-03",
+          "qtd": 177,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-04",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-05",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-06",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-07",
+          "qtd": 11,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-08",
+          "qtd": 190,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-09",
+          "qtd": 700,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-10",
+          "qtd": 143,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-11",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
         {
           "data": "2026-12-12",
           "qtd": 0,
@@ -11922,7 +12238,165 @@ window.DADOS_PAINEL = {
       "nome": "Neide",
       "feito_hoje": 61,
       "ritmo_7d_aparado": 277.4,
+      "tendencia": {
+        "direcao": "descendente",
+        "variacao_pct": -16.5,
+        "media_recente": 307.0,
+        "media_anterior": 367.8
+      },
       "ultimos_7_dias": [
+        {
+          "data": "2026-12-12",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-13",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-14",
+          "qtd": 300,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-15",
+          "qtd": 331,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 380,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 210,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-18",
+          "qtd": 61,
+          "fim_de_semana": false
+        }
+      ],
+      "ultimos_30_dias": [
+        {
+          "data": "2026-11-19",
+          "qtd": 76,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-20",
+          "qtd": 1,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-21",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-22",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-23",
+          "qtd": 385,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-24",
+          "qtd": 173,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-25",
+          "qtd": 316,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-26",
+          "qtd": 205,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-27",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-28",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-29",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-30",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-01",
+          "qtd": 142,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-02",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-03",
+          "qtd": 250,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-04",
+          "qtd": 199,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-05",
+          "qtd": 100,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-06",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-07",
+          "qtd": 241,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-08",
+          "qtd": 300,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-09",
+          "qtd": 705,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-10",
+          "qtd": 166,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-11",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
         {
           "data": "2026-12-12",
           "qtd": 0,
@@ -13765,8 +14239,14 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Helder",
-      "feito_hoje": 234,
-      "ritmo_7d_aparado": 263.0,
+      "feito_hoje": 235,
+      "ritmo_7d_aparado": 263.2,
+      "tendencia": {
+        "direcao": "ascendente",
+        "variacao_pct": 39.4,
+        "media_recente": 314.3,
+        "media_anterior": 225.5
+      },
       "ultimos_7_dias": [
         {
           "data": "2026-12-12",
@@ -13800,7 +14280,159 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-18",
-          "qtd": 234,
+          "qtd": 235,
+          "fim_de_semana": false
+        }
+      ],
+      "ultimos_30_dias": [
+        {
+          "data": "2026-11-19",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-20",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-21",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-22",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-23",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-26",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-27",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-28",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-29",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-30",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-01",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-02",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-03",
+          "qtd": 66,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-04",
+          "qtd": 198,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-05",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-06",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-07",
+          "qtd": 303,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-08",
+          "qtd": 138,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-09",
+          "qtd": 331,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-10",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-11",
+          "qtd": 130,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-12",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-13",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-14",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-15",
+          "qtd": 313,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 324,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 306,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-18",
+          "qtd": 235,
           "fim_de_semana": false
         }
       ],
@@ -13808,8 +14440,8 @@ window.DADOS_PAINEL = {
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 4,
       "regional_total": 2578,
-      "regional_feito": 379,
-      "regional_pendente": 988,
+      "regional_feito": 380,
+      "regional_pendente": 987,
       "meta_diaria_prazo": 306,
       "regionais": [
         {
@@ -14816,9 +15448,9 @@ window.DADOS_PAINEL = {
           "regional": "Caparaó",
           "concluida": false,
           "total": 2578,
-          "feito": 379,
-          "pendente": 2199,
-          "pendente_real": 2199,
+          "feito": 380,
+          "pendente": 2198,
+          "pendente_real": 2198,
           "pct": 14.7,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 4,
@@ -14897,12 +15529,12 @@ window.DADOS_PAINEL = {
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 138,
-              "feito": 119,
-              "pendente": 19,
-              "pendente_real": 19,
+              "feito": 120,
+              "pendente": 18,
+              "pendente_real": 18,
               "pendente_codigos": [],
-              "pct": 86.2,
-              "hoje": 119,
+              "pct": 87.0,
+              "hoje": 120,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -15602,7 +16234,165 @@ window.DADOS_PAINEL = {
       "nome": "Márcia",
       "feito_hoje": 119,
       "ritmo_7d_aparado": 238.4,
+      "tendencia": {
+        "direcao": "ascendente",
+        "variacao_pct": 22.6,
+        "media_recente": 281.7,
+        "media_anterior": 229.8
+      },
       "ultimos_7_dias": [
+        {
+          "data": "2026-12-12",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-13",
+          "qtd": 1,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-14",
+          "qtd": 412,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-15",
+          "qtd": 466,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 196,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 183,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-18",
+          "qtd": 119,
+          "fim_de_semana": false
+        }
+      ],
+      "ultimos_30_dias": [
+        {
+          "data": "2026-11-19",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-20",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-21",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-22",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-23",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-26",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-27",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-28",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-29",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-30",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-01",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-02",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-03",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-04",
+          "qtd": 266,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-05",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-06",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-07",
+          "qtd": 287,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-08",
+          "qtd": 205,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-09",
+          "qtd": 282,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-10",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-11",
+          "qtd": 20,
+          "fim_de_semana": false
+        },
         {
           "data": "2026-12-12",
           "qtd": 0,
@@ -17440,8 +18230,14 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Bete",
-      "feito_hoje": 201,
-      "ritmo_7d_aparado": 254.4,
+      "feito_hoje": 203,
+      "ritmo_7d_aparado": 254.8,
+      "tendencia": {
+        "direcao": "ascendente",
+        "variacao_pct": 74.4,
+        "media_recente": 346.7,
+        "media_anterior": 198.8
+      },
       "ultimos_7_dias": [
         {
           "data": "2026-12-12",
@@ -17475,7 +18271,159 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-18",
-          "qtd": 201,
+          "qtd": 203,
+          "fim_de_semana": false
+        }
+      ],
+      "ultimos_30_dias": [
+        {
+          "data": "2026-11-19",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-20",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-21",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-22",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-23",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-26",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-27",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-11-28",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-29",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-11-30",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-01",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-02",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-03",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-04",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-05",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-06",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-07",
+          "qtd": 197,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-08",
+          "qtd": 214,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-09",
+          "qtd": 65,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-10",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-11",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-12",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-13",
+          "qtd": 0,
+          "fim_de_semana": true
+        },
+        {
+          "data": "2026-12-14",
+          "qtd": 319,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-15",
+          "qtd": 502,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-16",
+          "qtd": 309,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-17",
+          "qtd": 229,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-18",
+          "qtd": 203,
           "fim_de_semana": false
         }
       ],
@@ -17483,8 +18431,8 @@ window.DADOS_PAINEL = {
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 6,
       "regional_total": 2580,
-      "regional_feito": 285,
-      "regional_pendente": 2536,
+      "regional_feito": 286,
+      "regional_pendente": 2535,
       "meta_diaria_prazo": 457,
       "regionais": [
         {
@@ -18491,10 +19439,10 @@ window.DADOS_PAINEL = {
           "regional": "Caparaó",
           "concluida": false,
           "total": 2580,
-          "feito": 285,
-          "pendente": 2295,
-          "pendente_real": 2295,
-          "pct": 11.0,
+          "feito": 286,
+          "pendente": 2294,
+          "pendente_real": 2294,
+          "pct": 11.1,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 6,
           "meta_diaria": 457,
@@ -18572,12 +19520,12 @@ window.DADOS_PAINEL = {
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 134,
-              "feito": 24,
-              "pendente": 110,
-              "pendente_real": 110,
+              "feito": 25,
+              "pendente": 109,
+              "pendente_real": 109,
               "pendente_codigos": [],
-              "pct": 17.9,
-              "hoje": 24,
+              "pct": 18.7,
+              "hoje": 26,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
