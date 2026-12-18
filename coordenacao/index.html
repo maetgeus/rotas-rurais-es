@@ -19,7 +19,7 @@
       .coord-page { padding: 14px 12px 36px; }
     }
 
-    /* 6 cartas lado a lado em desktop */
+    /* 6 cartas lado a lado em telas grandes; 1 abaixo da outra se não houver espaço */
     .bols-grid {
       display: grid;
       grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -27,10 +27,10 @@
       margin-bottom: 22px;
     }
     @media (max-width: 1180px) {
-      .bols-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    }
-    @media (max-width: 680px) {
-      .bols-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .bols-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
     }
 
     .card-scene {
