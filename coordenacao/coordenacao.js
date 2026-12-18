@@ -85,14 +85,18 @@ function renderTrendBadge(t) {
   return `<span class="trend-pill trend-flat" title="Média recente (${fmtDec(t.media_recente, 0)}/d) vs anterior (${fmtDec(t.media_anterior, 0)}/d)">→ Estável ${sign}${fmtDec(pct, 0)}%</span>`;
 }
 
+function getBolsistasOrdenados() {
+  return [...DATA.bolsistas].sort((a, b) => (b.ritmo_7d_aparado || 0) - (a.ritmo_7d_aparado || 0));
+}
+
 function renderCards() {
   const wrap = document.getElementById("bols-grid");
-  wrap.innerHTML = DATA.bolsistas
+  wrap.innerHTML = getBolsistasOrdenados()
     .map((b, idx) => {
       const col = getColor(b.nome, idx);
       const isOn = activeBols.has(b.nome);
       return `
-        <article class="b-card ${isOn ? "" : "dimmed"}" data-bols="${b.nome}" title="Clique para ativar/desativar no gráfico">
+        <article class="b-card ${isOn ? "" : "dimmed"}" data-bols="${b.nome}" title="Clique para filtrar no gráfico (clique novamente para ver todos)">
           <div class="b-card-head">
             <div class="b-name-wrap">
               <span class="b-dot" style="background:${col}"></span>
@@ -106,7 +110,7 @@ function renderCards() {
               <div class="b-metric-val">${fmtInt(b.feito_hoje)}</div>
             </div>
             <div>
-              <div class="b-metric-label">Ritmo (7d)</div>
+              <div class="b-metric-label">Ritmo</div>
               <div class="b-metric-val">${fmtDec(b.ritmo_7d_aparado, 0)}<small>/dia</small></div>
             </div>
           </div>
@@ -124,26 +128,6 @@ function renderCards() {
   });
 }
 
-function renderChips() {
-  const wrap = document.getElementById("bols-chips");
-  wrap.innerHTML = DATA.bolsistas
-    .map((b, idx) => {
-      const col = getColor(b.nome, idx);
-      const isOn = activeBols.has(b.nome);
-      return `
-        <button type="button" class="bols-chip ${isOn ? "" : "off"}" data-bols="${b.nome}">
-          <span class="c-dot" style="background:${col}"></span>
-          <span>${b.nome}</span>
-        </button>
-      `;
-    })
-    .join("");
-
-  wrap.querySelectorAll(".bols-chip").forEach((btn) => {
-    btn.addEventListener("click", (e) => selectBolsista(btn.dataset.bols, e.ctrlKey || e.metaKey || e.shiftKey));
-  });
-}
-
 function selectBolsista(nome, multi = false) {
   if (multi) {
     if (activeBols.has(nome)) activeBols.delete(nome);
@@ -155,7 +139,6 @@ function selectBolsista(nome, multi = false) {
     activeBols = new Set([nome]);
   }
   renderCards();
-  renderChips();
   renderChart();
 }
 
@@ -290,20 +273,6 @@ function setupEvents() {
       renderChart();
     });
   });
-
-  document.getElementById("btn-all").addEventListener("click", () => {
-    DATA.bolsistas.forEach((b) => activeBols.add(b.nome));
-    renderCards();
-    renderChips();
-    renderChart();
-  });
-
-  document.getElementById("btn-none").addEventListener("click", () => {
-    activeBols.clear();
-    renderCards();
-    renderChips();
-    renderChart();
-  });
 }
 
 async function init() {
@@ -316,7 +285,6 @@ async function init() {
   DATA.bolsistas.forEach((b) => activeBols.add(b.nome));
   document.getElementById("meta-updated").textContent = `Última alteração em ${DATA.atualizado_br}`;
   renderCards();
-  renderChips();
   renderChart();
   setInterval(silentRefresh, 30000);
 }

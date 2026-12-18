@@ -415,10 +415,15 @@ function renderChartEvolucao() {
     const labels = meses.map((m) => m.label);
     const n = meses.length;
     const ult = n > 0 ? meses[n - 1] : null;
+    const dataFech = ult && ult.data_fechamento ? fmtShortDate(ult.data_fechamento) : "09";
+    const temPrevGeo = Boolean(
+      n >= 2 && ult && ult.geo_previsto_acum && ult.geo_previsto_acum > meses[n - 2].geo_acum
+    );
     const temPrevEntrega = Boolean(
       n >= 2 && ult && ult.entregues_previsto_acum && ult.entregues_previsto_acum > meses[n - 2].entregues_acum
     );
 
+    const geoRealData = meses.map((m, idx) => (temPrevGeo && idx === n - 1 ? null : m.geo_acum));
     const entRealData = meses.map((m, idx) =>
       temPrevEntrega && idx === n - 1 && m.entregues_mes === 0 ? null : m.entregues_acum
     );
@@ -426,7 +431,7 @@ function renderChartEvolucao() {
     const datasets = [
       {
         label: "Geoprocessamento",
-        data: meses.map((m) => m.geo_acum),
+        data: geoRealData,
         borderColor: "#f59e0b",
         backgroundColor: "rgba(245, 158, 11, 0.1)",
         borderWidth: 2.5,
@@ -444,8 +449,28 @@ function renderChartEvolucao() {
       },
     ];
 
+    if (temPrevGeo) {
+      const prevGeoData = meses.map((m, idx) => {
+        if (idx === n - 2) return m.geo_acum;
+        if (idx === n - 1) return m.geo_previsto_acum;
+        return null;
+      });
+      datasets.push({
+        label: `Previsão Geo (${dataFech})`,
+        data: prevGeoData,
+        borderColor: "#f59e0b",
+        backgroundColor: "rgba(245, 158, 11, 0.08)",
+        borderWidth: 2.5,
+        borderDash: [6, 5],
+        pointRadius: meses.map((_, idx) => (idx === n - 1 ? 4.5 : 0)),
+        pointBackgroundColor: "#f59e0b",
+        tension: 0,
+        fill: false,
+        _prevType: "geo",
+      });
+    }
+
     if (temPrevEntrega) {
-      const dataFech = ult.data_fechamento ? fmtShortDate(ult.data_fechamento) : "09";
       const prevData = meses.map((m, idx) => {
         if (idx === n - 2) return m.entregues_acum;
         if (idx === n - 1) return m.entregues_previsto_acum;
@@ -462,6 +487,7 @@ function renderChartEvolucao() {
         pointBackgroundColor: "#38bdf8",
         tension: 0,
         fill: false,
+        _prevType: "entrega",
       });
     }
 
@@ -488,7 +514,10 @@ function renderChartEvolucao() {
                 const idx = c.dataIndex;
                 const m = meses[idx];
                 if (c.dataset.borderDash && idx === n - 2) return null;
-                if (c.dataset.borderDash && m && m.entregues_previsto_mes) {
+                if (c.dataset._prevType === "geo" && m) {
+                  return ` ${c.dataset.label}: ${fmtInt(c.parsed.y)} (atual: ${fmtInt(m.geo_acum)})`;
+                }
+                if (c.dataset._prevType === "entrega" && m && m.entregues_previsto_mes) {
                   const munsTxt = m.entregues_previsto_muns ? ` · ${m.entregues_previsto_muns} municípios` : "";
                   return ` ${c.dataset.label}: ${fmtInt(c.parsed.y)} (+${fmtInt(m.entregues_previsto_mes)}${munsTxt})`;
                 }
