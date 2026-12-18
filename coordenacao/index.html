@@ -35,9 +35,31 @@
 
     .card-scene {
       perspective: 1100px;
-      height: 220px;
+      height: 176px;
       cursor: pointer;
       transition: opacity 0.2s ease, transform 0.18s ease;
+    }
+    @media (max-width: 1180px) {
+      .card-scene {
+        height: 138px;
+      }
+      .card-face {
+        padding: 11px 14px 10px;
+      }
+      .c-name {
+        font-size: 14.5px;
+      }
+      .c-stat-val {
+        font-size: 19px;
+      }
+      .back-rows {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px 18px;
+      }
+      .back-row {
+        padding-bottom: 4px;
+      }
     }
     .card-scene:hover {
       transform: translateY(-3px);
@@ -66,7 +88,7 @@
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
       border-radius: 16px;
-      padding: 15px 15px 14px;
+      padding: 12px 14px 11px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -311,7 +333,7 @@
     .back-rows {
       display: flex;
       flex-direction: column;
-      gap: 11px;
+      gap: 7px;
       position: relative;
       z-index: 1;
     }
@@ -320,7 +342,7 @@
       align-items: baseline;
       justify-content: space-between;
       gap: 8px;
-      padding-bottom: 8px;
+      padding-bottom: 5px;
       border-bottom: 1px solid rgba(148, 163, 184, 0.12);
     }
     .back-row:last-child {
