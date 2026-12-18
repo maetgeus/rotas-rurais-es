@@ -1,9 +1,6 @@
-const REPO_OWNER = "maetgeus";
-const REPO_NAME = "rotas-rurais-es";
-const FILE_PATH = "data/ausencias.json";
-const RAW_URL = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/main/${FILE_PATH}`;
-const API_URL = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${FILE_PATH}`;
-const TOKEN_KEY = "rotas_gh_token";
+const SUPABASE_URL = "https://augtilvwfxjcmawlbmjj.supabase.co";
+const SUPABASE_KEY = "sb_publishable_Ab-zcny0GryhF0cAAX1iRg_LvTWCLwu";
+const REST_ENDPOINT = `${SUPABASE_URL}/rest/v1/rotas_ausencias`;
 
 const BOLSISTAS = ["Helder", "Márcia", "Bete", "Gabrielle", "Helena", "Neide"];
 const MESES_PT = [
@@ -11,122 +8,145 @@ const MESES_PT = [
   "julho", "agosto", "setembro", "outubro", "novembro", "dezembro",
 ];
 
-let STATE = {
-  atualizado_em: "",
-  dias_nao_uteis_gerais: [],
-  ausencias_bolsistas: {},
-};
+// Estado interno: conjuntos de datas ISO ("YYYY-MM-DD") para edição fluida
+let GERAIS = new Set();
+let POR_BOLSISTA = {};
+BOLSISTAS.forEach((b) => { POR_BOLSISTA[b] = new Set(); });
+
 let selectedPerson = "Helder"; // ou "__GERAL__"
-let calYear = 2026;
-let calMonth = 11; // 0-indexed (11 = Dezembro)
+let baseYear = 2026;
+let baseMonth = 11; // 0-indexed (11 = Dezembro 2026; exibe Dez 2026 + Jan 2027)
 let dirty = false;
 
 function pad2(n) { return String(n).padStart(2, "0"); }
 function toIso(y, m0, d) { return `${y}-${pad2(m0 + 1)}-${pad2(d)}`; }
-function fmtBr(iso) {
-  if (!iso) return "-";
-  const [y, m, d] = iso.split("-");
-  return `${d}/${m}/${y}`;
+function fmtShort(iso) {
+  const [, m, d] = iso.split("-");
+  return `${d}/${m}`;
+}
+function isWeekendIso(iso) {
+  const dow = new Date(`${iso}T12:00:00`).getDay();
+  return dow === 0 || dow === 6;
+}
+function nextDayIso(iso) {
+  const d = new Date(`${iso}T12:00:00`);
+  d.setDate(d.getDate() + 1);
+  return toIso(d.getFullYear(), d.getMonth(), d.getDate());
 }
 
-function showStatus(msg, type = "") {
-  const el = document.getElementById("status-banner");
-  if (!msg) {
-    el.classList.add("hidden");
-    return;
-  }
-  el.className = `status-banner ${type}`;
+function setStatus(msg, cls = "") {
+  const el = document.getElementById("save-status");
   el.textContent = msg;
-  el.classList.remove("hidden");
+  el.className = `f-save-status ${cls}`;
 }
 
-function expandRanges(ranges) {
-  const set = new Set();
+function setDirty(flag) {
+  dirty = flag;
+  document.getElementById("btn-save").disabled = !flag;
+  if (flag) setStatus("Alterações não salvas");
+}
+
+// Compacta um Set de datas ISO em intervalos contíguos [{inicio, fim}]
+function compactToRanges(dateSet) {
+  const sorted = Array.from(dateSet).sort();
+  if (!sorted.length) return [];
+  const ranges = [];
+  let ini = sorted[0];
+  let prev = sorted[0];
+  for (let i = 1; i < sorted.length; i++) {
+    const cur = sorted[i];
+    if (cur === nextDayIso(prev)) {
+      prev = cur;
+    } else {
+      ranges.push({ inicio: ini, fim: prev, motivo: "Ausência" });
+      ini = cur;
+      prev = cur;
+    }
+  }
+  ranges.push({ inicio: ini, fim: prev, motivo: "Ausência" });
+  return ranges;
+}
+
+function expandRangesIntoSet(ranges, targetSet) {
   for (const r of ranges || []) {
-    const ini = new Date(`${r.inicio}T12:00:00`);
-    const fim = new Date(`${(r.fim || r.inicio)}T12:00:00`);
-    for (let d = new Date(ini); d <= fim; d.setDate(d.getDate() + 1)) {
-      set.add(toIso(d.getFullYear(), d.getMonth(), d.getDate()));
+    if (typeof r === "string") {
+      targetSet.add(r);
+    } else if (r && r.inicio) {
+      let cur = r.inicio;
+      const fim = r.fim || r.inicio;
+      let guard = 0;
+      while (cur <= fim && guard < 400) {
+        targetSet.add(cur);
+        cur = nextDayIso(cur);
+        guard++;
+      }
     }
   }
-  return set;
 }
 
-function normalizePersonRanges(nome) {
-  const list = STATE.ausencias_bolsistas[nome] || [];
-  list.sort((a, b) => (a.inicio || "").localeCompare(b.inicio || ""));
-  STATE.ausencias_bolsistas[nome] = list;
-}
-
-function markDirty() {
-  dirty = true;
-  showStatus("Há alterações não salvas. Clique em \"Salvar no GitHub\" para aplicar no painel.", "warn");
-}
-
-function toggleDayForPerson(iso) {
-  if (selectedPerson === "__GERAL__") {
-    const idx = STATE.dias_nao_uteis_gerais.indexOf(iso);
-    if (idx >= 0) STATE.dias_nao_uteis_gerais.splice(idx, 1);
-    else STATE.dias_nao_uteis_gerais.push(iso);
-    STATE.dias_nao_uteis_gerais.sort();
-    markDirty();
-    renderAll();
-    return;
+function countBusinessDays(dateSet) {
+  let n = 0;
+  for (const iso of dateSet) {
+    if (!isWeekendIso(iso)) n++;
   }
+  return n;
+}
 
-  const list = STATE.ausencias_bolsistas[selectedPerson] || [];
-  // Verifica se o dia está coberto por algum período
-  const idx = list.findIndex((r) => iso >= r.inicio && iso <= (r.fim || r.inicio));
-  if (idx >= 0) {
-    const r = list[idx];
-    const ini = r.inicio;
-    const fim = r.fim || r.inicio;
-    list.splice(idx, 1);
-    if (ini !== fim) {
-      // Divide o período ao redor do dia removido
-      const prevD = new Date(`${iso}T12:00:00`);
-      prevD.setDate(prevD.getDate() - 1);
-      const prevIso = toIso(prevD.getFullYear(), prevD.getMonth(), prevD.getDate());
-      const nextD = new Date(`${iso}T12:00:00`);
-      nextD.setDate(nextD.getDate() + 1);
-      const nextIso = toIso(nextD.getFullYear(), nextD.getMonth(), nextD.getDate());
-      if (prevIso >= ini) list.push({ inicio: ini, fim: prevIso, motivo: r.motivo || "Ausência" });
-      if (nextIso <= fim) list.push({ inicio: nextIso, fim: fim, motivo: r.motivo || "Ausência" });
-    }
-  } else {
-    list.push({ inicio: iso, fim: iso, motivo: "Ausência" });
-  }
-  STATE.ausencias_bolsistas[selectedPerson] = list;
-  normalizePersonRanges(selectedPerson);
-  markDirty();
+function toggleDay(iso) {
+  const target = selectedPerson === "__GERAL__" ? GERAIS : POR_BOLSISTA[selectedPerson];
+  if (target.has(iso)) target.delete(iso);
+  else target.add(iso);
+  setDirty(true);
   renderAll();
 }
 
-function renderTabs() {
-  const wrap = document.getElementById("person-tabs");
-  const items = [
-    ...BOLSISTAS.map((b) => ({
-      id: b,
-      label: b,
-      count: expandRanges(STATE.ausencias_bolsistas[b]).size,
-    })),
-    {
-      id: "__GERAL__",
-      label: "Recesso Geral",
-      count: STATE.dias_nao_uteis_gerais.length,
-    },
-  ];
+function removeRange(ini, fim) {
+  const target = selectedPerson === "__GERAL__" ? GERAIS : POR_BOLSISTA[selectedPerson];
+  let cur = ini;
+  let guard = 0;
+  while (cur <= fim && guard < 400) {
+    target.delete(cur);
+    cur = nextDayIso(cur);
+    guard++;
+  }
+  setDirty(true);
+  renderAll();
+}
 
-  wrap.innerHTML = items
-    .map((it) => `
-      <button type="button" class="person-btn ${selectedPerson === it.id ? "active" : ""}" data-id="${it.id}">
-        <span>${it.label}</span>
-        ${it.count > 0 ? `<span class="cnt">${it.count}d</span>` : ""}
+function renderSidebar() {
+  const wrap = document.getElementById("sidebar");
+  const rows = BOLSISTAS.map((b) => {
+    const n = countBusinessDays(POR_BOLSISTA[b]);
+    const active = selectedPerson === b ? "active" : "";
+    return `
+      <button type="button" class="f-person ${active}" data-id="${b}">
+        <span class="f-person-left">
+          <span class="f-avatar">${b[0]}</span>
+          <span>${b}</span>
+        </span>
+        <span class="f-badge ${n ? "" : "zero"}">${n ? `${n}d` : "—"}</span>
       </button>
-    `)
-    .join("");
+    `;
+  }).join("");
 
-  wrap.querySelectorAll(".person-btn").forEach((btn) => {
+  const gCount = countBusinessDays(GERAIS);
+  const gActive = selectedPerson === "__GERAL__" ? "active" : "";
+
+  wrap.innerHTML = `
+    <div class="f-side-label">Equipe</div>
+    ${rows}
+    <div class="f-divider"></div>
+    <div class="f-side-label">Calendário</div>
+    <button type="button" class="f-person ${gActive}" data-id="__GERAL__">
+      <span class="f-person-left">
+        <span class="f-avatar">★</span>
+        <span>Recesso Geral</span>
+      </span>
+      <span class="f-badge geral-b">${gCount}d</span>
+    </button>
+  `;
+
+  wrap.querySelectorAll(".f-person").forEach((btn) => {
     btn.addEventListener("click", () => {
       selectedPerson = btn.dataset.id;
       renderAll();
@@ -134,231 +154,182 @@ function renderTabs() {
   });
 }
 
-function renderCalendar() {
+function buildMonthHtml(year, month0) {
   const isGeral = selectedPerson === "__GERAL__";
-  document.getElementById("editor-title").textContent = isGeral
-    ? "Calendário — Recesso / Feriados Gerais"
-    : `Calendário — ${selectedPerson}`;
-  document.getElementById("field-motivo").classList.toggle("hidden", isGeral);
+  const personSet = isGeral ? new Set() : POR_BOLSISTA[selectedPerson];
+  const firstDow = new Date(year, month0, 1).getDay();
+  const totalDays = new Date(year, month0 + 1, 0).getDate();
 
-  document.getElementById("cal-title").textContent = `${MESES_PT[calMonth]} de ${calYear}`;
-  const firstDow = new Date(calYear, calMonth, 1).getDay();
-  const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
-
-  const geraisSet = new Set(STATE.dias_nao_uteis_gerais);
-  const personSet = isGeral ? new Set() : expandRanges(STATE.ausencias_bolsistas[selectedPerson]);
-
-  let html = "";
+  let daysHtml = "";
   for (let i = 0; i < firstDow; i++) {
-    html += `<button type="button" class="cal-day empty" disabled></button>`;
+    daysHtml += `<button type="button" class="f-day empty" disabled></button>`;
   }
-  for (let d = 1; d <= daysInMonth; d++) {
-    const dow = new Date(calYear, calMonth, d).getDay();
-    const isWeekend = dow === 0 || dow === 6;
-    const iso = toIso(calYear, calMonth, d);
-    const isG = geraisSet.has(iso);
-    const isP = personSet.has(iso);
-    let cls = "cal-day";
-    if (isWeekend) cls += " weekend";
-    else if (isGeral && isG) cls += " selected-geral";
-    else if (!isGeral && isP) cls += " selected";
-    else if (isG) cls += " geral";
+  for (let d = 1; d <= totalDays; d++) {
+    const iso = toIso(year, month0, d);
+    const wk = isWeekendIso(iso);
+    const inG = GERAIS.has(iso);
+    const inP = personSet.has(iso);
 
-    html += `<button type="button" class="${cls}" data-iso="${iso}" ${isWeekend ? "disabled" : ""}>${d}</button>`;
+    let cls = "f-day";
+    if (wk) cls += " weekend";
+    else if (isGeral && inG) cls += " is-selected-geral";
+    else if (!isGeral && inP) cls += " is-selected";
+    else if (inG) cls += " is-geral";
+
+    daysHtml += `<button type="button" class="${cls}" data-iso="${iso}" ${wk ? "disabled" : ""}>${d}</button>`;
   }
 
-  const grid = document.getElementById("cal-days");
-  grid.innerHTML = html;
-  grid.querySelectorAll(".cal-day:not(:disabled)").forEach((btn) => {
-    btn.addEventListener("click", () => toggleDayForPerson(btn.dataset.iso));
+  return `
+    <div>
+      <div class="f-cal-title">${MESES_PT[month0]} ${year}</div>
+      <div class="f-dow">
+        <span>D</span><span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span>
+      </div>
+      <div class="f-days">${daysHtml}</div>
+    </div>
+  `;
+}
+
+function renderCalendars() {
+  const isGeral = selectedPerson === "__GERAL__";
+  const target = isGeral ? GERAIS : POR_BOLSISTA[selectedPerson];
+  const n = countBusinessDays(target);
+
+  document.getElementById("person-title").textContent = isGeral ? "Recesso Geral" : selectedPerson;
+  document.getElementById("person-sub").textContent = isGeral
+    ? `${n} dia(s) útil(eis) marcados como recesso ou feriado para toda a equipe.`
+    : `${n} dia(s) útil(eis) de ausência marcados. Clique nos dias para alternar.`;
+
+  const m2Year = baseMonth === 11 ? baseYear + 1 : baseYear;
+  const m2Month = (baseMonth + 1) % 12;
+
+  const wrap = document.getElementById("calendars");
+  wrap.innerHTML = buildMonthHtml(baseYear, baseMonth) + buildMonthHtml(m2Year, m2Month);
+  wrap.querySelectorAll(".f-day:not(:disabled)").forEach((btn) => {
+    btn.addEventListener("click", () => toggleDay(btn.dataset.iso));
   });
 }
 
-function renderList() {
+function renderChips() {
   const isGeral = selectedPerson === "__GERAL__";
-  const wrap = document.getElementById("aus-list");
-  document.getElementById("list-title").textContent = isGeral
-    ? "Dias não úteis gerais"
-    : `Ausências de ${selectedPerson}`;
+  const target = isGeral ? GERAIS : POR_BOLSISTA[selectedPerson];
+  const ranges = compactToRanges(target);
+  const wrap = document.getElementById("chips-list");
 
-  if (isGeral) {
-    const dias = STATE.dias_nao_uteis_gerais;
-    if (!dias.length) {
-      wrap.innerHTML = `<p class="modal-empty">Nenhum feriado ou recesso geral cadastrado.</p>`;
-      return;
-    }
-    wrap.innerHTML = dias
-      .map((iso, idx) => `
-        <div class="aus-item">
-          <div><strong>${fmtBr(iso)}</strong><span class="tag-motivo">Recesso geral</span></div>
-          <button type="button" class="btn-del" data-idx="${idx}" title="Remover">×</button>
-        </div>
-      `)
-      .join("");
-    wrap.querySelectorAll(".btn-del").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        STATE.dias_nao_uteis_gerais.splice(Number(btn.dataset.idx), 1);
-        markDirty();
-        renderAll();
-      });
-    });
+  if (!ranges.length) {
+    wrap.innerHTML = `<span class="f-empty">Nenhum dia marcado.</span>`;
     return;
   }
 
-  const list = STATE.ausencias_bolsistas[selectedPerson] || [];
-  if (!list.length) {
-    wrap.innerHTML = `<p class="modal-empty">Nenhuma ausência cadastrada para ${selectedPerson}.</p>`;
-    return;
-  }
-  wrap.innerHTML = list
-    .map((r, idx) => {
-      const label = r.fim && r.fim !== r.inicio
-        ? `${fmtBr(r.inicio)} até ${fmtBr(r.fim)}`
-        : fmtBr(r.inicio);
+  wrap.innerHTML = ranges
+    .map((r) => {
+      const label = r.inicio === r.fim
+        ? fmtShort(r.inicio)
+        : `${fmtShort(r.inicio)} → ${fmtShort(r.fim)}`;
       return `
-        <div class="aus-item">
-          <div><strong>${label}</strong><span class="tag-motivo">${r.motivo || "Ausência"}</span></div>
-          <button type="button" class="btn-del" data-idx="${idx}" title="Remover">×</button>
-        </div>
+        <span class="f-chip ${isGeral ? "geral-chip" : ""}">
+          <span>${label}</span>
+          <button type="button" data-ini="${r.inicio}" data-fim="${r.fim}" title="Remover">×</button>
+        </span>
       `;
     })
     .join("");
-  wrap.querySelectorAll(".btn-del").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      STATE.ausencias_bolsistas[selectedPerson].splice(Number(btn.dataset.idx), 1);
-      markDirty();
-      renderAll();
-    });
+
+  wrap.querySelectorAll("button").forEach((btn) => {
+    btn.addEventListener("click", () => removeRange(btn.dataset.ini, btn.dataset.fim));
   });
 }
 
-function renderSummary() {
-  const wrap = document.getElementById("team-summary");
-  wrap.innerHTML = BOLSISTAS.map((b) => {
-    const list = STATE.ausencias_bolsistas[b] || [];
-    const chips = list.length
-      ? list.map((r) => {
-          const txt = r.fim && r.fim !== r.inicio
-            ? `${fmtBr(r.inicio).slice(0, 5)} a ${fmtBr(r.fim).slice(0, 5)}`
-            : fmtBr(r.inicio).slice(0, 5);
-          return `<span class="team-chip">${txt}</span>`;
-        }).join("")
-      : `<span class="team-chip empty-chip">Sem ausências</span>`;
-    return `
-      <div class="team-card">
-        <h4><span>${b}</span><span style="font-size:12px;color:var(--muted)">${expandRanges(list).size} dia(s)</span></h4>
-        <div class="team-chips">${chips}</div>
-      </div>
-    `;
-  }).join("");
-}
-
 function renderAll() {
-  renderTabs();
-  renderCalendar();
-  renderList();
-  renderSummary();
+  renderSidebar();
+  renderCalendars();
+  renderChips();
 }
 
-function buildPayloadString() {
-  STATE.atualizado_em = new Date().toISOString();
-  return JSON.stringify(STATE, null, 2) + "\n";
-}
-
-async function saveToGitHub() {
-  const token = (localStorage.getItem(TOKEN_KEY) || "").trim();
-  if (!token) {
-    document.getElementById("token-box").classList.remove("hidden");
-    showStatus("Configure seu GitHub Token acima para salvar direto no repositório (ou clique em \"Baixar JSON\").", "warn");
-    return;
+async function loadFromCloud() {
+  setStatus("Carregando...");
+  try {
+    const resp = await fetch(`${REST_ENDPOINT}?id=eq.config&select=payload&t=${Date.now()}`, {
+      headers: {
+        apikey: SUPABASE_KEY,
+        Authorization: `Bearer ${SUPABASE_KEY}`,
+      },
+      cache: "no-store",
+    });
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    const rows = await resp.json();
+    const data = rows && rows[0] ? rows[0].payload : null;
+    if (data) {
+      GERAIS = new Set(data.dias_nao_uteis_gerais || []);
+      BOLSISTAS.forEach((b) => {
+        POR_BOLSISTA[b] = new Set();
+        expandRangesIntoSet((data.ausencias_bolsistas || {})[b], POR_BOLSISTA[b]);
+      });
+      setStatus("Sincronizado", "ok");
+      return;
+    }
+  } catch (err) {
+    // Fallback para arquivo local se offline
+    try {
+      const r = await fetch(`data/ausencias.json?t=${Date.now()}`, { cache: "no-store" });
+      if (r.ok) {
+        const data = await r.json();
+        GERAIS = new Set(data.dias_nao_uteis_gerais || []);
+        BOLSISTAS.forEach((b) => {
+          POR_BOLSISTA[b] = new Set();
+          expandRangesIntoSet((data.ausencias_bolsistas || {})[b], POR_BOLSISTA[b]);
+        });
+      }
+    } catch (_e) {}
+    setStatus("Modo offline", "err");
   }
+}
 
+async function saveToCloud() {
   const btn = document.getElementById("btn-save");
   btn.disabled = true;
   btn.textContent = "Salvando...";
+  setStatus("Salvando...");
+
+  const payload = {
+    atualizado_em: new Date().toISOString(),
+    dias_nao_uteis_gerais: Array.from(GERAIS).sort(),
+    ausencias_bolsistas: {},
+  };
+  BOLSISTAS.forEach((b) => {
+    payload.ausencias_bolsistas[b] = compactToRanges(POR_BOLSISTA[b]);
+  });
+
   try {
-    // 1) Busca SHA atual do arquivo
-    let sha = null;
-    const getResp = await fetch(`${API_URL}?ref=main&t=${Date.now()}`, {
+    const resp = await fetch(`${REST_ENDPOINT}?on_conflict=id`, {
+      method: "POST",
       headers: {
-        Authorization: `Bearer ${token}`,
-        Accept: "application/vnd.github+json",
-      },
-    });
-    if (getResp.ok) {
-      const meta = await getResp.json();
-      sha = meta.sha;
-    }
-
-    // 2) Envia conteúdo atualizado em base64 UTF-8
-    const text = buildPayloadString();
-    const bytes = new TextEncoder().encode(text);
-    let bin = "";
-    bytes.forEach((b) => { bin += String.fromCharCode(b); });
-    const contentB64 = btoa(bin);
-
-    const putResp = await fetch(API_URL, {
-      method: "PUT",
-      headers: {
-        Authorization: `Bearer ${token}`,
-        Accept: "application/vnd.github+json",
+        apikey: SUPABASE_KEY,
+        Authorization: `Bearer ${SUPABASE_KEY}`,
         "Content-Type": "application/json",
+        Prefer: "resolution=merge-duplicates,return=minimal",
       },
       body: JSON.stringify({
-        message: "Atualiza ferias e ausencias pelo painel",
-        content: contentB64,
-        branch: "main",
-        ...(sha ? { sha } : {}),
+        id: "config",
+        payload,
+        updated_at: new Date().toISOString(),
       }),
     });
-
-    if (!putResp.ok) {
-      const errData = await putResp.json().catch(() => ({}));
-      throw new Error(errData.message || `HTTP ${putResp.status}`);
+    if (!resp.ok) {
+      const txt = await resp.text();
+      throw new Error(txt || `HTTP ${resp.status}`);
     }
-
     dirty = false;
-    showStatus("Salvo no GitHub com sucesso! O painel principal vai recalcular automaticamente na próxima atualização (até 5 min).", "ok");
+    btn.textContent = "Salvo ✓";
+    setStatus("Salvo! Painel atualiza em até 5 min.", "ok");
+    setTimeout(() => {
+      btn.textContent = "Salvar";
+      btn.disabled = !dirty;
+    }, 1800);
   } catch (err) {
-    showStatus(`Erro ao salvar no GitHub: ${err.message}`, "err");
-  } finally {
+    btn.textContent = "Salvar";
     btn.disabled = false;
-    btn.textContent = "Salvar no GitHub";
-  }
-}
-
-function downloadJson() {
-  const blob = new Blob([buildPayloadString()], { type: "application/json;charset=utf-8" });
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = "ausencias.json";
-  a.click();
-  URL.revokeObjectURL(a.href);
-  showStatus("Arquivo ausencias.json baixado! Substitua em Painel/data/ausencias.json se estiver usando localmente.", "ok");
-}
-
-async function loadData() {
-  const ts = Date.now();
-  const urls = window.location.hostname.endsWith("github.io")
-    ? [`${RAW_URL}?t=${ts}`, `data/ausencias.json?t=${ts}`]
-    : [`data/ausencias.json?t=${ts}`];
-
-  for (const u of urls) {
-    try {
-      const r = await fetch(u, { cache: "no-store" });
-      if (r.ok) {
-        const data = await r.json();
-        STATE = {
-          atualizado_em: data.atualizado_em || "",
-          dias_nao_uteis_gerais: Array.isArray(data.dias_nao_uteis_gerais) ? data.dias_nao_uteis_gerais : [],
-          ausencias_bolsistas: data.ausencias_bolsistas || {},
-        };
-        BOLSISTAS.forEach((b) => {
-          if (!Array.isArray(STATE.ausencias_bolsistas[b])) STATE.ausencias_bolsistas[b] = [];
-        });
-        return;
-      }
-    } catch (_e) {}
+    setStatus(`Erro ao salvar: ${err.message}`, "err");
   }
 }
 
@@ -375,70 +346,49 @@ function setupEvents() {
   });
 
   document.getElementById("cal-prev").addEventListener("click", () => {
-    calMonth -= 1;
-    if (calMonth < 0) { calMonth = 11; calYear -= 1; }
-    renderCalendar();
+    baseMonth -= 1;
+    if (baseMonth < 0) { baseMonth = 11; baseYear -= 1; }
+    renderCalendars();
   });
 
   document.getElementById("cal-next").addEventListener("click", () => {
-    calMonth += 1;
-    if (calMonth > 11) { calMonth = 0; calYear += 1; }
-    renderCalendar();
+    baseMonth += 1;
+    if (baseMonth > 11) { baseMonth = 0; baseYear += 1; }
+    renderCalendars();
   });
 
-  document.getElementById("range-form").addEventListener("submit", (e) => {
+  document.getElementById("btn-toggle-range").addEventListener("click", () => {
+    document.getElementById("range-bar").classList.toggle("hidden");
+  });
+
+  document.getElementById("range-bar").addEventListener("submit", (e) => {
     e.preventDefault();
     const ini = document.getElementById("inp-ini").value;
     const fim = document.getElementById("inp-fim").value || ini;
-    const motivo = document.getElementById("inp-motivo").value.trim() || "Ausência";
     if (!ini) return;
-
     const a = ini <= fim ? ini : fim;
     const b = ini <= fim ? fim : ini;
-
-    if (selectedPerson === "__GERAL__") {
-      const set = new Set(STATE.dias_nao_uteis_gerais);
-      for (let d = new Date(`${a}T12:00:00`); d <= new Date(`${b}T12:00:00`); d.setDate(d.getDate() + 1)) {
-        set.add(toIso(d.getFullYear(), d.getMonth(), d.getDate()));
-      }
-      STATE.dias_nao_uteis_gerais = Array.from(set).sort();
-    } else {
-      STATE.ausencias_bolsistas[selectedPerson].push({ inicio: a, fim: b, motivo });
-      normalizePersonRanges(selectedPerson);
+    const target = selectedPerson === "__GERAL__" ? GERAIS : POR_BOLSISTA[selectedPerson];
+    let cur = a;
+    let guard = 0;
+    while (cur <= b && guard < 400) {
+      if (!isWeekendIso(cur)) target.add(cur);
+      cur = nextDayIso(cur);
+      guard++;
     }
     document.getElementById("inp-ini").value = "";
     document.getElementById("inp-fim").value = "";
-    markDirty();
+    document.getElementById("range-bar").classList.add("hidden");
+    setDirty(true);
     renderAll();
   });
 
-  document.getElementById("btn-save").addEventListener("click", saveToGitHub);
-  document.getElementById("btn-download").addEventListener("click", downloadJson);
-
-  document.getElementById("btn-token").addEventListener("click", () => {
-    const box = document.getElementById("token-box");
-    box.classList.toggle("hidden");
-    document.getElementById("input-token").value = localStorage.getItem(TOKEN_KEY) || "";
-  });
-
-  document.getElementById("btn-save-token").addEventListener("click", () => {
-    const val = document.getElementById("input-token").value.trim();
-    if (!val) return;
-    localStorage.setItem(TOKEN_KEY, val);
-    document.getElementById("token-box").classList.add("hidden");
-    showStatus("Token salvo neste navegador! Agora você pode clicar em \"Salvar no GitHub\".", "ok");
-  });
-
-  document.getElementById("btn-clear-token").addEventListener("click", () => {
-    localStorage.removeItem(TOKEN_KEY);
-    document.getElementById("input-token").value = "";
-    showStatus("Token removido deste navegador.", "");
-  });
+  document.getElementById("btn-save").addEventListener("click", saveToCloud);
 }
 
 async function init() {
   setupEvents();
-  await loadData();
+  await loadFromCloud();
   renderAll();
 }
 

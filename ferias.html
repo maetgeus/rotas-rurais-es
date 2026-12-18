@@ -4,192 +4,293 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Férias & Ausências — Rotas Rurais ES</title>
+  <title>Férias — Rotas Rurais ES</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css?v=2" />
   <style>
-    .ferias-page {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 28px 24px 64px;
+    body {
+      background: var(--bg);
+      color: var(--text);
     }
-    .ferias-head {
+    .f-top {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .f-top-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .f-top-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .f-save-status {
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .f-save-status.ok { color: #34d399; }
+    .f-save-status.err { color: #f87171; }
+    .f-save-btn {
+      border: none;
+      background: #38bdf8;
+      color: #0b1120;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 9px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.15s ease, box-shadow 0.15s ease;
+    }
+    .f-save-btn:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(56, 189, 248, 0.28);
+    }
+    .f-save-btn:disabled {
+      opacity: 0.45;
+      cursor: default;
+      box-shadow: none;
+    }
+
+    .f-shell {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 28px 28px 56px;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .f-shell { grid-template-columns: 1fr; padding: 20px 16px 48px; }
+    }
+
+    /* Sidebar */
+    .f-sidebar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .f-side-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding: 6px 10px 8px;
+    }
+    .f-person {
+      width: 100%;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 9px 10px;
+      border-radius: 11px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: background 0.12s ease, border-color 0.12s ease;
+      text-align: left;
+    }
+    .f-person:hover {
+      background: var(--surface-alt);
+    }
+    .f-person.active {
+      background: rgba(56, 189, 248, 0.12);
+      border-color: rgba(56, 189, 248, 0.35);
+      color: var(--blue);
+    }
+    .f-person-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .f-avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 30px;
+    }
+    .f-person.active .f-avatar {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: #0b1120;
+    }
+    .f-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.14);
+      color: #fbbf24;
+    }
+    .f-badge.zero {
+      background: transparent;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .f-badge.geral-b {
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--blue);
+    }
+    .f-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 8px 6px;
+    }
+
+    /* Main Workspace */
+    .f-main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+    }
+    .f-main-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
       flex-wrap: wrap;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
-    .ferias-head h1 {
-      font-size: 22px;
+    .f-main-head h1 {
+      font-size: 20px;
       font-weight: 800;
       letter-spacing: -0.02em;
     }
-    .ferias-sub {
-      font-size: 13px;
+    .f-main-sub {
+      font-size: 12.5px;
       color: var(--muted);
-      margin-top: 4px;
+      margin-top: 3px;
     }
-    .ferias-actions {
+    .f-nav-row {
       display: flex;
       align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
+      gap: 8px;
     }
-    .btn-outline {
+    .f-range-toggle {
       border: 1px solid var(--border);
-      background: var(--surface);
+      background: var(--surface-alt);
       color: var(--text);
       font-family: inherit;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
-      padding: 8px 14px;
+      padding: 7px 12px;
       border-radius: 9px;
       cursor: pointer;
-      transition: border-color 0.15s ease, background 0.15s ease;
     }
-    .btn-outline:hover {
-      border-color: var(--blue);
+    .f-range-toggle:hover { border-color: var(--blue); }
+    .f-nav-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
       background: var(--surface-alt);
-    }
-    .status-banner {
-      margin-bottom: 18px;
-      padding: 12px 16px;
-      border-radius: 11px;
-      font-size: 13px;
-      font-weight: 500;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .status-banner.ok {
-      border-color: rgba(16, 185, 129, 0.4);
-      background: rgba(16, 185, 129, 0.1);
-      color: #34d399;
-    }
-    .status-banner.err {
-      border-color: rgba(239, 68, 68, 0.4);
-      background: rgba(239, 68, 68, 0.1);
-      color: #f87171;
-    }
-    .status-banner.warn {
-      border-color: rgba(245, 158, 11, 0.4);
-      background: rgba(245, 158, 11, 0.1);
-      color: #fbbf24;
-    }
-    .person-tabs {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 20px;
-    }
-    .person-btn {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--muted);
-      font-family: inherit;
-      font-size: 13.5px;
-      font-weight: 600;
-      padding: 9px 16px;
-      border-radius: 10px;
+      color: var(--text);
+      font-size: 18px;
+      line-height: 1;
       cursor: pointer;
-      display: inline-flex;
+      display: flex;
       align-items: center;
-      gap: 8px;
-      transition: all 0.15s ease;
+      justify-content: center;
     }
-    .person-btn:hover { color: var(--text); border-color: #475569; }
-    .person-btn.active {
-      background: var(--blue);
-      color: #0b1120;
-      border-color: var(--blue);
-    }
-    .person-btn .cnt {
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 1px 7px;
-      border-radius: 999px;
-      background: rgba(148, 163, 184, 0.18);
-      color: inherit;
-    }
-    .person-btn.active .cnt {
-      background: rgba(11, 17, 32, 0.18);
-    }
-    .ferias-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 1fr;
-      gap: 20px;
-      align-items: start;
-    }
-    @media (max-width: 920px) {
-      .ferias-grid { grid-template-columns: 1fr; }
-    }
-    .range-form {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr auto;
-      gap: 10px;
+    .f-nav-btn:hover { border-color: var(--blue); }
+
+    /* Inline Period Picker (hidden by default) */
+    .f-range-bar {
+      display: flex;
       align-items: end;
-      margin-bottom: 18px;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
     }
-    @media (max-width: 680px) {
-      .range-form { grid-template-columns: 1fr 1fr; }
-    }
-    .field label {
+    .f-range-bar label {
       display: block;
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 600;
       color: var(--muted);
-      margin-bottom: 5px;
+      margin-bottom: 4px;
       text-transform: uppercase;
-      letter-spacing: 0.03em;
     }
-    .field input {
-      width: 100%;
-      background: var(--surface-alt);
+    .f-range-bar input {
+      background: var(--surface);
       border: 1px solid var(--border);
       color: var(--text);
       font-family: inherit;
       font-size: 13px;
-      padding: 8px 10px;
+      padding: 7px 10px;
       border-radius: 8px;
-      outline: none;
     }
-    .field input:focus { border-color: var(--blue); }
-    .cal-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 12px;
+    .f-range-bar input:focus { outline: none; border-color: var(--blue); }
+
+    /* Dual Month Calendar */
+    .f-cals {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
     }
-    .cal-title {
-      font-size: 14.5px;
+    @media (max-width: 720px) {
+      .f-cals { grid-template-columns: 1fr; gap: 22px; }
+    }
+    .f-cal-title {
+      font-size: 14px;
       font-weight: 700;
       text-transform: capitalize;
+      margin-bottom: 12px;
+      color: var(--text);
     }
-    .cal-weekdays, .cal-days {
+    .f-dow, .f-days {
       display: grid;
       grid-template-columns: repeat(7, 1fr);
-      gap: 6px;
+      gap: 5px;
     }
-    .cal-weekdays span {
+    .f-dow span {
       text-align: center;
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--muted);
       padding-bottom: 6px;
-      text-transform: uppercase;
     }
-    .cal-day {
-      height: 38px;
+    .f-day {
+      height: 36px;
       border-radius: 9px;
-      border: 1px solid var(--border);
-      background: var(--surface-alt);
+      border: 1px solid transparent;
+      background: transparent;
       color: var(--text);
       font-family: inherit;
       font-size: 13px;
@@ -198,255 +299,163 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      transition: all 0.12s ease;
+      transition: background 0.1s ease, border-color 0.1s ease, transform 0.1s ease;
     }
-    .cal-day:hover:not(:disabled) {
-      border-color: var(--blue);
-      transform: translateY(-1px);
+    .f-day:hover:not(:disabled) {
+      background: var(--surface-alt);
+      border-color: #475569;
     }
-    .cal-day.empty {
-      background: transparent;
-      border-color: transparent;
+    .f-day.empty { cursor: default; }
+    .f-day.weekend {
+      color: var(--muted);
+      opacity: 0.32;
       cursor: default;
     }
-    .cal-day.weekend {
-      opacity: 0.35;
-      cursor: default;
-    }
-    .cal-day.geral {
-      background: rgba(148, 163, 184, 0.22);
-      border-color: rgba(148, 163, 184, 0.45);
+    .f-day.is-geral {
+      background: rgba(148, 163, 184, 0.16);
       color: var(--muted);
     }
-    .cal-day.selected {
+    .f-day.is-selected {
       background: rgba(245, 158, 11, 0.22);
-      border-color: var(--amber);
+      border-color: rgba(245, 158, 11, 0.65);
       color: #fbbf24;
     }
-    .cal-day.selected-geral {
-      background: rgba(56, 189, 248, 0.22);
-      border-color: var(--blue);
+    .f-day.is-selected-geral {
+      background: rgba(56, 189, 248, 0.2);
+      border-color: rgba(56, 189, 248, 0.65);
+      color: #38bdf8;
+    }
+
+    /* Chips Section */
+    .f-chips-wrap {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    .f-chips-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .f-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .f-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px 6px 12px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      color: #fbbf24;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .f-chip.geral-chip {
+      background: rgba(56, 189, 248, 0.12);
+      border-color: rgba(56, 189, 248, 0.32);
       color: var(--blue);
     }
-    .cal-legend {
+    .f-chip button {
+      border: none;
+      background: transparent;
+      color: inherit;
+      opacity: 0.7;
+      font-size: 15px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 0 2px;
+    }
+    .f-chip button:hover { opacity: 1; }
+    .f-empty {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .f-legend {
       display: flex;
-      gap: 16px;
+      gap: 18px;
       flex-wrap: wrap;
-      margin-top: 14px;
       font-size: 12px;
       color: var(--muted);
     }
-    .cal-legend span {
+    .f-legend span {
       display: inline-flex;
       align-items: center;
       gap: 6px;
     }
-    .cal-legend i {
-      width: 11px;
-      height: 11px;
+    .f-legend i {
+      width: 10px;
+      height: 10px;
       border-radius: 3px;
       display: inline-block;
-    }
-    .aus-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .aus-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 10px 12px;
-      border-radius: 10px;
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      font-size: 13px;
-    }
-    .aus-item strong { color: var(--text); }
-    .aus-item .tag-motivo {
-      font-size: 11.5px;
-      color: var(--muted);
-      margin-left: 8px;
-    }
-    .btn-del {
-      border: none;
-      background: rgba(239, 68, 68, 0.12);
-      color: #f87171;
-      width: 28px;
-      height: 28px;
-      border-radius: 7px;
-      font-size: 16px;
-      line-height: 1;
-      cursor: pointer;
-    }
-    .btn-del:hover { background: rgba(239, 68, 68, 0.24); }
-    .team-summary {
-      margin-top: 22px;
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 14px;
-    }
-    .team-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 13px;
-      padding: 14px 16px;
-    }
-    .team-card h4 {
-      font-size: 14px;
-      font-weight: 700;
-      margin-bottom: 8px;
-      display: flex;
-      justify-content: space-between;
-    }
-    .team-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .team-chip {
-      font-size: 12px;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: rgba(245, 158, 11, 0.14);
-      border: 1px solid rgba(245, 158, 11, 0.32);
-      color: #fbbf24;
-      font-weight: 600;
-    }
-    .team-chip.empty-chip {
-      background: transparent;
-      border-color: var(--border);
-      color: var(--muted);
-      font-weight: 500;
-    }
-    .token-box {
-      margin-bottom: 18px;
-      padding: 16px 18px;
-      border-radius: 13px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-    }
-    .token-box p {
-      font-size: 12.5px;
-      color: var(--muted);
-      line-height: 1.5;
-      margin-bottom: 10px;
-    }
-    .token-row {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .token-row input {
-      flex: 1 1 260px;
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 12.5px;
-      padding: 8px 12px;
-      border-radius: 8px;
     }
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
+  <header class="f-top">
+    <div class="f-top-inner">
       <div class="brand">
         <div class="brand-mark">ES</div>
-        <span class="brand-title">Rotas Rurais · Férias &amp; Ausências</span>
+        <span class="brand-title">Férias &amp; Ausências</span>
       </div>
-      <div class="topbar-right">
-        <button id="btn-token" class="btn-outline" type="button">Configurar GitHub</button>
+      <div class="f-top-actions">
+        <span id="save-status" class="f-save-status">Carregando...</span>
+        <button id="btn-save" class="f-save-btn" type="button" disabled>Salvar</button>
         <button id="btn-theme" class="theme-btn" title="Alternar tema" aria-label="Alternar tema">☀️</button>
       </div>
     </div>
   </header>
 
-  <main class="ferias-page">
-    <div class="ferias-head">
-      <div>
-        <h1>Gestão de Férias e Ausências</h1>
-        <p class="ferias-sub">
-          Os dias marcados aqui são descontados das previsões e metas. Se alguém trabalhar em um dia de ausência, o saldo cai normalmente, mas o dia não entra no cálculo do ritmo (média dos últimos 7 dias válidos).
-        </p>
-      </div>
-      <div class="ferias-actions">
-        <button id="btn-download" class="btn-outline" type="button">Baixar JSON</button>
-        <button id="btn-save" class="btn-primary" type="button">Salvar no GitHub</button>
-      </div>
-    </div>
+  <main class="f-shell">
+    <aside class="f-sidebar" id="sidebar"></aside>
 
-    <div id="token-box" class="token-box hidden">
-      <p>
-        Para salvar direto pelo navegador, informe um <strong>Fine-Grained Personal Access Token</strong> do GitHub com permissão <em>Contents: Read and write</em> apenas no repositório <code>maetgeus/rotas-rurais-es</code>. O token fica salvo somente no seu navegador (<code>localStorage</code>).
-      </p>
-      <div class="token-row">
-        <input id="input-token" type="password" placeholder="github_pat_..." autocomplete="off" />
-        <button id="btn-save-token" class="btn-primary" type="button">Salvar token</button>
-        <button id="btn-clear-token" class="btn-outline" type="button">Limpar</button>
-      </div>
-    </div>
-
-    <div id="status-banner" class="status-banner hidden"></div>
-
-    <div class="person-tabs" id="person-tabs"></div>
-
-    <div class="ferias-grid">
-      <div class="panel">
-        <div class="panel-head">
-          <h2 id="editor-title">Calendário</h2>
+    <section class="f-main">
+      <div class="f-main-head">
+        <div>
+          <h1 id="person-title">-</h1>
+          <p class="f-main-sub" id="person-sub">Clique nos dias do calendário para marcar ou desmarcar.</p>
         </div>
+        <div class="f-nav-row">
+          <button id="btn-toggle-range" class="f-range-toggle" type="button">+ Período</button>
+          <button id="cal-prev" class="f-nav-btn" type="button" aria-label="Mês anterior">‹</button>
+          <button id="cal-next" class="f-nav-btn" type="button" aria-label="Próximo mês">›</button>
+        </div>
+      </div>
 
-        <form id="range-form" class="range-form">
-          <div class="field">
-            <label for="inp-ini">Início</label>
-            <input id="inp-ini" type="date" required />
+      <form id="range-bar" class="f-range-bar hidden">
+        <div>
+          <label for="inp-ini">De</label>
+          <input id="inp-ini" type="date" required />
+        </div>
+        <div>
+          <label for="inp-fim">Até</label>
+          <input id="inp-fim" type="date" required />
+        </div>
+        <button class="f-save-btn" type="submit" style="padding:8px 16px">Marcar período</button>
+      </form>
+
+      <div id="calendars" class="f-cals"></div>
+
+      <div class="f-chips-wrap">
+        <div class="f-chips-head">
+          <span id="chips-label">Períodos marcados</span>
+          <div class="f-legend">
+            <span><i style="background:#f59e0b"></i>Ausência</span>
+            <span><i style="background:#64748b"></i>Recesso geral</span>
           </div>
-          <div class="field">
-            <label for="inp-fim">Fim (opcional)</label>
-            <input id="inp-fim" type="date" />
-          </div>
-          <div class="field" id="field-motivo">
-            <label for="inp-motivo">Motivo</label>
-            <input id="inp-motivo" type="text" placeholder="Férias, folga..." value="Ausência" />
-          </div>
-          <button class="btn-primary" type="submit">Adicionar</button>
-        </form>
-
-        <div class="cal-head">
-          <button id="cal-prev" class="pager-btn" type="button" aria-label="Mês anterior">‹</button>
-          <span id="cal-title" class="cal-title">-</span>
-          <button id="cal-next" class="pager-btn" type="button" aria-label="Próximo mês">›</button>
         </div>
-        <div class="cal-weekdays">
-          <span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span>
-        </div>
-        <div id="cal-days" class="cal-days"></div>
-
-        <div class="cal-legend">
-          <span><i style="background:#f59e0b"></i>Ausência do bolsista (clique no dia para alternar)</span>
-          <span><i style="background:#64748b"></i>Recesso / feriado geral</span>
-        </div>
+        <div id="chips-list" class="f-chips"></div>
       </div>
-
-      <div class="panel">
-        <div class="panel-head">
-          <h2 id="list-title">Períodos cadastrados</h2>
-        </div>
-        <div id="aus-list" class="aus-list"></div>
-      </div>
-    </div>
-
-    <div class="panel mt-24">
-      <div class="panel-head">
-        <h2>Resumo da Equipe</h2>
-      </div>
-      <div id="team-summary" class="team-summary"></div>
-    </div>
+    </section>
   </main>
 
-  <script src="ferias.js?v=1"></script>
+  <script src="ferias.js?v=2"></script>
 </body>
 </html>
