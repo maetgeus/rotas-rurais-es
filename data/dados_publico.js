@@ -1,6 +1,6 @@
 window.DADOS_PUBLICO = {
-  "atualizado_em": "2026-12-18T09:37:37-03:00",
-  "atualizado_br": "18/12/2026 09:37",
+  "atualizado_em": "2026-12-18T10:35:24-03:00",
+  "atualizado_br": "18/12/2026 10:35",
   "data_referencia": "2026-12-18",
   "totais": {
     "municipios_total": 78,
@@ -9,13 +9,13 @@ window.DADOS_PUBLICO = {
     "municipios_andamento": 6,
     "municipios_nao_iniciado": 30,
     "geo_total": 123298,
-    "geo_feito": 84984,
-    "geo_pendente": 38314,
-    "pct_geo": 68.9,
-    "geo_hoje": 63,
+    "geo_feito": 85015,
+    "geo_pendente": 38283,
+    "pct_geo": 69.0,
+    "geo_hoje": 130,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
-    "vias_total_km": 6167.6,
+    "vias_total_km": 6169.4,
     "previsao_geral": {
       "data_prevista": "2027-02-12",
       "status_previsao": "Estimado"
@@ -90,7 +90,7 @@ window.DADOS_PUBLICO = {
       "geo_total": 14934,
       "geo_feito": 14934,
       "geo_pendente": 0,
-      "geo_pendente_real": 33,
+      "geo_pendente_real": 0,
       "pct_geo": 100.0,
       "porteiras_entregues": 14934,
       "porteiras_prox_entrega": 0,
@@ -118,7 +118,7 @@ window.DADOS_PUBLICO = {
       "geo_total": 17958,
       "geo_feito": 17958,
       "geo_pendente": 0,
-      "geo_pendente_real": 1,
+      "geo_pendente_real": 0,
       "pct_geo": 100.0,
       "porteiras_entregues": 17958,
       "porteiras_prox_entrega": 0,
@@ -187,7 +187,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2026-12-17",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-21"
+        "data_prevista": "2026-12-22"
       }
     },
     {
@@ -200,14 +200,14 @@ window.DADOS_PUBLICO = {
       "municipios_andamento": 3,
       "municipios_nao_iniciado": 9,
       "geo_total": 15520,
-      "geo_feito": 652,
-      "geo_pendente": 14868,
-      "geo_pendente_real": 14868,
-      "pct_geo": 4.2,
+      "geo_feito": 683,
+      "geo_pendente": 14837,
+      "geo_pendente_real": 14837,
+      "pct_geo": 4.4,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 652,
-      "porteiras_pendentes": 14868,
+      "porteiras_em_geo": 683,
+      "porteiras_pendentes": 14837,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -845,24 +845,24 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-05"
     },
     {
-      "key": "JERONIMO MONTEIRO",
-      "municipio": "Jeronimo Monteiro",
-      "regional": "Caparaó",
-      "status_painel": "Em Geoprocessamento",
-      "pct_geo": 28.3,
-      "geo_pendente": 495,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-05"
-    },
-    {
       "key": "SAO JOSE DO CALCADO",
       "municipio": "Sao Jose do Calcado",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
       "pct_geo": 33.3,
       "geo_pendente": 451,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-05"
+    },
+    {
+      "key": "JERONIMO MONTEIRO",
+      "municipio": "Jeronimo Monteiro",
+      "regional": "Caparaó",
+      "status_painel": "Em Geoprocessamento",
+      "pct_geo": 32.8,
+      "geo_pendente": 464,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
