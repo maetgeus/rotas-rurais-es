@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-21T16:05:38-03:00",
-  "atualizado_br": "21/12/2026 16:05",
+  "atualizado_em": "2026-12-21T16:10:27-03:00",
+  "atualizado_br": "21/12/2026 16:10",
   "data_referencia": "2026-12-21",
-  "regional_ativa": "Sudoeste Serrana",
+  "regional_ativa": "Caparaó",
   "api_maps_data": "21/12/2026",
   "totais": {
     "municipios_total": 78,
@@ -11,10 +11,10 @@
     "municipios_andamento": 7,
     "municipios_nao_iniciado": 27,
     "geo_total": 123229,
-    "geo_feito": 87500,
-    "geo_pendente": 35729,
+    "geo_feito": 87516,
+    "geo_pendente": 35713,
     "pct_geo": 71.0,
-    "geo_hoje": 1140,
+    "geo_hoje": 1155,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
@@ -24,7 +24,7 @@
     "vias_total_km": 6310.9,
     "vias_total_feicoes": 14110,
     "ritmo_7d_aparado": {
-      "media_diaria": 1612.0,
+      "media_diaria": 1612.6,
       "dias_considerados": 7,
       "amostra_7d": [
         {
@@ -53,7 +53,7 @@
         },
         {
           "data": "2026-12-21",
-          "qtd": 1421
+          "qtd": 1424
         }
       ],
       "excluido_max": 2294,
@@ -141,15 +141,15 @@
       "mes": "2027-01",
       "label": "01/27",
       "periodo": "10/12 a 09/01",
-      "geo_mes": 11185,
+      "geo_mes": 11199,
       "entregues_mes": 0,
-      "geo_acum": 87502,
+      "geo_acum": 87516,
       "entregues_acum": 62025,
       "data_fechamento": "2027-01-09",
-      "entregues_previsto_mes": 21006,
-      "entregues_previsto_acum": 83031,
+      "entregues_previsto_mes": 21008,
+      "entregues_previsto_acum": 83033,
       "entregues_previsto_muns": 15,
-      "geo_previsto_acum": 100223
+      "geo_previsto_acum": 100227
     }
   ],
   "ultimos_30_dias_geo": [
@@ -300,7 +300,7 @@
     },
     {
       "data": "2026-12-21",
-      "qtd": 1140,
+      "qtd": 1155,
       "fim_de_semana": false
     }
   ],
@@ -455,14 +455,14 @@
       "municipios_andamento": 1,
       "municipios_nao_iniciado": 0,
       "geo_total": 16358,
-      "geo_feito": 16272,
-      "geo_pendente": 86,
-      "geo_pendente_real": 86,
+      "geo_feito": 16275,
+      "geo_pendente": 83,
+      "geo_pendente_real": 83,
       "pct_geo": 99.5,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 10871,
-      "porteiras_em_geo": 5401,
-      "porteiras_pendentes": 86,
+      "porteiras_em_geo": 5404,
+      "porteiras_pendentes": 83,
       "final_com_erd": 0,
       "vias_km": 617.5,
       "sem_acesso_api": null,
@@ -483,14 +483,14 @@
       "municipios_andamento": 6,
       "municipios_nao_iniciado": 6,
       "geo_total": 15520,
-      "geo_feito": 2317,
-      "geo_pendente": 13203,
-      "geo_pendente_real": 13203,
-      "pct_geo": 14.9,
+      "geo_feito": 2330,
+      "geo_pendente": 13190,
+      "geo_pendente_real": 13190,
+      "pct_geo": 15.0,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 2317,
-      "porteiras_pendentes": 13203,
+      "porteiras_em_geo": 2330,
+      "porteiras_pendentes": 13190,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -4812,11 +4812,11 @@
       "concluido": false,
       "prazo": "2026-12-17",
       "geo_total": 5487,
-      "geo_feito": 5401,
-      "geo_pendente": 86,
-      "geo_pendente_real": 86,
+      "geo_feito": 5404,
+      "geo_pendente": 83,
+      "geo_pendente_real": 83,
       "geo_pendente_codigos": [],
-      "pct_geo": 98.4,
+      "pct_geo": 98.5,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -4852,12 +4852,12 @@
           "sinal": "🟡",
           "concluido": false,
           "total": 1969,
-          "feito": 1883,
-          "pendente": 86,
-          "pendente_real": 86,
+          "feito": 1886,
+          "pendente": 83,
+          "pendente_real": 83,
           "pendente_codigos": [],
-          "pct": 95.6,
-          "hoje": 204
+          "pct": 95.8,
+          "hoje": 207
         },
         "Helder": {
           "sinal": "🔵",
@@ -5400,11 +5400,11 @@
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 1240,
-      "geo_feito": 393,
-      "geo_pendente": 847,
-      "geo_pendente_real": 847,
+      "geo_feito": 406,
+      "geo_pendente": 834,
+      "geo_pendente_real": 834,
       "geo_pendente_codigos": [],
-      "pct_geo": 31.7,
+      "pct_geo": 32.7,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -5451,23 +5451,23 @@
           "sinal": "🟡",
           "concluido": false,
           "total": 204,
-          "feito": 176,
-          "pendente": 28,
-          "pendente_real": 28,
+          "feito": 186,
+          "pendente": 18,
+          "pendente_real": 18,
           "pendente_codigos": [],
-          "pct": 86.3,
-          "hoje": 176
+          "pct": 91.2,
+          "hoje": 186
         },
         "Márcia": {
-          "sinal": "🟡",
-          "concluido": false,
+          "sinal": "🔵",
+          "concluido": true,
           "total": 210,
-          "feito": 207,
-          "pendente": 3,
-          "pendente_real": 3,
+          "feito": 210,
+          "pendente": 0,
+          "pendente_real": 0,
           "pendente_codigos": [],
-          "pct": 98.6,
-          "hoje": 157
+          "pct": 100.0,
+          "hoje": 159
         },
         "Bete": {
           "sinal": "🟡",
@@ -10235,7 +10235,7 @@
     {
       "nome": "Helena",
       "feito_hoje": 314,
-      "ritmo_7d_aparado": 320.6,
+      "ritmo_7d_aparado": 320.2,
       "tendencia": {
         "direcao": "ascendente",
         "variacao_pct": 101.0,
@@ -12236,8 +12236,8 @@
     },
     {
       "nome": "Neide",
-      "feito_hoje": 204,
-      "ritmo_7d_aparado": 252.8,
+      "feito_hoje": 207,
+      "ritmo_7d_aparado": 253.0,
       "tendencia": {
         "direcao": "descendente",
         "variacao_pct": -34.6,
@@ -12277,7 +12277,7 @@
         },
         {
           "data": "2026-12-21",
-          "qtd": 204,
+          "qtd": 207,
           "fim_de_semana": false
         }
       ],
@@ -12429,7 +12429,7 @@
         },
         {
           "data": "2026-12-21",
-          "qtd": 204,
+          "qtd": 207,
           "fim_de_semana": false
         }
       ],
@@ -12437,8 +12437,8 @@
       "prazo_regional": "2026-12-17",
       "dias_uteis_ate_prazo": 0,
       "regional_total": 3756,
-      "regional_feito": 3670,
-      "regional_pendente": 86,
+      "regional_feito": 3673,
+      "regional_pendente": 83,
       "meta_diaria_prazo": 290,
       "regionais": [
         {
@@ -13285,10 +13285,10 @@
           "regional": "Sudoeste Serrana",
           "concluida": false,
           "total": 3756,
-          "feito": 3670,
-          "pendente": 86,
-          "pendente_real": 86,
-          "pct": 97.7,
+          "feito": 3673,
+          "pendente": 83,
+          "pendente_real": 83,
+          "pct": 97.8,
           "prazo": "2026-12-17",
           "dias_uteis_ate_prazo": 0,
           "meta_diaria": 290,
@@ -13426,12 +13426,12 @@
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 1969,
-              "feito": 1883,
-              "pendente": 86,
-              "pendente_real": 86,
+              "feito": 1886,
+              "pendente": 83,
+              "pendente_real": 83,
               "pendente_codigos": [],
-              "pct": 95.6,
-              "hoje": 204,
+              "pct": 95.8,
+              "hoje": 207,
               "prazo": "2026-12-17",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -14239,7 +14239,7 @@
     },
     {
       "nome": "Helder",
-      "feito_hoje": 307,
+      "feito_hoje": 317,
       "ritmo_7d_aparado": 305.4,
       "tendencia": {
         "direcao": "ascendente",
@@ -14280,7 +14280,7 @@
         },
         {
           "data": "2026-12-21",
-          "qtd": 307,
+          "qtd": 317,
           "fim_de_semana": false
         }
       ],
@@ -14432,7 +14432,7 @@
         },
         {
           "data": "2026-12-21",
-          "qtd": 307,
+          "qtd": 317,
           "fim_de_semana": false
         }
       ],
@@ -14440,8 +14440,8 @@
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 3,
       "regional_total": 2578,
-      "regional_feito": 705,
-      "regional_pendente": 624,
+      "regional_feito": 715,
+      "regional_pendente": 614,
       "meta_diaria_prazo": 311,
       "regionais": [
         {
@@ -15448,10 +15448,10 @@
           "regional": "Caparaó",
           "concluida": false,
           "total": 2578,
-          "feito": 705,
-          "pendente": 1873,
-          "pendente_real": 1873,
-          "pct": 27.3,
+          "feito": 715,
+          "pendente": 1863,
+          "pendente_real": 1863,
+          "pct": 27.7,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 3,
           "meta_diaria": 311,
@@ -15569,12 +15569,12 @@
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 204,
-              "feito": 176,
-              "pendente": 28,
-              "pendente_real": 28,
+              "feito": 186,
+              "pendente": 18,
+              "pendente_real": 18,
               "pendente_codigos": [],
-              "pct": 86.3,
-              "hoje": 176,
+              "pct": 91.2,
+              "hoje": 186,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -16231,7 +16231,7 @@
     },
     {
       "nome": "Márcia",
-      "feito_hoje": 157,
+      "feito_hoje": 159,
       "ritmo_7d_aparado": 236.8,
       "tendencia": {
         "direcao": "descendente",
@@ -16272,7 +16272,7 @@
         },
         {
           "data": "2026-12-21",
-          "qtd": 157,
+          "qtd": 159,
           "fim_de_semana": false
         }
       ],
@@ -16424,7 +16424,7 @@
         },
         {
           "data": "2026-12-21",
-          "qtd": 157,
+          "qtd": 159,
           "fim_de_semana": false
         }
       ],
@@ -16432,8 +16432,8 @@
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 4,
       "regional_total": 2586,
-      "regional_feito": 740,
-      "regional_pendente": 2095,
+      "regional_feito": 743,
+      "regional_pendente": 2092,
       "meta_diaria_prazo": 563,
       "regionais": [
         {
@@ -17440,10 +17440,10 @@
           "regional": "Caparaó",
           "concluida": false,
           "total": 2586,
-          "feito": 740,
-          "pendente": 1846,
-          "pendente_real": 1846,
-          "pct": 28.6,
+          "feito": 743,
+          "pendente": 1843,
+          "pendente_real": 1843,
+          "pct": 28.7,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 4,
           "meta_diaria": 563,
@@ -17515,6 +17515,26 @@
               }
             },
             {
+              "key": "IBITIRAMA",
+              "municipio": "Ibitirama",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": true,
+              "total": 210,
+              "feito": 210,
+              "pendente": 0,
+              "pendente_real": 0,
+              "pendente_codigos": [],
+              "pct": 100.0,
+              "hoje": 159,
+              "prazo": "2027-01-05",
+              "previsao": {
+                "status_previsao": "Concluído",
+                "data_prevista": null,
+                "dias_uteis": 0
+              }
+            },
+            {
               "key": "JERONIMO MONTEIRO",
               "municipio": "Jeronimo Monteiro",
               "regional": "Caparaó",
@@ -17552,27 +17572,6 @@
                 "status_previsao": "Concluído",
                 "data_prevista": null,
                 "dias_uteis": 0
-              }
-            },
-            {
-              "key": "IBITIRAMA",
-              "municipio": "Ibitirama",
-              "regional": "Caparaó",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 210,
-              "feito": 207,
-              "pendente": 3,
-              "pendente_real": 3,
-              "pendente_codigos": [],
-              "pct": 98.6,
-              "hoje": 157,
-              "prazo": "2027-01-05",
-              "previsao": {
-                "status_previsao": "Estimado",
-                "data_inicio": "2026-12-21",
-                "data_prevista": "2026-12-21",
-                "dias_uteis": 1
               }
             },
             {
@@ -18229,7 +18228,7 @@
     {
       "nome": "Bete",
       "feito_hoje": 158,
-      "ritmo_7d_aparado": 273.4,
+      "ritmo_7d_aparado": 273.0,
       "tendencia": {
         "direcao": "estavel",
         "variacao_pct": 1.6,
@@ -20227,7 +20226,7 @@
   "cronograma": [
     {
       "data": "2026-12-21",
-      "qtd_prevista": 1883,
+      "qtd_prevista": 1892,
       "municipios": [
         {
           "municipio": "Bom Jesus do Norte",
@@ -20314,7 +20313,7 @@
     },
     {
       "data": "2026-12-23",
-      "qtd_prevista": 816,
+      "qtd_prevista": 815,
       "municipios": [
         {
           "municipio": "Guacui",
@@ -20335,7 +20334,7 @@
     },
     {
       "data": "2026-12-28",
-      "qtd_prevista": 1066,
+      "qtd_prevista": 1065,
       "municipios": [
         {
           "municipio": "Divino de Sao Lourenco",
@@ -20371,7 +20370,7 @@
     },
     {
       "data": "2026-12-29",
-      "qtd_prevista": 1066,
+      "qtd_prevista": 1065,
       "municipios": [
         {
           "municipio": "Dores do Rio Preto",
@@ -20407,7 +20406,7 @@
     },
     {
       "data": "2027-01-04",
-      "qtd_prevista": 847,
+      "qtd_prevista": 846,
       "municipios": [
         {
           "municipio": "Ibitirama",
@@ -20433,7 +20432,7 @@
     },
     {
       "data": "2027-01-05",
-      "qtd_prevista": 1576,
+      "qtd_prevista": 1575,
       "municipios": [
         {
           "municipio": "Alegre",
@@ -20464,7 +20463,7 @@
     },
     {
       "data": "2027-01-06",
-      "qtd_prevista": 1576,
+      "qtd_prevista": 1575,
       "municipios": [
         {
           "municipio": "Alegre",
@@ -20510,7 +20509,7 @@
     },
     {
       "data": "2027-01-07",
-      "qtd_prevista": 1576,
+      "qtd_prevista": 1575,
       "municipios": [
         {
           "municipio": "Ibatiba",
@@ -20541,7 +20540,7 @@
     },
     {
       "data": "2027-01-08",
-      "qtd_prevista": 1576,
+      "qtd_prevista": 1575,
       "municipios": [
         {
           "municipio": "Alegre",
@@ -20577,7 +20576,7 @@
     },
     {
       "data": "2027-01-11",
-      "qtd_prevista": 1576,
+      "qtd_prevista": 1575,
       "municipios": [
         {
           "municipio": "Muniz Freire",
@@ -20707,6 +20706,11 @@
           "status": "andamento"
         },
         {
+          "municipio": "Mimoso do Sul",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
           "municipio": "Muqui",
           "regional": "Central Sul",
           "status": "andamento"
@@ -20801,7 +20805,7 @@
     },
     {
       "data": "2027-01-15",
-      "qtd_prevista": 1794,
+      "qtd_prevista": 1793,
       "municipios": [
         {
           "municipio": "Atilio Vivacqua",
@@ -20852,7 +20856,7 @@
     },
     {
       "data": "2027-01-18",
-      "qtd_prevista": 1389,
+      "qtd_prevista": 1388,
       "municipios": [
         {
           "municipio": "Cachoeiro de Itapemirim",
@@ -20898,7 +20902,7 @@
     },
     {
       "data": "2027-01-19",
-      "qtd_prevista": 1389,
+      "qtd_prevista": 1388,
       "municipios": [
         {
           "municipio": "Cachoeiro de Itapemirim",
@@ -20949,7 +20953,7 @@
     },
     {
       "data": "2027-01-20",
-      "qtd_prevista": 1389,
+      "qtd_prevista": 1388,
       "municipios": [
         {
           "municipio": "Cachoeiro de Itapemirim",
@@ -21005,7 +21009,7 @@
     },
     {
       "data": "2027-01-21",
-      "qtd_prevista": 1389,
+      "qtd_prevista": 1388,
       "municipios": [
         {
           "municipio": "Castelo",
@@ -21056,7 +21060,7 @@
     },
     {
       "data": "2027-01-22",
-      "qtd_prevista": 1389,
+      "qtd_prevista": 1388,
       "municipios": [
         {
           "municipio": "Castelo",
@@ -21113,7 +21117,7 @@
     },
     {
       "data": "2027-01-26",
-      "qtd_prevista": 1389,
+      "qtd_prevista": 1388,
       "municipios": [
         {
           "municipio": "Castelo",
@@ -21179,7 +21183,7 @@
     },
     {
       "data": "2027-01-27",
-      "qtd_prevista": 1389,
+      "qtd_prevista": 1388,
       "municipios": [
         {
           "municipio": "Alfredo Chaves",
@@ -21235,7 +21239,7 @@
     },
     {
       "data": "2027-01-28",
-      "qtd_prevista": 1032,
+      "qtd_prevista": 1030,
       "municipios": [
         {
           "municipio": "Alfredo Chaves",
@@ -21322,7 +21326,7 @@
     },
     {
       "data": "2027-02-01",
-      "qtd_prevista": 731,
+      "qtd_prevista": 740,
       "municipios": [
         {
           "municipio": "Alfredo Chaves",
@@ -21415,7 +21419,7 @@
     },
     {
       "data": "2027-02-04",
-      "qtd_prevista": 363,
+      "qtd_prevista": 358,
       "municipios": [
         {
           "municipio": "Fundao",
@@ -21436,7 +21440,7 @@
     },
     {
       "data": "2027-02-05",
-      "qtd_prevista": 151,
+      "qtd_prevista": 150,
       "municipios": [
         {
           "municipio": "Guarapari",
