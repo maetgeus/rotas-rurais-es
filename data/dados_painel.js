@@ -1,8 +1,8 @@
 window.DADOS_PAINEL = {
-  "atualizado_em": "2026-12-21T16:05:26-03:00",
+  "atualizado_em": "2026-12-21T16:05:38-03:00",
   "atualizado_br": "21/12/2026 16:05",
   "data_referencia": "2026-12-21",
-  "regional_ativa": "Caparaó",
+  "regional_ativa": "Sudoeste Serrana",
   "api_maps_data": "21/12/2026",
   "totais": {
     "municipios_total": 78,
@@ -11,10 +11,10 @@ window.DADOS_PAINEL = {
     "municipios_andamento": 7,
     "municipios_nao_iniciado": 27,
     "geo_total": 123229,
-    "geo_feito": 87497,
-    "geo_pendente": 35732,
+    "geo_feito": 87500,
+    "geo_pendente": 35729,
     "pct_geo": 71.0,
-    "geo_hoje": 1138,
+    "geo_hoje": 1140,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
@@ -24,7 +24,7 @@ window.DADOS_PAINEL = {
     "vias_total_km": 6310.9,
     "vias_total_feicoes": 14110,
     "ritmo_7d_aparado": {
-      "media_diaria": 1611.8,
+      "media_diaria": 1612.0,
       "dias_considerados": 7,
       "amostra_7d": [
         {
@@ -53,7 +53,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-21",
-          "qtd": 1420
+          "qtd": 1421
         }
       ],
       "excluido_max": 2294,
@@ -141,15 +141,15 @@ window.DADOS_PAINEL = {
       "mes": "2027-01",
       "label": "01/27",
       "periodo": "10/12 a 09/01",
-      "geo_mes": 11183,
+      "geo_mes": 11185,
       "entregues_mes": 0,
-      "geo_acum": 87500,
+      "geo_acum": 87502,
       "entregues_acum": 62025,
       "data_fechamento": "2027-01-09",
-      "entregues_previsto_mes": 21009,
-      "entregues_previsto_acum": 83034,
+      "entregues_previsto_mes": 21006,
+      "entregues_previsto_acum": 83031,
       "entregues_previsto_muns": 15,
-      "geo_previsto_acum": 100220
+      "geo_previsto_acum": 100223
     }
   ],
   "ultimos_30_dias_geo": [
@@ -300,7 +300,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2026-12-21",
-      "qtd": 1138,
+      "qtd": 1140,
       "fim_de_semana": false
     }
   ],
@@ -483,14 +483,14 @@ window.DADOS_PAINEL = {
       "municipios_andamento": 6,
       "municipios_nao_iniciado": 6,
       "geo_total": 15520,
-      "geo_feito": 2314,
-      "geo_pendente": 13206,
-      "geo_pendente_real": 13206,
+      "geo_feito": 2317,
+      "geo_pendente": 13203,
+      "geo_pendente_real": 13203,
       "pct_geo": 14.9,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 2314,
-      "porteiras_pendentes": 13206,
+      "porteiras_em_geo": 2317,
+      "porteiras_pendentes": 13203,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -5400,11 +5400,11 @@ window.DADOS_PAINEL = {
       "concluido": false,
       "prazo": "2027-01-05",
       "geo_total": 1240,
-      "geo_feito": 390,
-      "geo_pendente": 850,
-      "geo_pendente_real": 850,
+      "geo_feito": 393,
+      "geo_pendente": 847,
+      "geo_pendente_real": 847,
       "geo_pendente_codigos": [],
-      "pct_geo": 31.5,
+      "pct_geo": 31.7,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -5451,23 +5451,23 @@ window.DADOS_PAINEL = {
           "sinal": "🟡",
           "concluido": false,
           "total": 204,
-          "feito": 175,
-          "pendente": 29,
-          "pendente_real": 29,
+          "feito": 176,
+          "pendente": 28,
+          "pendente_real": 28,
           "pendente_codigos": [],
-          "pct": 85.8,
+          "pct": 86.3,
           "hoje": 176
         },
         "Márcia": {
           "sinal": "🟡",
           "concluido": false,
           "total": 210,
-          "feito": 205,
-          "pendente": 5,
-          "pendente_real": 5,
+          "feito": 207,
+          "pendente": 3,
+          "pendente_real": 3,
           "pendente_codigos": [],
-          "pct": 97.6,
-          "hoje": 155
+          "pct": 98.6,
+          "hoje": 157
         },
         "Bete": {
           "sinal": "🟡",
@@ -14440,7 +14440,7 @@ window.DADOS_PAINEL = {
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 3,
       "regional_total": 2578,
-      "regional_feito": 704,
+      "regional_feito": 705,
       "regional_pendente": 624,
       "meta_diaria_prazo": 311,
       "regionais": [
@@ -15448,9 +15448,9 @@ window.DADOS_PAINEL = {
           "regional": "Caparaó",
           "concluida": false,
           "total": 2578,
-          "feito": 704,
-          "pendente": 1874,
-          "pendente_real": 1874,
+          "feito": 705,
+          "pendente": 1873,
+          "pendente_real": 1873,
           "pct": 27.3,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 3,
@@ -15569,11 +15569,11 @@ window.DADOS_PAINEL = {
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 204,
-              "feito": 175,
-              "pendente": 29,
-              "pendente_real": 29,
+              "feito": 176,
+              "pendente": 28,
+              "pendente_real": 28,
               "pendente_codigos": [],
-              "pct": 85.8,
+              "pct": 86.3,
               "hoje": 176,
               "prazo": "2027-01-05",
               "previsao": {
@@ -16231,8 +16231,8 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Márcia",
-      "feito_hoje": 155,
-      "ritmo_7d_aparado": 236.4,
+      "feito_hoje": 157,
+      "ritmo_7d_aparado": 236.8,
       "tendencia": {
         "direcao": "descendente",
         "variacao_pct": -35.9,
@@ -16272,7 +16272,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-21",
-          "qtd": 155,
+          "qtd": 157,
           "fim_de_semana": false
         }
       ],
@@ -16424,7 +16424,7 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-21",
-          "qtd": 155,
+          "qtd": 157,
           "fim_de_semana": false
         }
       ],
@@ -16432,8 +16432,8 @@ window.DADOS_PAINEL = {
       "prazo_regional": "2027-01-05",
       "dias_uteis_ate_prazo": 4,
       "regional_total": 2586,
-      "regional_feito": 738,
-      "regional_pendente": 2097,
+      "regional_feito": 740,
+      "regional_pendente": 2095,
       "meta_diaria_prazo": 563,
       "regionais": [
         {
@@ -17440,10 +17440,10 @@ window.DADOS_PAINEL = {
           "regional": "Caparaó",
           "concluida": false,
           "total": 2586,
-          "feito": 738,
-          "pendente": 1848,
-          "pendente_real": 1848,
-          "pct": 28.5,
+          "feito": 740,
+          "pendente": 1846,
+          "pendente_real": 1846,
+          "pct": 28.6,
           "prazo": "2027-01-05",
           "dias_uteis_ate_prazo": 4,
           "meta_diaria": 563,
@@ -17561,12 +17561,12 @@ window.DADOS_PAINEL = {
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
               "total": 210,
-              "feito": 205,
-              "pendente": 5,
-              "pendente_real": 5,
+              "feito": 207,
+              "pendente": 3,
+              "pendente_real": 3,
               "pendente_codigos": [],
-              "pct": 97.6,
-              "hoje": 155,
+              "pct": 98.6,
+              "hoje": 157,
               "prazo": "2027-01-05",
               "previsao": {
                 "status_previsao": "Estimado",
@@ -18430,7 +18430,7 @@ window.DADOS_PAINEL = {
       "dias_uteis_ate_prazo": 5,
       "regional_total": 2580,
       "regional_feito": 542,
-      "regional_pendente": 2287,
+      "regional_pendente": 2286,
       "meta_diaria_prazo": 489,
       "regionais": [
         {
@@ -20227,7 +20227,7 @@ window.DADOS_PAINEL = {
   "cronograma": [
     {
       "data": "2026-12-21",
-      "qtd_prevista": 1882,
+      "qtd_prevista": 1883,
       "municipios": [
         {
           "municipio": "Bom Jesus do Norte",
@@ -20314,7 +20314,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2026-12-23",
-      "qtd_prevista": 815,
+      "qtd_prevista": 816,
       "municipios": [
         {
           "municipio": "Guacui",
@@ -20433,7 +20433,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2027-01-05",
-      "qtd_prevista": 1575,
+      "qtd_prevista": 1576,
       "municipios": [
         {
           "municipio": "Alegre",
@@ -20464,7 +20464,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2027-01-06",
-      "qtd_prevista": 1575,
+      "qtd_prevista": 1576,
       "municipios": [
         {
           "municipio": "Alegre",
@@ -20510,7 +20510,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2027-01-07",
-      "qtd_prevista": 1575,
+      "qtd_prevista": 1576,
       "municipios": [
         {
           "municipio": "Ibatiba",
@@ -20541,7 +20541,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2027-01-08",
-      "qtd_prevista": 1575,
+      "qtd_prevista": 1576,
       "municipios": [
         {
           "municipio": "Alegre",
@@ -20577,7 +20577,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2027-01-11",
-      "qtd_prevista": 1575,
+      "qtd_prevista": 1576,
       "municipios": [
         {
           "municipio": "Muniz Freire",
@@ -20801,7 +20801,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2027-01-15",
-      "qtd_prevista": 1793,
+      "qtd_prevista": 1794,
       "municipios": [
         {
           "municipio": "Atilio Vivacqua",
@@ -21348,7 +21348,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2027-02-02",
-      "qtd_prevista": 489,
+      "qtd_prevista": 490,
       "municipios": [
         {
           "municipio": "Alfredo Chaves",
@@ -21379,13 +21379,8 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2027-02-03",
-      "qtd_prevista": 489,
+      "qtd_prevista": 490,
       "municipios": [
-        {
-          "municipio": "Alfredo Chaves",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
         {
           "municipio": "Cariacica",
           "regional": "Metropolitana",
@@ -21441,7 +21436,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2027-02-05",
-      "qtd_prevista": 161,
+      "qtd_prevista": 151,
       "municipios": [
         {
           "municipio": "Guarapari",
