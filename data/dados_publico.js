@@ -1,23 +1,23 @@
 window.DADOS_PUBLICO = {
-  "atualizado_em": "2026-12-21T16:10:38-03:00",
-  "atualizado_br": "21/12/2026 16:10",
-  "data_referencia": "2026-12-21",
+  "atualizado_em": "2026-12-22T14:55:25-03:00",
+  "atualizado_br": "22/12/2026 14:55",
+  "data_referencia": "2026-12-22",
   "totais": {
     "municipios_total": 78,
     "municipios_entregues": 38,
-    "municipios_prox_entrega": 6,
-    "municipios_andamento": 7,
-    "municipios_nao_iniciado": 27,
+    "municipios_prox_entrega": 7,
+    "municipios_andamento": 8,
+    "municipios_nao_iniciado": 25,
     "geo_total": 123229,
-    "geo_feito": 87516,
-    "geo_pendente": 35713,
-    "pct_geo": 71.0,
-    "geo_hoje": 1155,
+    "geo_feito": 89002,
+    "geo_pendente": 34227,
+    "pct_geo": 72.2,
+    "geo_hoje": 551,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
-    "vias_total_km": 6310.9,
+    "vias_total_km": 6374.0,
     "previsao_geral": {
-      "data_prevista": "2027-02-05",
+      "data_prevista": "2027-02-03",
       "status_previsao": "Estimado"
     }
   },
@@ -165,29 +165,29 @@ window.DADOS_PUBLICO = {
     {
       "regional": "Sudoeste Serrana",
       "ordem": 6,
-      "concluida": false,
+      "concluida": true,
       "municipios_total": 7,
       "municipios_entregues": 0,
-      "municipios_prox_entrega": 6,
-      "municipios_andamento": 1,
+      "municipios_prox_entrega": 7,
+      "municipios_andamento": 0,
       "municipios_nao_iniciado": 0,
       "geo_total": 16358,
-      "geo_feito": 16275,
-      "geo_pendente": 83,
-      "geo_pendente_real": 83,
-      "pct_geo": 99.5,
+      "geo_feito": 16358,
+      "geo_pendente": 0,
+      "geo_pendente_real": 0,
+      "pct_geo": 100.0,
       "porteiras_entregues": 0,
-      "porteiras_prox_entrega": 10871,
-      "porteiras_em_geo": 5404,
-      "porteiras_pendentes": 83,
+      "porteiras_prox_entrega": 16358,
+      "porteiras_em_geo": 0,
+      "porteiras_pendentes": 0,
       "final_com_erd": 0,
       "vias_km": 617.5,
       "sem_acesso_api": null,
       "sem_acesso_pct": null,
       "prazo": "2026-12-17",
       "previsao": {
-        "status_previsao": "Estimado",
-        "data_prevista": "2026-12-22"
+        "status_previsao": "Concluído",
+        "data_prevista": null
       }
     },
     {
@@ -197,25 +197,25 @@ window.DADOS_PUBLICO = {
       "municipios_total": 12,
       "municipios_entregues": 0,
       "municipios_prox_entrega": 0,
-      "municipios_andamento": 6,
-      "municipios_nao_iniciado": 6,
+      "municipios_andamento": 8,
+      "municipios_nao_iniciado": 4,
       "geo_total": 15520,
-      "geo_feito": 2330,
-      "geo_pendente": 13190,
-      "geo_pendente_real": 13190,
-      "pct_geo": 15.0,
+      "geo_feito": 3733,
+      "geo_pendente": 11787,
+      "geo_pendente_real": 11787,
+      "pct_geo": 24.1,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 2330,
-      "porteiras_pendentes": 13190,
+      "porteiras_em_geo": 3733,
+      "porteiras_pendentes": 11787,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
       "sem_acesso_pct": null,
-      "prazo": "2027-01-05",
+      "prazo": "2027-01-13",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-14"
+        "data_prevista": "2027-01-13"
       }
     },
     {
@@ -240,10 +240,10 @@ window.DADOS_PUBLICO = {
       "vias_km": 3.7,
       "sem_acesso_api": null,
       "sem_acesso_pct": null,
-      "prazo": "2027-01-15",
+      "prazo": "2027-01-22",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-26"
+        "data_prevista": "2027-01-22"
       }
     },
     {
@@ -271,7 +271,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-02"
+        "data_prevista": "2027-01-29"
       }
     },
     {
@@ -299,7 +299,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-05"
+        "data_prevista": "2027-02-03"
       }
     }
   ],
@@ -785,6 +785,18 @@ window.DADOS_PUBLICO = {
       "prazo": "2026-12-11"
     },
     {
+      "key": "DOMINGOS MARTINS",
+      "municipio": "Domingos Martins",
+      "regional": "Sudoeste Serrana",
+      "status_painel": "Próxima Entrega",
+      "pct_geo": 100.0,
+      "geo_pendente": 0,
+      "final_com_erd": 0,
+      "vias_km": 148.0,
+      "sem_acesso_api": null,
+      "prazo": "2026-12-17"
+    },
+    {
       "key": "LARANJA DA TERRA",
       "municipio": "Laranja da Terra",
       "regional": "Sudoeste Serrana",
@@ -821,52 +833,16 @@ window.DADOS_PUBLICO = {
       "prazo": "2026-12-09"
     },
     {
-      "key": "DOMINGOS MARTINS",
-      "municipio": "Domingos Martins",
-      "regional": "Sudoeste Serrana",
-      "status_painel": "Em Geoprocessamento",
-      "pct_geo": 98.5,
-      "geo_pendente": 83,
-      "final_com_erd": 0,
-      "vias_km": 148.0,
-      "sem_acesso_api": null,
-      "prazo": "2026-12-17"
-    },
-    {
       "key": "BOM JESUS DO NORTE",
       "municipio": "Bom Jesus do Norte",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 66.7,
-      "geo_pendente": 64,
+      "pct_geo": 83.3,
+      "geo_pendente": 32,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-05"
-    },
-    {
-      "key": "SAO JOSE DO CALCADO",
-      "municipio": "Sao Jose do Calcado",
-      "regional": "Caparaó",
-      "status_painel": "Em Geoprocessamento",
-      "pct_geo": 66.6,
-      "geo_pendente": 226,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-05"
-    },
-    {
-      "key": "DIVINO DE SAO LOURENCO",
-      "municipio": "Divino de Sao Lourenco",
-      "regional": "Caparaó",
-      "status_painel": "Em Geoprocessamento",
-      "pct_geo": 58.6,
-      "geo_pendente": 335,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-05"
+      "prazo": "2027-01-13"
     },
     {
       "key": "JERONIMO MONTEIRO",
@@ -878,55 +854,79 @@ window.DADOS_PUBLICO = {
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-05"
+      "prazo": "2027-01-13"
+    },
+    {
+      "key": "SAO JOSE DO CALCADO",
+      "municipio": "Sao Jose do Calcado",
+      "regional": "Caparaó",
+      "status_painel": "Em Geoprocessamento",
+      "pct_geo": 71.7,
+      "geo_pendente": 191,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-13"
+    },
+    {
+      "key": "DIVINO DE SAO LOURENCO",
+      "municipio": "Divino de Sao Lourenco",
+      "regional": "Caparaó",
+      "status_painel": "Em Geoprocessamento",
+      "pct_geo": 66.4,
+      "geo_pendente": 272,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-13"
     },
     {
       "key": "DORES DO RIO PRETO",
       "municipio": "Dores do Rio Preto",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 49.9,
-      "geo_pendente": 413,
+      "pct_geo": 66.4,
+      "geo_pendente": 277,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-05"
+      "prazo": "2027-01-13"
     },
     {
       "key": "IBITIRAMA",
       "municipio": "Ibitirama",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 32.7,
-      "geo_pendente": 834,
+      "pct_geo": 61.5,
+      "geo_pendente": 477,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-05"
+      "prazo": "2027-01-13"
     },
     {
       "key": "GUACUI",
       "municipio": "Guacui",
       "regional": "Caparaó",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 1272,
+      "status_painel": "Em Geoprocessamento",
+      "pct_geo": 47.0,
+      "geo_pendente": 674,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-05"
+      "prazo": "2027-01-13"
     },
     {
-      "key": "IBATIBA",
-      "municipio": "Ibatiba",
+      "key": "IRUPI",
+      "municipio": "Irupi",
       "regional": "Caparaó",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 1721,
+      "status_painel": "Em Geoprocessamento",
+      "pct_geo": 13.1,
+      "geo_pendente": 1209,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-05"
+      "prazo": "2027-01-13"
     },
     {
       "key": "MUNIZ FREIRE",
@@ -938,19 +938,7 @@ window.DADOS_PUBLICO = {
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-05"
-    },
-    {
-      "key": "IRUPI",
-      "municipio": "Irupi",
-      "regional": "Caparaó",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 1391,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-05"
+      "prazo": "2027-01-13"
     },
     {
       "key": "IUNA",
@@ -962,7 +950,19 @@ window.DADOS_PUBLICO = {
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-05"
+      "prazo": "2027-01-13"
+    },
+    {
+      "key": "IBATIBA",
+      "municipio": "Ibatiba",
+      "regional": "Caparaó",
+      "status_painel": "Não Iniciado",
+      "pct_geo": 0.0,
+      "geo_pendente": 1721,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-13"
     },
     {
       "key": "ALEGRE",
@@ -974,7 +974,7 @@ window.DADOS_PUBLICO = {
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-05"
+      "prazo": "2027-01-13"
     },
     {
       "key": "APIACA",
@@ -986,7 +986,7 @@ window.DADOS_PUBLICO = {
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-15"
+      "prazo": "2027-01-22"
     },
     {
       "key": "ATILIO VIVACQUA",
@@ -998,7 +998,7 @@ window.DADOS_PUBLICO = {
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-15"
+      "prazo": "2027-01-22"
     },
     {
       "key": "MUQUI",
@@ -1010,7 +1010,7 @@ window.DADOS_PUBLICO = {
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-15"
+      "prazo": "2027-01-22"
     },
     {
       "key": "VARGEM ALTA",
@@ -1022,7 +1022,7 @@ window.DADOS_PUBLICO = {
       "final_com_erd": 0,
       "vias_km": 0.4,
       "sem_acesso_api": null,
-      "prazo": "2027-01-15"
+      "prazo": "2027-01-22"
     },
     {
       "key": "CACHOEIRO DE ITAPEMIRIM",
@@ -1034,7 +1034,7 @@ window.DADOS_PUBLICO = {
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-15"
+      "prazo": "2027-01-22"
     },
     {
       "key": "MIMOSO DO SUL",
@@ -1046,7 +1046,7 @@ window.DADOS_PUBLICO = {
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
-      "prazo": "2027-01-15"
+      "prazo": "2027-01-22"
     },
     {
       "key": "CASTELO",
@@ -1058,7 +1058,7 @@ window.DADOS_PUBLICO = {
       "final_com_erd": 0,
       "vias_km": 3.3,
       "sem_acesso_api": null,
-      "prazo": "2027-01-15"
+      "prazo": "2027-01-22"
     },
     {
       "key": "MARATAIZES",
