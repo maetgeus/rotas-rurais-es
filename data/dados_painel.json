@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-21T16:10:27-03:00",
+  "atualizado_em": "2026-12-21T16:10:38-03:00",
   "atualizado_br": "21/12/2026 16:10",
   "data_referencia": "2026-12-21",
-  "regional_ativa": "Caparaó",
+  "regional_ativa": "Sudoeste Serrana",
   "api_maps_data": "21/12/2026",
   "totais": {
     "municipios_total": 78,
@@ -60,7 +60,7 @@
       "excluido_min": 150
     },
     "previsao_geral": {
-      "data_prevista": "2027-02-09",
+      "data_prevista": "2027-02-05",
       "status_previsao": "Estimado"
     }
   },
@@ -149,7 +149,7 @@
       "entregues_previsto_mes": 21008,
       "entregues_previsto_acum": 83033,
       "entregues_previsto_muns": 15,
-      "geo_previsto_acum": 100227
+      "geo_previsto_acum": 100225
     }
   ],
   "ultimos_30_dias_geo": [
@@ -498,7 +498,7 @@
       "prazo": "2027-01-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-15"
+        "data_prevista": "2027-01-14"
       }
     },
     {
@@ -526,7 +526,7 @@
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-27"
+        "data_prevista": "2027-01-26"
       }
     },
     {
@@ -554,7 +554,7 @@
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-04"
+        "data_prevista": "2027-02-02"
       }
     },
     {
@@ -582,7 +582,7 @@
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-09"
+        "data_prevista": "2027-02-05"
       }
     }
   ],
@@ -4993,7 +4993,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-28",
+        "data_prevista": "2026-12-22",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -5091,7 +5091,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-28",
+        "data_prevista": "2026-12-22",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -5189,7 +5189,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-29",
+        "data_prevista": "2026-12-28",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -5287,7 +5287,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2026-12-29",
+        "data_prevista": "2026-12-28",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -5385,7 +5385,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-04",
+        "data_prevista": "2026-12-29",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -5581,7 +5581,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-05",
+        "data_prevista": "2027-01-04",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -5973,7 +5973,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-13",
+        "data_prevista": "2027-01-12",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -6071,7 +6071,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-15",
+        "data_prevista": "2027-01-14",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -6169,7 +6169,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-18",
+        "data_prevista": "2027-01-14",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -6267,7 +6267,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-19",
+        "data_prevista": "2027-01-15",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -6365,7 +6365,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-19",
+        "data_prevista": "2027-01-18",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -6463,7 +6463,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-20",
+        "data_prevista": "2027-01-19",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -6561,7 +6561,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-22",
+        "data_prevista": "2027-01-20",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -6659,7 +6659,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-25",
+        "data_prevista": "2027-01-21",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -6757,7 +6757,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-27",
+        "data_prevista": "2027-01-26",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -6855,7 +6855,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-28",
+        "data_prevista": "2027-01-26",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -6953,7 +6953,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-28",
+        "data_prevista": "2027-01-26",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -7051,7 +7051,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-28",
+        "data_prevista": "2027-01-27",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -7149,7 +7149,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-29",
+        "data_prevista": "2027-01-27",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -7247,7 +7247,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-01",
+        "data_prevista": "2027-01-28",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -7345,7 +7345,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-01",
+        "data_prevista": "2027-01-29",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -7443,7 +7443,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-02",
+        "data_prevista": "2027-02-01",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -7541,7 +7541,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-04",
+        "data_prevista": "2027-02-02",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -7737,7 +7737,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-05",
+        "data_prevista": "2027-02-03",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -7835,7 +7835,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-05",
+        "data_prevista": "2027-02-03",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -7933,7 +7933,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-05",
+        "data_prevista": "2027-02-03",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -8031,7 +8031,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-08",
+        "data_prevista": "2027-02-04",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -8129,7 +8129,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-08",
+        "data_prevista": "2027-02-04",
         "bolsista_gargalo": "Neide"
       }
     },
@@ -8227,7 +8227,7 @@
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-09",
+        "data_prevista": "2027-02-05",
         "bolsista_gargalo": "Neide"
       }
     }
@@ -10235,7 +10235,7 @@
     {
       "nome": "Helena",
       "feito_hoje": 314,
-      "ritmo_7d_aparado": 320.2,
+      "ritmo_7d_aparado": 320.0,
       "tendencia": {
         "direcao": "ascendente",
         "variacao_pct": 101.0,
@@ -20262,17 +20262,22 @@
     },
     {
       "data": "2026-12-22",
-      "qtd_prevista": 1881,
+      "qtd_prevista": 1880,
       "municipios": [
+        {
+          "municipio": "Bom Jesus do Norte",
+          "regional": "Caparaó",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Sao Jose do Calcado",
+          "regional": "Caparaó",
+          "status": "conclui"
+        },
         {
           "municipio": "Domingos Martins",
           "regional": "Sudoeste Serrana",
           "status": "conclui"
-        },
-        {
-          "municipio": "Bom Jesus do Norte",
-          "regional": "Caparaó",
-          "status": "andamento"
         },
         {
           "municipio": "Divino de Sao Lourenco",
@@ -20301,11 +20306,6 @@
         },
         {
           "municipio": "Jeronimo Monteiro",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Sao Jose do Calcado",
           "regional": "Caparaó",
           "status": "andamento"
         }
@@ -20339,7 +20339,12 @@
         {
           "municipio": "Divino de Sao Lourenco",
           "regional": "Caparaó",
-          "status": "andamento"
+          "status": "conclui"
+        },
+        {
+          "municipio": "Jeronimo Monteiro",
+          "regional": "Caparaó",
+          "status": "conclui"
         },
         {
           "municipio": "Dores do Rio Preto",
@@ -20360,11 +20365,6 @@
           "municipio": "Iuna",
           "regional": "Caparaó",
           "status": "andamento"
-        },
-        {
-          "municipio": "Jeronimo Monteiro",
-          "regional": "Caparaó",
-          "status": "andamento"
         }
       ]
     },
@@ -20375,7 +20375,7 @@
         {
           "municipio": "Dores do Rio Preto",
           "regional": "Caparaó",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
           "municipio": "Guacui",
@@ -20409,14 +20409,14 @@
       "qtd_prevista": 846,
       "municipios": [
         {
-          "municipio": "Ibitirama",
+          "municipio": "Guacui",
           "regional": "Caparaó",
           "status": "conclui"
         },
         {
-          "municipio": "Guacui",
+          "municipio": "Ibitirama",
           "regional": "Caparaó",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
           "municipio": "Ibatiba",
@@ -20617,7 +20617,7 @@
     },
     {
       "data": "2027-01-12",
-      "qtd_prevista": 1881,
+      "qtd_prevista": 1880,
       "municipios": [
         {
           "municipio": "Irupi",
@@ -20625,12 +20625,12 @@
           "status": "conclui"
         },
         {
-          "municipio": "Alegre",
+          "municipio": "Iuna",
           "regional": "Caparaó",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
-          "municipio": "Iuna",
+          "municipio": "Alegre",
           "regional": "Caparaó",
           "status": "andamento"
         },
@@ -20688,7 +20688,7 @@
     },
     {
       "data": "2027-01-13",
-      "qtd_prevista": 1881,
+      "qtd_prevista": 1880,
       "municipios": [
         {
           "municipio": "Alegre",
@@ -20739,17 +20739,17 @@
     },
     {
       "data": "2027-01-14",
-      "qtd_prevista": 1881,
+      "qtd_prevista": 1880,
       "municipios": [
         {
           "municipio": "Alegre",
           "regional": "Caparaó",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
           "municipio": "Apiaca",
           "regional": "Central Sul",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
           "municipio": "Atilio Vivacqua",
@@ -20810,7 +20810,7 @@
         {
           "municipio": "Atilio Vivacqua",
           "regional": "Central Sul",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
           "municipio": "Cachoeiro de Itapemirim",
@@ -20859,6 +20859,11 @@
       "qtd_prevista": 1388,
       "municipios": [
         {
+          "municipio": "Muqui",
+          "regional": "Central Sul",
+          "status": "conclui"
+        },
+        {
           "municipio": "Cachoeiro de Itapemirim",
           "regional": "Central Sul",
           "status": "andamento"
@@ -20870,11 +20875,6 @@
         },
         {
           "municipio": "Mimoso do Sul",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Muqui",
           "regional": "Central Sul",
           "status": "andamento"
         },
@@ -20905,6 +20905,11 @@
       "qtd_prevista": 1388,
       "municipios": [
         {
+          "municipio": "Vargem Alta",
+          "regional": "Central Sul",
+          "status": "conclui"
+        },
+        {
           "municipio": "Cachoeiro de Itapemirim",
           "regional": "Central Sul",
           "status": "andamento"
@@ -20916,11 +20921,6 @@
         },
         {
           "municipio": "Mimoso do Sul",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Vargem Alta",
           "regional": "Central Sul",
           "status": "andamento"
         },
@@ -20958,7 +20958,7 @@
         {
           "municipio": "Cachoeiro de Itapemirim",
           "regional": "Central Sul",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
           "municipio": "Castelo",
@@ -21012,12 +21012,12 @@
       "qtd_prevista": 1388,
       "municipios": [
         {
-          "municipio": "Castelo",
+          "municipio": "Mimoso do Sul",
           "regional": "Central Sul",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
-          "municipio": "Mimoso do Sul",
+          "municipio": "Castelo",
           "regional": "Central Sul",
           "status": "andamento"
         },
@@ -21122,7 +21122,17 @@
         {
           "municipio": "Castelo",
           "regional": "Central Sul",
-          "status": "andamento"
+          "status": "conclui"
+        },
+        {
+          "municipio": "Marataizes",
+          "regional": "Litoral Sul",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Piuma",
+          "regional": "Litoral Sul",
+          "status": "conclui"
         },
         {
           "municipio": "Alfredo Chaves",
@@ -21136,16 +21146,6 @@
         },
         {
           "municipio": "Iconha",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Marataizes",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Piuma",
           "regional": "Litoral Sul",
           "status": "andamento"
         },
@@ -21186,12 +21186,17 @@
       "qtd_prevista": 1388,
       "municipios": [
         {
-          "municipio": "Alfredo Chaves",
+          "municipio": "Anchieta",
           "regional": "Litoral Sul",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
-          "municipio": "Anchieta",
+          "municipio": "Rio Novo do Sul",
+          "regional": "Litoral Sul",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Alfredo Chaves",
           "regional": "Litoral Sul",
           "status": "andamento"
         },
@@ -21202,11 +21207,6 @@
         },
         {
           "municipio": "Presidente Kennedy",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Rio Novo do Sul",
           "regional": "Litoral Sul",
           "status": "andamento"
         },
@@ -21239,8 +21239,13 @@
     },
     {
       "data": "2027-01-28",
-      "qtd_prevista": 1030,
+      "qtd_prevista": 1035,
       "municipios": [
+        {
+          "municipio": "Itapemirim",
+          "regional": "Litoral Sul",
+          "status": "conclui"
+        },
         {
           "municipio": "Alfredo Chaves",
           "regional": "Litoral Sul",
@@ -21248,11 +21253,6 @@
         },
         {
           "municipio": "Iconha",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Itapemirim",
           "regional": "Litoral Sul",
           "status": "andamento"
         },
@@ -21288,17 +21288,17 @@
       "qtd_prevista": 763,
       "municipios": [
         {
+          "municipio": "Presidente Kennedy",
+          "regional": "Litoral Sul",
+          "status": "conclui"
+        },
+        {
           "municipio": "Alfredo Chaves",
           "regional": "Litoral Sul",
           "status": "andamento"
         },
         {
           "municipio": "Iconha",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Presidente Kennedy",
           "regional": "Litoral Sul",
           "status": "andamento"
         },
@@ -21329,12 +21329,12 @@
       "qtd_prevista": 740,
       "municipios": [
         {
-          "municipio": "Alfredo Chaves",
+          "municipio": "Iconha",
           "regional": "Litoral Sul",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
-          "municipio": "Iconha",
+          "municipio": "Alfredo Chaves",
           "regional": "Litoral Sul",
           "status": "andamento"
         },
@@ -21357,7 +21357,7 @@
         {
           "municipio": "Alfredo Chaves",
           "regional": "Litoral Sul",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
           "municipio": "Cariacica",
@@ -21388,7 +21388,17 @@
         {
           "municipio": "Cariacica",
           "regional": "Metropolitana",
-          "status": "andamento"
+          "status": "conclui"
+        },
+        {
+          "municipio": "Serra",
+          "regional": "Metropolitana",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Vila Velha",
+          "regional": "Metropolitana",
+          "status": "conclui"
         },
         {
           "municipio": "Fundao",
@@ -21401,17 +21411,7 @@
           "status": "andamento"
         },
         {
-          "municipio": "Serra",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
           "municipio": "Viana",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Vila Velha",
           "regional": "Metropolitana",
           "status": "andamento"
         }
@@ -21424,15 +21424,15 @@
         {
           "municipio": "Fundao",
           "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Guarapari",
-          "regional": "Metropolitana",
-          "status": "andamento"
+          "status": "conclui"
         },
         {
           "municipio": "Viana",
+          "regional": "Metropolitana",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Guarapari",
           "regional": "Metropolitana",
           "status": "andamento"
         }
@@ -21445,7 +21445,7 @@
         {
           "municipio": "Guarapari",
           "regional": "Metropolitana",
-          "status": "andamento"
+          "status": "conclui"
         }
       ]
     }

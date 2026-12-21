@@ -47,12 +47,15 @@ function render() {
 async function fetchData() {
   const ts = Date.now();
   const urls = window.location.hostname.endsWith("github.io")
-    ? [`${LIVE_JSON_URL}?t=${ts}`, `../data/dados_painel.json?t=${ts}`]
+    ? [`../data/dados_painel.json?t=${ts}`, `${LIVE_JSON_URL}?t=${ts}`]
     : [`../data/dados_painel.json?t=${ts}`];
   for (const u of urls) {
     try {
       const r = await fetch(u, { cache: "no-store" });
-      if (r.ok) return await r.json();
+      if (r.ok) {
+        const j = await r.json();
+        if (Array.isArray(j.cronograma)) return j;
+      }
     } catch (_e) {}
   }
   return null;
@@ -78,7 +81,8 @@ async function init() {
   });
   DATA = await fetchData();
   if (!DATA) {
-    document.getElementById("meta-updated").textContent = "Erro ao carregar dados";
+    document.getElementById("meta-updated").textContent = "Aguardando dados atualizados... (tente novamente em instantes)";
+    setInterval(async () => { if (!DATA) { DATA = await fetchData(); if (DATA) render(); } }, 15000);
     return;
   }
   render();

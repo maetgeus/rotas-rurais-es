@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T16:10:27-03:00",
+  "atualizado_em": "2026-12-21T16:10:38-03:00",
   "atualizado_br": "21/12/2026 16:10",
   "data_referencia": "2026-12-21",
   "totais": {
@@ -17,7 +17,7 @@
     "taxa_nao_enderecados": 10.56,
     "vias_total_km": 6310.9,
     "previsao_geral": {
-      "data_prevista": "2027-02-09",
+      "data_prevista": "2027-02-05",
       "status_previsao": "Estimado"
     }
   },
@@ -215,7 +215,7 @@
       "prazo": "2027-01-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-15"
+        "data_prevista": "2027-01-14"
       }
     },
     {
@@ -243,7 +243,7 @@
       "prazo": "2027-01-15",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-27"
+        "data_prevista": "2027-01-26"
       }
     },
     {
@@ -271,7 +271,7 @@
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-04"
+        "data_prevista": "2027-02-02"
       }
     },
     {
@@ -299,7 +299,7 @@
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-09"
+        "data_prevista": "2027-02-05"
       }
     }
   ],
