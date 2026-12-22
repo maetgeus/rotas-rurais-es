@@ -42,8 +42,12 @@ function norm(str) {
     .trim();
 }
 
-function fmtBRL(v) {
-  return Number(v || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+function fmtELZ(v) {
+  const n = Number(v || 0);
+  const str = Number.isInteger(n)
+    ? n.toLocaleString("pt-BR")
+    : n.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return `${str} ELZ`;
 }
 
 // Bete's eyes follow the mouse pointer
@@ -252,8 +256,11 @@ function renderMarkets() {
 
 function updateEstimatedReturn() {
   if (!selectedBet) return;
-  const stake = Math.max(0, Number(document.getElementById("bet-stake").value) || 0);
-  document.getElementById("slip-return").textContent = fmtBRL(stake * selectedBet.odd);
+  const stakeEl = document.getElementById("bet-stake");
+  const retEl = document.getElementById("slip-return");
+  if (!stakeEl || !retEl) return;
+  const stake = Math.max(0, Number(stakeEl.value) || 0);
+  retEl.textContent = fmtELZ(stake * selectedBet.odd);
 }
 
 function openBetModal(bet) {
@@ -292,16 +299,17 @@ document.getElementById("cat-bar").addEventListener("click", (e) => {
   renderMarkets();
 });
 
-document.getElementById("stake-presets").addEventListener("click", (e) => {
+document.getElementById("stake-presets")?.addEventListener("click", (e) => {
   const chip = e.target.closest(".stake-chip");
   if (!chip) return;
-  document.getElementById("bet-stake").value = chip.dataset.val;
+  const stakeEl = document.getElementById("bet-stake");
+  if (stakeEl) stakeEl.value = chip.dataset.val;
   document.querySelectorAll(".stake-chip").forEach((c) => c.classList.toggle("active", c === chip));
   updateEstimatedReturn();
 });
 
-document.getElementById("bet-stake").addEventListener("input", () => {
-  const val = document.getElementById("bet-stake").value;
+document.getElementById("bet-stake")?.addEventListener("input", () => {
+  const val = document.getElementById("bet-stake")?.value;
   document.querySelectorAll(".stake-chip").forEach((c) => c.classList.toggle("active", c.dataset.val === val));
   updateEstimatedReturn();
 });
