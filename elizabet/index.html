@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>eliza.BET 🍀 — Bolão Rotas Rurais ES</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23052e16'/%3E%3Cpath d='M32 32 C24 22 14 22 14 31 C14 38 22 40 32 32 Z' fill='%2322c55e'/%3E%3Cpath d='M32 32 C40 22 50 22 50 31 C50 38 42 40 32 32 Z' fill='%2316a34a'/%3E%3Cpath d='M32 32 C22 24 22 14 31 14 C38 14 40 22 32 32 Z' fill='%234ade80'/%3E%3Cpath d='M32 32 C22 40 22 50 31 50 C38 50 40 42 32 32 Z' fill='%2315803d'/%3E%3Cpath d='M32 33 Q34 46 40 54' stroke='%234ade80' stroke-width='3.5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070d17;
+      --surface: #0f172a;
+      --surface-2: #162033;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bright: #4ade80;
+      --green-dark: #15803d;
+      --gold: #f59e0b;
+      --red: #f87171;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(900px 420px at 15% -10%, rgba(34, 197, 94, 0.14), transparent 60%),
+        radial-gradient(700px 360px at 90% 0%, rgba(16, 185, 129, 0.09), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    /* Header */
+    .bet-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(7, 13, 23, 0.86);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .bet-header-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .clover-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #052e16 0%, #14532d 100%);
+      border: 1px solid rgba(74, 222, 128, 0.35);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 20px rgba(34, 197, 94, 0.22);
+    }
+    .brand-name {
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+    .brand-name span { color: var(--green); }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      background: var(--surface);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .filter-pill {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-pill.active {
+      background: var(--green);
+      color: #052e16;
+      font-weight: 800;
+    }
+    .filter-pill:hover:not(.active) { color: var(--text); }
+
+    /* Layout */
+    .bet-shell {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 26px 24px 64px;
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 980px) {
+      .bet-shell { grid-template-columns: 1fr; padding: 18px 14px 56px; }
+    }
+
+    /* Hero banner */
+    .hero-banner {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, rgba(20, 83, 45, 0.35), rgba(15, 23, 42, 0.92));
+      border: 1px solid rgba(34, 197, 94, 0.25);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .hero-banner h1 {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .hero-banner p {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .hero-stat {
+      background: rgba(7, 13, 23, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 16px;
+      min-width: 112px;
+    }
+    .hero-stat-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .hero-stat-val {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--green-bright);
+      margin-top: 2px;
+    }
+
+    /* Market Cards */
+    .markets-col {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .market-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      transition: border-color 0.2s ease;
+    }
+    .market-card:hover { border-color: var(--border-strong); }
+    .market-card.settled { opacity: 0.9; }
+
+    .market-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .market-badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cat-badge {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      color: #38bdf8;
+    }
+    .status-badge {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .status-open {
+      background: rgba(34, 197, 94, 0.14);
+      color: var(--green-bright);
+    }
+    .status-open::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 8px var(--green);
+    }
+    .status-closed {
+      background: rgba(245, 158, 11, 0.14);
+      color: var(--gold);
+    }
+    .status-settled {
+      background: rgba(148, 163, 184, 0.14);
+      color: #cbd5e1;
+    }
+    .market-count {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .market-title {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      margin-bottom: 4px;
+    }
+    .market-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    /* Options Grid */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 10px;
+    }
+    .opt-btn {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: inherit;
+      border-radius: 12px;
+      padding: 12px 14px;
+      text-align: left;
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .opt-btn:hover:not(:disabled) {
+      transform: translateY(-2px);
+      border-color: var(--green);
+      box-shadow: 0 8px 20px rgba(34, 197, 94, 0.14);
+    }
+    .opt-btn:disabled { cursor: default; }
+    .opt-btn.winner {
+      border-color: var(--green);
+      background: rgba(34, 197, 94, 0.15);
+    }
+    .opt-bar {
+      position: absolute;
+      inset: 0 auto 0 0;
+      background: rgba(34, 197, 94, 0.1);
+      pointer-events: none;
+      transition: width 0.35s ease;
+    }
+    .opt-inner {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .opt-label {
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .opt-odd {
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--green-bright);
+      background: rgba(34, 197, 94, 0.14);
+      padding: 3px 8px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+    .opt-meta {
+      position: relative;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Sidebar */
+    .side-col {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .side-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+    .side-title {
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .leader-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 13.5px;
+    }
+    .leader-row:last-child { border-bottom: none; }
+    .leader-rank {
+      font-weight: 800;
+      color: var(--gold);
+      width: 24px;
+      display: inline-block;
+    }
+    .leader-score {
+      font-weight: 800;
+      color: var(--green-bright);
+      font-size: 12.5px;
+    }
+
+    .feed-item {
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 12.5px;
+    }
+    .feed-item:last-child { border-bottom: none; }
+    .feed-who { font-weight: 700; color: var(--text); }
+    .feed-pick { color: var(--green-bright); font-weight: 700; }
+    .feed-mkt { color: var(--muted); font-size: 11.5px; margin-top: 2px; }
+
+    .disclaimer {
+      font-size: 11.5px;
+      color: var(--muted);
+      text-align: center;
+      padding: 8px 4px;
+    }
+
+    /* Modal Bet Slip */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.78);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      width: 100%;
+      max-width: 440px;
+      background: var(--surface);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .modal-head h3 { font-size: 18px; font-weight: 800; }
+    .modal-close {
+      border: none;
+      background: var(--surface-2);
+      color: var(--muted);
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .slip-summary {
+      background: rgba(34, 197, 94, 0.1);
+      border: 1px solid rgba(34, 197, 94, 0.25);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+    }
+    .slip-mkt { font-size: 12px; color: var(--muted); }
+    .slip-opt { font-size: 16px; font-weight: 800; color: var(--green-bright); margin-top: 2px; }
+
+    .field { margin-bottom: 14px; }
+    .field label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #cbd5e1;
+      margin-bottom: 6px;
+    }
+    .field input {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      padding: 11px 13px;
+      border-radius: 10px;
+      outline: none;
+    }
+    .field input:focus { border-color: var(--green); }
+
+    .btn-submit {
+      width: 100%;
+      border: none;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #052e16;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 900;
+      padding: 13px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .btn-submit:hover:not(:disabled) { transform: translateY(-1px); }
+    .btn-submit:disabled { opacity: 0.55; cursor: wait; }
+
+    .form-msg {
+      margin-top: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: none;
+    }
+    .form-msg.err { display: block; background: rgba(248, 113, 113, 0.14); color: var(--red); }
+    .form-msg.ok { display: block; background: rgba(34, 197, 94, 0.14); color: var(--green-bright); }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="bet-header">
+    <div class="bet-header-inner">
+      <div class="brand">
+        <div class="clover-badge" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 32 C22 22 10 22 10 31 C10 39 20 41 32 32 Z" fill="#22c55e"/>
+            <path d="M32 32 C42 22 54 22 54 31 C54 39 44 41 32 32 Z" fill="#16a34a"/>
+            <path d="M32 32 C22 22 22 10 31 10 C39 10 41 20 32 32 Z" fill="#4ade80"/>
+            <path d="M32 32 C22 42 22 54 31 54 C39 54 41 44 32 32 Z" fill="#15803d"/>
+            <path d="M32 33 Q35 47 42 56" stroke="#86efac" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">eliza<span>.BET</span></div>
+          <div class="brand-sub">Bolão Oficial • Rotas Rurais ES</div>
+        </div>
+      </div>
+
+      <div class="filter-pills" id="filter-pills">
+        <button class="filter-pill active" data-filter="open">Abertas</button>
+        <button class="filter-pill" data-filter="settled">Finalizadas</button>
+        <button class="filter-pill" data-filter="all">Todas</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="bet-shell">
+    <section class="hero-banner">
+      <div>
+        <h1>Escolha seu palpite e teste sua sorte 🍀</h1>
+        <p>Sem login e sem dinheiro real — clique em uma opção, informe seu nome completo e e-mail e receba a confirmação e o resultado direto na sua caixa de entrada.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-label">Abertos</div>
+          <div class="hero-stat-val" id="stat-open">-</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-label">Apostas</div>
+          <div class="hero-stat-val" id="stat-bets">-</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="markets-col" id="markets-list">
+      <div class="empty-state">Carregando mercados da eliza.BET...</div>
+    </section>
+
+    <aside class="side-col">
+      <div class="side-card">
+        <div class="side-title">🏆 Ranking da Sorte</div>
+        <div id="leaderboard-list"><div style="color:var(--muted);font-size:13px;">Ainda sem resultados finalizados.</div></div>
+      </div>
+
+      <div class="side-card">
+        <div class="side-title">⚡ Últimas Apostas</div>
+        <div id="recent-list"><div style="color:var(--muted);font-size:13px;">Nenhuma aposta registrada ainda.</div></div>
+      </div>
+
+      <div class="disclaimer">
+        🍀 eliza.BET é uma brincadeira interna da equipe.<br />
+        Avisos enviados por demandasliea@gmail.com.
+      </div>
+    </aside>
+  </main>
+
+  <!-- Modal Bilhete de Aposta -->
+  <div class="modal-backdrop" id="bet-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title">🍀 Bilhete de Aposta</h3>
+        <button class="modal-close" id="btn-close-modal" aria-label="Fechar">&times;</button>
+      </div>
+
+      <div class="slip-summary">
+        <div class="slip-mkt" id="slip-market-title">-</div>
+        <div class="slip-opt" id="slip-option-label">-</div>
+      </div>
+
+      <form id="bet-form">
+        <div class="field">
+          <label for="bettor-name">Nome completo</label>
+          <input type="text" id="bettor-name" placeholder="Ex.: Maria Silva" required minlength="3" />
+        </div>
+        <div class="field">
+          <label for="bettor-email">Seu e-mail</label>
+          <input type="email" id="bettor-email" placeholder="seuemail@exemplo.com" required />
+        </div>
+        <button type="submit" class="btn-submit" id="btn-submit-bet">Confirmar Aposta 🍀</button>
+        <div class="form-msg" id="form-msg"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="elizabet.js"></script>
+</body>
+</html>
