@@ -317,6 +317,45 @@
     .slip-pick-name { font-size: 15px; font-weight: 800; color: var(--accent-text); }
     .slip-pick-odd { font-size: 14px; font-weight: 900; color: var(--text); font-variant-numeric: tabular-nums; }
 
+    .stake-presets {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+    .stake-chip {
+      flex: 1;
+      border: 1px solid var(--border-hover);
+      background: var(--surface-2);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 4px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-variant-numeric: tabular-nums;
+    }
+    .stake-chip:hover, .stake-chip.active {
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+    .return-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      padding: 8px 10px;
+      background: var(--bg);
+      border-radius: 8px;
+    }
+    .return-val {
+      font-weight: 900;
+      color: var(--accent-text);
+      font-variant-numeric: tabular-nums;
+    }
+
     .field { margin-bottom: 12px; }
     .field label {
       display: block;
@@ -431,12 +470,27 @@
           <label for="bettor-email">E-mail</label>
           <input type="email" id="bettor-email" placeholder="seuemail@exemplo.com" required />
         </div>
+        <div class="field">
+          <label for="bet-stake">Valor simbólico (R$)</label>
+          <div class="stake-presets" id="stake-presets">
+            <button type="button" class="stake-chip" data-val="5">R$ 5</button>
+            <button type="button" class="stake-chip active" data-val="10">R$ 10</button>
+            <button type="button" class="stake-chip" data-val="25">R$ 25</button>
+            <button type="button" class="stake-chip" data-val="50">R$ 50</button>
+            <button type="button" class="stake-chip" data-val="100">R$ 100</button>
+          </div>
+          <input type="number" id="bet-stake" value="10" min="1" max="100000" step="1" required />
+        </div>
+        <div class="return-row">
+          <span>Retorno simbólico</span>
+          <span class="return-val" id="slip-return">R$ 0,00</span>
+        </div>
         <button type="submit" class="btn-submit" id="btn-submit-bet">Apostar 🍀</button>
         <div class="form-msg" id="form-msg"></div>
       </form>
     </div>
   </div>
 
-  <script src="elizabet.js"></script>
+  <script src="elizabet.js?v=3"></script>
 </body>
 </html>

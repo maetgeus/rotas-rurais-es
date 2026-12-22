@@ -10,8 +10,19 @@ const CAT_LABELS = {
   especial: "⚡ Especial",
 };
 
+// Fallback real 30-day totals in case JSON fetch is slow/blocked
+const FALLBACK_PROD_30D = {
+  helena: 5223,
+  gabrielle: 4926,
+  neide: 4907,
+  marcia: 2987,
+  helder: 2876,
+  bete: 2768,
+};
+
 let STATE = { markets: [], stats: {} };
-let PROD_30D = {}; // normalized bolsista name -> 30-day total points
+let PROD_30D = { ...FALLBACK_PROD_30D };
+let PAINEL_DATA = null;
 let activeCategory = "all";
 let selectedBet = null;
 
@@ -29,6 +40,10 @@ function norm(str) {
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .trim();
+}
+
+function fmtBRL(v) {
+  return Number(v || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 }
 
 // Bete's eyes follow the mouse pointer
@@ -55,7 +70,7 @@ function initEyeTracking() {
   }, { passive: true });
 }
 
-async function loadProd30d() {
+async function loadPanelAnalysis() {
   let data = null;
   try {
     const r = await fetch("../data/dados_painel.json");
@@ -67,41 +82,88 @@ async function loadProd30d() {
       if (r.ok) data = await r.json();
     } catch { /* ignore */ }
   }
+  if (!data) return;
+
+  PAINEL_DATA = data;
   const map = {};
-  for (const b of data?.bolsistas || []) {
+  for (const b of data.bolsistas || []) {
     const total30 = (b.ultimos_30_dias || []).reduce((acc, d) => acc + Number(d.qtd || 0), 0);
     if (b.nome && total30 > 0) {
       map[norm(b.nome)] = total30;
     }
   }
-  PROD_30D = map;
+  if (Object.keys(map).length >= 2) {
+    PROD_30D = map;
+  }
 }
 
-// Calculate odds based on 30-day production for bolsista options; fallback to bet pool
-function calcOptionOdd(opt, options, marketStats) {
+function probToOdd(prob) {
+  const p = Math.max(0.08, Math.min(0.88, prob));
+  return Math.max(1.12, Math.min(12.0, (1 / p) * 0.94)).toFixed(2);
+}
+
+// Analytical odds from 30-day data
+function calcOptionOdd(market, opt, options, marketStats) {
+  // 1) Bolsistas markets: power-weighted 30-day production so favorites vs underdogs stand out clearly
   const matched = options.map((o) => PROD_30D[norm(o.label)] || 0);
   const allBolsistas = options.length >= 2 && matched.every((v) => v > 0);
-
   if (allBolsistas) {
-    const sum30 = matched.reduce((a, b) => a + b, 0);
-    const val = PROD_30D[norm(opt.label)];
-    const prob = val / sum30;
-    const odd = Math.max(1.15, Math.min(12.0, (1 / prob) * 0.94));
-    return odd.toFixed(2);
+    // Exponent 1.55 accentuates real 30-day strength gap (favorites ~2.9x, underdogs ~8.5x)
+    const weights = matched.map((v) => Math.pow(v, 1.55));
+    const sumW = weights.reduce((a, b) => a + b, 0);
+    const idx = options.findIndex((o) => o.id === opt.id);
+    return probToOdd(weights[idx] / sumW);
   }
 
+  // 2) Team daily goal market (e.g. "bate 1.800 pontos")
+  const titleN = norm(market.title);
+  if (options.length === 2 && (titleN.includes("meta") || titleN.includes("1.800") || titleN.includes("1800"))) {
+    let probYes = 0.42;
+    const days = (PAINEL_DATA?.ultimos_30_dias_geo || []).filter((d) => Number(d.qtd || 0) > 0);
+    if (days.length >= 5) {
+      const hits = days.filter((d) => Number(d.qtd || 0) >= 1800).length;
+      probYes = (hits + 1) / (days.length + 2);
+    }
+    const isYes = norm(opt.label).includes("sim") || norm(opt.label).includes("bate");
+    return probToOdd(isYes ? probYes : 1 - probYes);
+  }
+
+  // 3) Individual 500+ points zebra market
+  if (options.length === 2 && titleN.includes("500")) {
+    let probYes = 0.32;
+    const bols = PAINEL_DATA?.bolsistas || [];
+    if (bols.length) {
+      const byDate = {};
+      for (const b of bols) {
+        for (const d of b.ultimos_30_dias || []) {
+          if (Number(d.qtd || 0) > 0) {
+            byDate[d.data] = Math.max(byDate[d.data] || 0, Number(d.qtd || 0));
+          }
+        }
+      }
+      const maxes = Object.values(byDate);
+      if (maxes.length >= 5) {
+        const hits = maxes.filter((v) => v >= 500).length;
+        probYes = (hits + 1) / (maxes.length + 2);
+      }
+    }
+    const isYes = norm(opt.label).includes("sim") || norm(opt.label).includes("passa");
+    return probToOdd(isYes ? probYes : 1 - probYes);
+  }
+
+  // 4) Fallback: bet-pool odds
   const total = marketStats?.total || 0;
   const count = marketStats?.by_option?.[opt.id] || 0;
   if (!total) return Math.max(1.5, options.length * 0.92).toFixed(2);
   const share = (count + 0.5) / (total + options.length * 0.5);
-  return Math.max(1.15, Math.min(12.0, 1 / share)).toFixed(2);
+  return probToOdd(share);
 }
 
 async function loadData() {
   try {
     const [res] = await Promise.all([
       fetch(API_URL, { method: "GET" }),
-      Object.keys(PROD_30D).length ? Promise.resolve() : loadProd30d(),
+      PAINEL_DATA ? Promise.resolve() : loadPanelAnalysis(),
     ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     STATE = await res.json();
@@ -151,14 +213,14 @@ function renderMarkets() {
     const catLabel = CAT_LABELS[m.category] || "🍀 Bolão";
 
     const optsHtml = options.map((opt) => {
-      const odd = calcOptionOdd(opt, options, st);
+      const odd = calcOptionOdd(m, opt, options, st);
       return `
         <button
           class="opt-btn"
           data-market-id="${esc(m.id)}"
           data-opt-id="${esc(opt.id)}"
           data-opt-label="${esc(opt.label)}"
-          data-opt-odd="${odd}x"
+          data-opt-odd="${odd}"
         >
           <span class="opt-label">${esc(opt.label)}</span>
           <span class="opt-odd">${odd}x</span>
@@ -182,21 +244,30 @@ function renderMarkets() {
         marketId: btn.dataset.marketId,
         optionId: btn.dataset.optId,
         optionLabel: btn.dataset.optLabel,
-        odd: btn.dataset.optOdd,
+        odd: Number(btn.dataset.optOdd),
       });
     });
   });
 }
 
+function updateEstimatedReturn() {
+  if (!selectedBet) return;
+  const stake = Math.max(0, Number(document.getElementById("bet-stake").value) || 0);
+  document.getElementById("slip-return").textContent = fmtBRL(stake * selectedBet.odd);
+}
+
 function openBetModal(bet) {
   selectedBet = bet;
   document.getElementById("slip-option-label").textContent = bet.optionLabel;
-  document.getElementById("slip-option-odd").textContent = bet.odd;
+  document.getElementById("slip-option-odd").textContent = `${bet.odd.toFixed(2)}x`;
 
   const savedName = localStorage.getItem("elizabet_name") || "";
   const savedEmail = localStorage.getItem("elizabet_email") || "";
   document.getElementById("bettor-name").value = savedName;
   document.getElementById("bettor-email").value = savedEmail;
+  document.getElementById("bet-stake").value = "10";
+  document.querySelectorAll(".stake-chip").forEach((c) => c.classList.toggle("active", c.dataset.val === "10"));
+  updateEstimatedReturn();
 
   const msg = document.getElementById("form-msg");
   msg.className = "form-msg";
@@ -204,7 +275,7 @@ function openBetModal(bet) {
 
   document.getElementById("bet-modal").classList.add("open");
   setTimeout(() => {
-    (savedName ? document.getElementById("bettor-email") : document.getElementById("bettor-name")).focus();
+    (savedName ? document.getElementById("bet-stake") : document.getElementById("bettor-name")).focus();
   }, 40);
 }
 
@@ -221,6 +292,20 @@ document.getElementById("cat-bar").addEventListener("click", (e) => {
   renderMarkets();
 });
 
+document.getElementById("stake-presets").addEventListener("click", (e) => {
+  const chip = e.target.closest(".stake-chip");
+  if (!chip) return;
+  document.getElementById("bet-stake").value = chip.dataset.val;
+  document.querySelectorAll(".stake-chip").forEach((c) => c.classList.toggle("active", c === chip));
+  updateEstimatedReturn();
+});
+
+document.getElementById("bet-stake").addEventListener("input", () => {
+  const val = document.getElementById("bet-stake").value;
+  document.querySelectorAll(".stake-chip").forEach((c) => c.classList.toggle("active", c.dataset.val === val));
+  updateEstimatedReturn();
+});
+
 document.getElementById("btn-close-modal").addEventListener("click", closeBetModal);
 document.getElementById("bet-modal").addEventListener("click", (e) => {
   if (e.target.id === "bet-modal") closeBetModal();
@@ -232,6 +317,7 @@ document.getElementById("bet-form").addEventListener("submit", async (e) => {
 
   const name = document.getElementById("bettor-name").value.trim();
   const email = document.getElementById("bettor-email").value.trim();
+  const stake = Math.max(1, Number(document.getElementById("bet-stake").value) || 10);
   const btn = document.getElementById("btn-submit-bet");
   const msg = document.getElementById("form-msg");
 
@@ -249,6 +335,8 @@ document.getElementById("bet-form").addEventListener("submit", async (e) => {
         option_id: selectedBet.optionId,
         bettor_name: name,
         bettor_email: email,
+        stake,
+        odd: selectedBet.odd,
       }),
     });
     const data = await res.json();
