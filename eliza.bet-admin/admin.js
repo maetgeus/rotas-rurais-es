@@ -2,7 +2,6 @@ const API_URL = "https://augtilvwfxjcmawlbmjj.supabase.co/functions/v1/elizabet-
 const PAINEL_JSON_URL = "https://raw.githubusercontent.com/maetgeus/rotas-rurais-es/main/data/dados_painel.json";
 const BOLSISTAS_PADRAO = ["Helder", "Márcia", "Bete", "Gabrielle", "Helena", "Neide"];
 
-let ADMIN_PIN = sessionStorage.getItem("elizabet_admin_pin") || "";
 let ADMIN_DATA = { markets: [], bets: [], email_configured: false, gmail_user: "demandasliea@gmail.com" };
 
 function esc(str) {
@@ -25,23 +24,11 @@ async function apiPost(payload) {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      "x-admin-pin": ADMIN_PIN,
     },
     body: JSON.stringify(payload),
   });
   const data = await res.json();
   if (!res.ok) throw new Error(data.error || `Erro HTTP ${res.status}`);
-  return data;
-}
-
-async function tryLogin(pin) {
-  ADMIN_PIN = pin;
-  const data = await apiPost({ action: "admin_auth" });
-  sessionStorage.setItem("elizabet_admin_pin", pin);
-  document.getElementById("login-gate").style.display = "none";
-  document.getElementById("admin-shell").classList.add("active");
-  document.getElementById("btn-logout").style.display = "inline-flex";
-  await loadAdminData();
   return data;
 }
 
@@ -231,28 +218,8 @@ document.getElementById("create-form").addEventListener("submit", async (e) => {
   }
 });
 
-// Login / Logout / Refresh
-document.getElementById("login-form").addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const pin = document.getElementById("admin-pin").value.trim();
-  const errEl = document.getElementById("login-err");
-  errEl.textContent = "";
-  try {
-    await tryLogin(pin);
-  } catch (err) {
-    errEl.textContent = err.message;
-  }
-});
-
-document.getElementById("btn-logout").addEventListener("click", () => {
-  sessionStorage.removeItem("elizabet_admin_pin");
-  location.reload();
-});
-
+// Refresh & initial load
 document.getElementById("btn-refresh").addEventListener("click", loadAdminData);
-
-if (ADMIN_PIN) {
-  tryLogin(ADMIN_PIN).catch(() => {
-    sessionStorage.removeItem("elizabet_admin_pin");
-  });
-}
+loadAdminData().catch((err) => {
+  document.getElementById("admin-markets-list").textContent = `Erro ao carregar: ${err.message}`;
+});
