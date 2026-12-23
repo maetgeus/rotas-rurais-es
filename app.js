@@ -1219,6 +1219,13 @@ async function buscarDadosFrescos() {
   return null;
 }
 
+function setUpdatedTag(atualizadoBr) {
+  const el = document.getElementById("meta-updated");
+  if (!el) return;
+  const hora = (atualizadoBr || "").split(" ")[1] || atualizadoBr || "";
+  el.innerHTML = `<span class="upd-full">Última alteração em ${atualizadoBr}</span><span class="upd-short">${hora}</span>`;
+}
+
 async function atualizarDadosSilencioso() {
   if (window.location.protocol === "file:") return;
   try {
@@ -1227,7 +1234,7 @@ async function atualizarDadosSilencioso() {
     if (DATA && novo.atualizado_em === DATA.atualizado_em) return;
 
     DATA = novo;
-    document.getElementById("meta-updated").textContent = `Última alteração em ${DATA.atualizado_br}`;
+    setUpdatedTag(DATA.atualizado_br);
 
     renderKPIsGeral();
     renderMapGeral();
@@ -1260,7 +1267,7 @@ async function init() {
       UFS_VIZ = await uResp.json();
     }
 
-    document.getElementById("meta-updated").textContent = `Última alteração em ${DATA.atualizado_br}`;
+    setUpdatedTag(DATA.atualizado_br);
 
     const savedTheme = localStorage.getItem("rotas_theme") || "dark";
     document.documentElement.setAttribute("data-theme", savedTheme);
