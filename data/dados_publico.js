@@ -1,23 +1,23 @@
 window.DADOS_PUBLICO = {
-  "atualizado_em": "2026-12-23T15:32:50-03:00",
-  "atualizado_br": "23/12/2026 15:32",
-  "data_referencia": "2026-12-23",
+  "atualizado_em": "2026-12-30T20:45:26-03:00",
+  "atualizado_br": "30/12/2026 20:45",
+  "data_referencia": "2026-12-30",
   "totais": {
     "municipios_total": 78,
     "municipios_entregues": 38,
     "municipios_prox_entrega": 7,
-    "municipios_andamento": 9,
-    "municipios_nao_iniciado": 24,
+    "municipios_andamento": 10,
+    "municipios_nao_iniciado": 23,
     "geo_total": 123229,
-    "geo_feito": 90039,
-    "geo_pendente": 33190,
-    "pct_geo": 73.1,
-    "geo_hoje": 366,
+    "geo_feito": 91468,
+    "geo_pendente": 31761,
+    "pct_geo": 74.2,
+    "geo_hoje": 247,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
-    "vias_total_km": 6420.3,
+    "vias_total_km": 6485.7,
     "previsao_geral": {
-      "data_prevista": "2027-03-12",
+      "data_prevista": "2027-02-05",
       "status_previsao": "Estimado"
     }
   },
@@ -197,17 +197,17 @@ window.DADOS_PUBLICO = {
       "municipios_total": 12,
       "municipios_entregues": 0,
       "municipios_prox_entrega": 0,
-      "municipios_andamento": 9,
-      "municipios_nao_iniciado": 3,
+      "municipios_andamento": 10,
+      "municipios_nao_iniciado": 2,
       "geo_total": 15520,
-      "geo_feito": 4770,
-      "geo_pendente": 10750,
-      "geo_pendente_real": 10750,
-      "pct_geo": 30.7,
+      "geo_feito": 6199,
+      "geo_pendente": 9321,
+      "geo_pendente_real": 9321,
+      "pct_geo": 39.9,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 4770,
-      "porteiras_pendentes": 10750,
+      "porteiras_em_geo": 6199,
+      "porteiras_pendentes": 9321,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -215,7 +215,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-13",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-18"
+        "data_prevista": "2027-01-15"
       }
     },
     {
@@ -243,7 +243,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-22",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-01"
+        "data_prevista": "2027-01-26"
       }
     },
     {
@@ -271,7 +271,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-09"
+        "data_prevista": "2027-02-02"
       }
     },
     {
@@ -299,7 +299,7 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-12"
+        "data_prevista": "2027-02-05"
       }
     }
   ],
@@ -873,8 +873,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Divino de Sao Lourenco",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 66.4,
-      "geo_pendente": 272,
+      "pct_geo": 83.2,
+      "geo_pendente": 136,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -885,8 +885,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Dores do Rio Preto",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 71.7,
-      "geo_pendente": 233,
+      "pct_geo": 83.3,
+      "geo_pendente": 138,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -897,8 +897,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Ibitirama",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 66.7,
-      "geo_pendente": 413,
+      "pct_geo": 69.3,
+      "geo_pendente": 381,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -909,8 +909,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Guacui",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 49.7,
-      "geo_pendente": 640,
+      "pct_geo": 66.4,
+      "geo_pendente": 428,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -921,8 +921,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Irupi",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 49.2,
-      "geo_pendente": 707,
+      "pct_geo": 66.6,
+      "geo_pendente": 465,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -933,8 +933,8 @@ window.DADOS_PUBLICO = {
       "municipio": "Ibatiba",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 11.6,
-      "geo_pendente": 1521,
+      "pct_geo": 43.9,
+      "geo_pendente": 965,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -944,9 +944,9 @@ window.DADOS_PUBLICO = {
       "key": "IUNA",
       "municipio": "Iuna",
       "regional": "Caparaó",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 2186,
+      "status_painel": "Em Geoprocessamento",
+      "pct_geo": 7.1,
+      "geo_pendente": 2030,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -1121,24 +1121,24 @@ window.DADOS_PUBLICO = {
       "prazo": "2027-01-29"
     },
     {
-      "key": "PRESIDENTE KENNEDY",
-      "municipio": "Presidente Kennedy",
-      "regional": "Litoral Sul",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 1044,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-29"
-    },
-    {
       "key": "ICONHA",
       "municipio": "Iconha",
       "regional": "Litoral Sul",
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
       "geo_pendente": 1209,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-29"
+    },
+    {
+      "key": "PRESIDENTE KENNEDY",
+      "municipio": "Presidente Kennedy",
+      "regional": "Litoral Sul",
+      "status_painel": "Não Iniciado",
+      "pct_geo": 0.0,
+      "geo_pendente": 1044,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
