@@ -1,6 +1,6 @@
 window.DADOS_PAINEL = {
-  "atualizado_em": "2026-12-23T14:50:28-03:00",
-  "atualizado_br": "23/12/2026 14:50",
+  "atualizado_em": "2026-12-23T14:55:26-03:00",
+  "atualizado_br": "23/12/2026 14:55",
   "data_referencia": "2026-12-23",
   "regional_ativa": "Caparaó",
   "api_maps_data": "21/12/2026",
@@ -53,11 +53,11 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-23",
-          "qtd": 810
+          "qtd": 796
         }
       ],
       "excluido_max": 2294,
-      "excluido_min": 810
+      "excluido_min": 796
     },
     "previsao_geral": {
       "data_prevista": "2027-02-05",
