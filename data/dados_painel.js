@@ -1,7 +1,7 @@
 window.DADOS_PAINEL = {
-  "atualizado_em": "2026-12-23T15:32:50-03:00",
-  "atualizado_br": "23/12/2026 15:32",
-  "data_referencia": "2026-12-23",
+  "atualizado_em": "2026-12-26T00:00:25-03:00",
+  "atualizado_br": "26/12/2026 00:00",
+  "data_referencia": "2026-12-26",
   "regional_ativa": "Caparaó",
   "api_maps_data": "21/12/2026",
   "totais": {
@@ -11,20 +11,20 @@ window.DADOS_PAINEL = {
     "municipios_andamento": 9,
     "municipios_nao_iniciado": 24,
     "geo_total": 123229,
-    "geo_feito": 90039,
-    "geo_pendente": 33190,
-    "pct_geo": 73.1,
-    "geo_hoje": 366,
+    "geo_feito": 90304,
+    "geo_pendente": 32925,
+    "pct_geo": 73.3,
+    "geo_hoje": 0,
     "final_total": 69346,
     "final_com_erd": 62025,
     "final_sem_erd": 7321,
     "taxa_nao_enderecados": 10.56,
     "final_revisados": 3495,
     "pct_revisados": 5.04,
-    "vias_total_km": 6420.3,
-    "vias_total_feicoes": 14426,
+    "vias_total_km": 6436.8,
+    "vias_total_feicoes": 14462,
     "ritmo_7d_aparado": {
-      "media_diaria": 1630.2,
+      "media_diaria": 1629.2,
       "dias_considerados": 7,
       "amostra_7d": [
         {
@@ -49,18 +49,18 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-22",
-          "qtd": 1222
+          "qtd": 1217
         },
         {
           "data": "2026-12-23",
-          "qtd": 794
+          "qtd": 636
         }
       ],
       "excluido_max": 2294,
-      "excluido_min": 794
+      "excluido_min": 636
     },
     "previsao_geral": {
-      "data_prevista": "2027-03-12",
+      "data_prevista": "2027-02-04",
       "status_previsao": "Estimado"
     }
   },
@@ -141,33 +141,18 @@ window.DADOS_PAINEL = {
       "mes": "2027-01",
       "label": "01/27",
       "periodo": "10/12 a 09/01",
-      "geo_mes": 13723,
+      "geo_mes": 13987,
       "entregues_mes": 0,
-      "geo_acum": 90040,
+      "geo_acum": 90304,
       "entregues_acum": 62025,
       "data_fechamento": "2027-01-09",
-      "entregues_previsto_mes": 20655,
-      "entregues_previsto_acum": 82680,
-      "entregues_previsto_muns": 15,
-      "geo_previsto_acum": 99328
+      "entregues_previsto_mes": 24251,
+      "entregues_previsto_acum": 86276,
+      "entregues_previsto_muns": 17,
+      "geo_previsto_acum": 99156
     }
   ],
   "ultimos_30_dias_geo": [
-    {
-      "data": "2026-11-24",
-      "qtd": 1142,
-      "fim_de_semana": false
-    },
-    {
-      "data": "2026-11-25",
-      "qtd": 316,
-      "fim_de_semana": false
-    },
-    {
-      "data": "2026-11-26",
-      "qtd": 598,
-      "fim_de_semana": false
-    },
     {
       "data": "2026-11-27",
       "qtd": 480,
@@ -295,13 +280,28 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2026-12-22",
-      "qtd": 1222,
+      "qtd": 1217,
       "fim_de_semana": false
     },
     {
       "data": "2026-12-23",
-      "qtd": 366,
+      "qtd": 636,
       "fim_de_semana": false
+    },
+    {
+      "data": "2026-12-24",
+      "qtd": 0,
+      "fim_de_semana": false
+    },
+    {
+      "data": "2026-12-25",
+      "qtd": 0,
+      "fim_de_semana": false
+    },
+    {
+      "data": "2026-12-26",
+      "qtd": 0,
+      "fim_de_semana": true
     }
   ],
   "regionais": [
@@ -483,14 +483,14 @@ window.DADOS_PAINEL = {
       "municipios_andamento": 9,
       "municipios_nao_iniciado": 3,
       "geo_total": 15520,
-      "geo_feito": 4770,
-      "geo_pendente": 10750,
-      "geo_pendente_real": 10750,
-      "pct_geo": 30.7,
+      "geo_feito": 5035,
+      "geo_pendente": 10485,
+      "geo_pendente_real": 10485,
+      "pct_geo": 32.4,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 4770,
-      "porteiras_pendentes": 10750,
+      "porteiras_em_geo": 5035,
+      "porteiras_pendentes": 10485,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -498,7 +498,7 @@ window.DADOS_PAINEL = {
       "prazo": "2027-01-13",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-18"
+        "data_prevista": "2027-01-13"
       }
     },
     {
@@ -526,7 +526,7 @@ window.DADOS_PAINEL = {
       "prazo": "2027-01-22",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-01"
+        "data_prevista": "2027-01-21"
       }
     },
     {
@@ -554,7 +554,7 @@ window.DADOS_PAINEL = {
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-09"
+        "data_prevista": "2027-02-01"
       }
     },
     {
@@ -582,7 +582,7 @@ window.DADOS_PAINEL = {
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-12"
+        "data_prevista": "2027-02-04"
       }
     }
   ],
@@ -5596,11 +5596,11 @@ window.DADOS_PAINEL = {
       "concluido": false,
       "prazo": "2027-01-13",
       "geo_total": 1391,
-      "geo_feito": 684,
-      "geo_pendente": 707,
-      "geo_pendente_real": 707,
+      "geo_feito": 694,
+      "geo_pendente": 697,
+      "geo_pendente_real": 697,
       "geo_pendente_codigos": [],
-      "pct_geo": 49.2,
+      "pct_geo": 49.9,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -5652,7 +5652,7 @@ window.DADOS_PAINEL = {
           "pendente_real": 0,
           "pendente_codigos": [],
           "pct": 100.0,
-          "hoje": 182
+          "hoje": 0
         },
         "Márcia": {
           "sinal": "🔵",
@@ -5666,15 +5666,15 @@ window.DADOS_PAINEL = {
           "hoje": 0
         },
         "Bete": {
-          "sinal": "🟡",
-          "concluido": false,
+          "sinal": "🔵",
+          "concluido": true,
           "total": 231,
-          "feito": 221,
-          "pendente": 10,
-          "pendente_real": 10,
+          "feito": 231,
+          "pendente": 0,
+          "pendente_real": 0,
           "pendente_codigos": [],
-          "pct": 95.7,
-          "hoje": 85
+          "pct": 100.0,
+          "hoje": 0
         }
       },
       "previsao": {
@@ -5694,11 +5694,11 @@ window.DADOS_PAINEL = {
       "concluido": false,
       "prazo": "2027-01-13",
       "geo_total": 1721,
-      "geo_feito": 200,
-      "geo_pendente": 1521,
-      "geo_pendente_real": 1521,
+      "geo_feito": 455,
+      "geo_pendente": 1266,
+      "geo_pendente_real": 1266,
       "geo_pendente_codigos": [],
-      "pct_geo": 11.6,
+      "pct_geo": 26.4,
       "final_total": 0,
       "final_com_erd": 0,
       "final_sem_erd": 0,
@@ -5711,34 +5711,34 @@ window.DADOS_PAINEL = {
         "Gabrielle": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 1,
-          "feito": 1,
-          "pendente": 0,
-          "pendente_real": 0,
+          "total": 301,
+          "feito": 0,
+          "pendente": 301,
+          "pendente_real": 301,
           "pendente_codigos": [],
-          "pct": 100.0,
-          "hoje": 1
+          "pct": 0.0,
+          "hoje": 0
         },
         "Helena": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 1,
-          "feito": 1,
-          "pendente": 0,
-          "pendente_real": 0,
+          "total": 301,
+          "feito": 0,
+          "pendente": 301,
+          "pendente_real": 301,
           "pendente_codigos": [],
-          "pct": 100.0,
-          "hoje": 1
+          "pct": 0.0,
+          "hoje": 0
         },
         "Neide": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 301,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 301,
+          "pendente_real": 301,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         },
         "Helder": {
@@ -5755,30 +5755,30 @@ window.DADOS_PAINEL = {
         "Márcia": {
           "sinal": "🟡",
           "concluido": false,
-          "total": 1719,
-          "feito": 198,
-          "pendente": 1521,
-          "pendente_real": 1521,
+          "total": 517,
+          "feito": 350,
+          "pendente": 167,
+          "pendente_real": 167,
           "pendente_codigos": [],
-          "pct": 11.5,
-          "hoje": 97
+          "pct": 67.7,
+          "hoje": 0
         },
         "Bete": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
-          "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "total": 301,
+          "feito": 105,
+          "pendente": 196,
+          "pendente_real": 196,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 34.9,
           "hoje": 0
         }
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-12",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-06",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -5809,34 +5809,34 @@ window.DADOS_PAINEL = {
         "Gabrielle": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 437,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 437,
+          "pendente_real": 437,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         },
         "Helena": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 438,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 438,
+          "pendente_real": 438,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         },
         "Neide": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 437,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 437,
+          "pendente_real": 437,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         },
         "Helder": {
@@ -5853,10 +5853,10 @@ window.DADOS_PAINEL = {
         "Márcia": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 2186,
+          "total": 437,
           "feito": 0,
-          "pendente": 2186,
-          "pendente_real": 2186,
+          "pendente": 437,
+          "pendente_real": 437,
           "pendente_codigos": [],
           "pct": 0.0,
           "hoje": 0
@@ -5864,19 +5864,19 @@ window.DADOS_PAINEL = {
         "Bete": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 437,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 437,
+          "pendente_real": 437,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         }
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-26",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-08",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -5907,34 +5907,34 @@ window.DADOS_PAINEL = {
         "Gabrielle": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 438,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 438,
+          "pendente_real": 438,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         },
         "Helena": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 439,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 439,
+          "pendente_real": 439,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         },
         "Neide": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 438,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 438,
+          "pendente_real": 438,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         },
         "Helder": {
@@ -5951,10 +5951,10 @@ window.DADOS_PAINEL = {
         "Márcia": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 2191,
+          "total": 438,
           "feito": 0,
-          "pendente": 2191,
-          "pendente_real": 2191,
+          "pendente": 438,
+          "pendente_real": 438,
           "pendente_codigos": [],
           "pct": 0.0,
           "hoje": 0
@@ -5962,19 +5962,19 @@ window.DADOS_PAINEL = {
         "Bete": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 438,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 438,
+          "pendente_real": 438,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         }
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-05",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-11",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -6005,34 +6005,34 @@ window.DADOS_PAINEL = {
         "Gabrielle": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 465,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 465,
+          "pendente_real": 465,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         },
         "Helena": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 468,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 468,
+          "pendente_real": 468,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         },
         "Neide": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 465,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 465,
+          "pendente_real": 465,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         },
         "Helder": {
@@ -6049,10 +6049,10 @@ window.DADOS_PAINEL = {
         "Márcia": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 2328,
+          "total": 465,
           "feito": 0,
-          "pendente": 2328,
-          "pendente_real": 2328,
+          "pendente": 465,
+          "pendente_real": 465,
           "pendente_codigos": [],
           "pct": 0.0,
           "hoje": 0
@@ -6060,19 +6060,19 @@ window.DADOS_PAINEL = {
         "Bete": {
           "sinal": "🔴",
           "concluido": false,
-          "total": 0,
+          "total": 465,
           "feito": 0,
-          "pendente": 0,
-          "pendente_real": 0,
+          "pendente": 465,
+          "pendente_real": 465,
           "pendente_codigos": [],
-          "pct": null,
+          "pct": 0.0,
           "hoje": 0
         }
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-18",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-13",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -6169,8 +6169,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-19",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-14",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -6267,8 +6267,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-19",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-14",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -6365,8 +6365,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-22",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-15",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -6463,8 +6463,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-23",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-15",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -6561,8 +6561,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-24",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-19",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -6659,8 +6659,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-26",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-20",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -6757,8 +6757,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-01",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-21",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -6855,8 +6855,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-02",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-22",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -6953,8 +6953,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-02",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-22",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -7051,8 +7051,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-02",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-22",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -7149,8 +7149,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-03",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-26",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -7247,7 +7247,7 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-04",
+        "data_prevista": "2027-01-27",
         "bolsista_gargalo": "Márcia"
       }
     },
@@ -7345,8 +7345,8 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-04",
-        "bolsista_gargalo": "Márcia"
+        "data_prevista": "2027-01-27",
+        "bolsista_gargalo": "Helena"
       }
     },
     {
@@ -7443,7 +7443,7 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-05",
+        "data_prevista": "2027-01-28",
         "bolsista_gargalo": "Márcia"
       }
     },
@@ -7541,7 +7541,7 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-09",
+        "data_prevista": "2027-02-01",
         "bolsista_gargalo": "Márcia"
       }
     },
@@ -7737,7 +7737,7 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-10",
+        "data_prevista": "2027-02-02",
         "bolsista_gargalo": "Márcia"
       }
     },
@@ -7835,7 +7835,7 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-10",
+        "data_prevista": "2027-02-02",
         "bolsista_gargalo": "Márcia"
       }
     },
@@ -7933,7 +7933,7 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-10",
+        "data_prevista": "2027-02-02",
         "bolsista_gargalo": "Márcia"
       }
     },
@@ -8031,7 +8031,7 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-11",
+        "data_prevista": "2027-02-03",
         "bolsista_gargalo": "Márcia"
       }
     },
@@ -8129,7 +8129,7 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-11",
+        "data_prevista": "2027-02-03",
         "bolsista_gargalo": "Márcia"
       }
     },
@@ -8227,7 +8227,7 @@ window.DADOS_PAINEL = {
       },
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-03-12",
+        "data_prevista": "2027-02-04",
         "bolsista_gargalo": "Márcia"
       }
     }
@@ -8235,7 +8235,7 @@ window.DADOS_PAINEL = {
   "bolsistas": [
     {
       "nome": "Gabrielle",
-      "feito_hoje": 1,
+      "feito_hoje": 0,
       "ritmo_7d_aparado": 343.8,
       "tendencia": {
         "direcao": "descendente",
@@ -8244,21 +8244,6 @@ window.DADOS_PAINEL = {
         "media_anterior": 427.0
       },
       "ultimos_7_dias": [
-        {
-          "data": "2026-12-17",
-          "qtd": 34,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-18",
-          "qtd": 407,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-19",
-          "qtd": 0,
-          "fim_de_semana": true
-        },
         {
           "data": "2026-12-20",
           "qtd": 0,
@@ -8276,26 +8261,26 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-23",
-          "qtd": 1,
+          "qtd": 0,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
         }
       ],
       "ultimos_30_dias": [
-        {
-          "data": "2026-11-24",
-          "qtd": 369,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-11-25",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-11-26",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
         {
           "data": "2026-11-27",
           "qtd": 0,
@@ -8428,17 +8413,32 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-23",
-          "qtd": 1,
+          "qtd": 0,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
         }
       ],
       "regional_atual": "Caparaó",
       "prazo_regional": "2027-01-13",
       "dias_uteis_ate_prazo": 9,
-      "regional_total": 1182,
-      "regional_feito": 738,
-      "regional_pendente": 444,
-      "meta_diaria_prazo": 50,
+      "regional_total": 2822,
+      "regional_feito": 737,
+      "regional_pendente": 2085,
+      "meta_diaria_prazo": 232,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -9443,41 +9443,21 @@ window.DADOS_PAINEL = {
         {
           "regional": "Caparaó",
           "concluida": false,
-          "total": 1182,
-          "feito": 738,
-          "pendente": 444,
-          "pendente_real": 444,
-          "pct": 62.4,
+          "total": 2822,
+          "feito": 737,
+          "pendente": 2085,
+          "pendente_real": 2085,
+          "pct": 26.1,
           "prazo": "2027-01-13",
           "dias_uteis_ate_prazo": 9,
-          "meta_diaria": 50,
+          "meta_diaria": 232,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-23",
-            "data_prevista": "2026-12-29",
-            "dias_uteis": 2
+            "data_inicio": "2026-12-26",
+            "data_prevista": "2027-01-11",
+            "dias_uteis": 7
           },
           "municipios": [
-            {
-              "key": "ALEGRE",
-              "municipio": "Alegre",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
             {
               "key": "BOM JESUS DO NORTE",
               "municipio": "Bom Jesus do Norte",
@@ -9539,26 +9519,6 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "IBATIBA",
-              "municipio": "Ibatiba",
-              "regional": "Caparaó",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 1,
-              "feito": 1,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": 100.0,
-              "hoje": 1,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
               "key": "IBITIRAMA",
               "municipio": "Ibitirama",
               "regional": "Caparaó",
@@ -9579,26 +9539,6 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "IUNA",
-              "municipio": "Iuna",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
               "key": "JERONIMO MONTEIRO",
               "municipio": "Jeronimo Monteiro",
               "regional": "Caparaó",
@@ -9610,26 +9550,6 @@ window.DADOS_PAINEL = {
               "pendente_real": 0,
               "pendente_codigos": [],
               "pct": 100.0,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
-              "key": "MUNIZ FREIRE",
-              "municipio": "Muniz Freire",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
               "hoje": 0,
               "prazo": "2027-01-13",
               "previsao": {
@@ -9674,7 +9594,7 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-13",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
+                "data_inicio": "2026-12-26",
                 "data_prevista": "2026-12-28",
                 "dias_uteis": 1
               }
@@ -9699,6 +9619,90 @@ window.DADOS_PAINEL = {
                 "data_prevista": "2026-12-29",
                 "dias_uteis": 1
               }
+            },
+            {
+              "key": "IBATIBA",
+              "municipio": "Ibatiba",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 301,
+              "feito": 0,
+              "pendente": 301,
+              "pendente_real": 301,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2026-12-29",
+                "data_prevista": "2027-01-05",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "IUNA",
+              "municipio": "Iuna",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 437,
+              "feito": 0,
+              "pendente": 437,
+              "pendente_real": 437,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-05",
+                "data_prevista": "2027-01-06",
+                "dias_uteis": 2
+              }
+            },
+            {
+              "key": "MUNIZ FREIRE",
+              "municipio": "Muniz Freire",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 438,
+              "feito": 0,
+              "pendente": 438,
+              "pendente_real": 438,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-06",
+                "data_prevista": "2027-01-07",
+                "dias_uteis": 2
+              }
+            },
+            {
+              "key": "ALEGRE",
+              "municipio": "Alegre",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 465,
+              "feito": 0,
+              "pendente": 465,
+              "pendente_real": 465,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-07",
+                "data_prevista": "2027-01-11",
+                "dias_uteis": 2
+              }
             }
           ]
         },
@@ -9715,8 +9719,8 @@ window.DADOS_PAINEL = {
           "meta_diaria": 110,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-29",
-            "data_prevista": "2027-01-12",
+            "data_inicio": "2027-01-11",
+            "data_prevista": "2027-01-19",
             "dias_uteis": 6
           },
           "municipios": [
@@ -9736,8 +9740,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-29",
-                "data_prevista": "2027-01-05",
+                "data_inicio": "2027-01-11",
+                "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
             },
@@ -9757,8 +9761,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-05",
-                "data_prevista": "2027-01-05",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
             },
@@ -9778,8 +9782,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-05",
-                "data_prevista": "2027-01-06",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-13",
                 "dias_uteis": 1
               }
             },
@@ -9799,8 +9803,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-06",
-                "data_prevista": "2027-01-06",
+                "data_inicio": "2027-01-13",
+                "data_prevista": "2027-01-13",
                 "dias_uteis": 1
               }
             },
@@ -9820,8 +9824,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-06",
-                "data_prevista": "2027-01-07",
+                "data_inicio": "2027-01-13",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 2
               }
             },
@@ -9841,8 +9845,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-07",
-                "data_prevista": "2027-01-08",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 2
               }
             },
@@ -9862,8 +9866,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-08",
-                "data_prevista": "2027-01-12",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 2
               }
             }
@@ -9882,8 +9886,8 @@ window.DADOS_PAINEL = {
           "meta_diaria": 68,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-12",
-            "data_prevista": "2027-01-18",
+            "data_inicio": "2027-01-19",
+            "data_prevista": "2027-01-26",
             "dias_uteis": 4
           },
           "municipios": [
@@ -9903,8 +9907,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-13",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -9924,8 +9928,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-13",
-                "data_prevista": "2027-01-13",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -9945,8 +9949,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-13",
-                "data_prevista": "2027-01-13",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -9966,8 +9970,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-13",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 1
               }
             },
@@ -9987,8 +9991,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 1
               }
             },
@@ -10008,8 +10012,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-15",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -10029,8 +10033,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-15",
-                "data_prevista": "2027-01-15",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -10050,8 +10054,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-15",
-                "data_prevista": "2027-01-18",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-26",
                 "dias_uteis": 2
               }
             }
@@ -10070,8 +10074,8 @@ window.DADOS_PAINEL = {
           "meta_diaria": 25,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-18",
-            "data_prevista": "2027-01-20",
+            "data_inicio": "2027-01-26",
+            "data_prevista": "2027-01-28",
             "dias_uteis": 2
           },
           "municipios": [
@@ -10111,8 +10115,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-19",
+                "data_inicio": "2027-01-26",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -10132,8 +10136,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-19",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -10153,8 +10157,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-19",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -10174,8 +10178,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-19",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -10195,8 +10199,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-28",
                 "dias_uteis": 1
               }
             },
@@ -10216,8 +10220,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-28",
+                "data_prevista": "2027-01-28",
                 "dias_uteis": 1
               }
             }
@@ -10227,7 +10231,7 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Helena",
-      "feito_hoje": 1,
+      "feito_hoje": 0,
       "ritmo_7d_aparado": 310.8,
       "tendencia": {
         "direcao": "ascendente",
@@ -10236,21 +10240,6 @@ window.DADOS_PAINEL = {
         "media_anterior": 310.0
       },
       "ultimos_7_dias": [
-        {
-          "data": "2026-12-17",
-          "qtd": 1332,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-18",
-          "qtd": 35,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-19",
-          "qtd": 0,
-          "fim_de_semana": true
-        },
         {
           "data": "2026-12-20",
           "qtd": 227,
@@ -10268,26 +10257,26 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-23",
-          "qtd": 1,
-          "fim_de_semana": false
-        }
-      ],
-      "ultimos_30_dias": [
-        {
-          "data": "2026-11-24",
-          "qtd": 600,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-11-25",
           "qtd": 0,
           "fim_de_semana": false
         },
         {
-          "data": "2026-11-26",
-          "qtd": 393,
+          "data": "2026-12-24",
+          "qtd": 0,
           "fim_de_semana": false
         },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
+        }
+      ],
+      "ultimos_30_dias": [
         {
           "data": "2026-11-27",
           "qtd": 480,
@@ -10420,17 +10409,32 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-23",
-          "qtd": 1,
+          "qtd": 0,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
         }
       ],
       "regional_atual": "Caparaó",
       "prazo_regional": "2027-01-13",
       "dias_uteis_ate_prazo": 10,
-      "regional_total": 1182,
-      "regional_feito": 1,
-      "regional_pendente": 1181,
-      "meta_diaria_prazo": 119,
+      "regional_total": 2827,
+      "regional_feito": 0,
+      "regional_pendente": 2827,
+      "meta_diaria_prazo": 283,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -11435,101 +11439,21 @@ window.DADOS_PAINEL = {
         {
           "regional": "Caparaó",
           "concluida": false,
-          "total": 1182,
-          "feito": 1,
-          "pendente": 1181,
-          "pendente_real": 1181,
-          "pct": 0.1,
+          "total": 2827,
+          "feito": 0,
+          "pendente": 2827,
+          "pendente_real": 2827,
+          "pct": 0.0,
           "prazo": "2027-01-13",
           "dias_uteis_ate_prazo": 10,
-          "meta_diaria": 119,
+          "meta_diaria": 283,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-23",
-            "data_prevista": "2027-01-05",
-            "dias_uteis": 4
+            "data_inicio": "2026-12-26",
+            "data_prevista": "2027-01-13",
+            "dias_uteis": 10
           },
           "municipios": [
-            {
-              "key": "ALEGRE",
-              "municipio": "Alegre",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
-              "key": "IBATIBA",
-              "municipio": "Ibatiba",
-              "regional": "Caparaó",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 1,
-              "feito": 1,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": 100.0,
-              "hoje": 1,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
-              "key": "IUNA",
-              "municipio": "Iuna",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
-              "key": "MUNIZ FREIRE",
-              "municipio": "Muniz Freire",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
             {
               "key": "BOM JESUS DO NORTE",
               "municipio": "Bom Jesus do Norte",
@@ -11546,7 +11470,7 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-13",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
+                "data_inicio": "2026-12-26",
                 "data_prevista": "2026-12-28",
                 "dias_uteis": 1
               }
@@ -11697,6 +11621,90 @@ window.DADOS_PAINEL = {
                 "data_prevista": "2027-01-05",
                 "dias_uteis": 1
               }
+            },
+            {
+              "key": "IBATIBA",
+              "municipio": "Ibatiba",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 301,
+              "feito": 0,
+              "pendente": 301,
+              "pendente_real": 301,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-05",
+                "data_prevista": "2027-01-06",
+                "dias_uteis": 1
+              }
+            },
+            {
+              "key": "IUNA",
+              "municipio": "Iuna",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 438,
+              "feito": 0,
+              "pendente": 438,
+              "pendente_real": 438,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-06",
+                "data_prevista": "2027-01-08",
+                "dias_uteis": 2
+              }
+            },
+            {
+              "key": "MUNIZ FREIRE",
+              "municipio": "Muniz Freire",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 439,
+              "feito": 0,
+              "pendente": 439,
+              "pendente_real": 439,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-08",
+                "data_prevista": "2027-01-11",
+                "dias_uteis": 2
+              }
+            },
+            {
+              "key": "ALEGRE",
+              "municipio": "Alegre",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 468,
+              "feito": 0,
+              "pendente": 468,
+              "pendente_real": 468,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-11",
+                "data_prevista": "2027-01-13",
+                "dias_uteis": 2
+              }
             }
           ]
         },
@@ -11713,8 +11721,8 @@ window.DADOS_PAINEL = {
           "meta_diaria": 104,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-05",
-            "data_prevista": "2027-01-13",
+            "data_inicio": "2027-01-13",
+            "data_prevista": "2027-01-21",
             "dias_uteis": 6
           },
           "municipios": [
@@ -11734,8 +11742,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-05",
-                "data_prevista": "2027-01-06",
+                "data_inicio": "2027-01-13",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 1
               }
             },
@@ -11755,8 +11763,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-06",
-                "data_prevista": "2027-01-06",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 1
               }
             },
@@ -11776,8 +11784,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-06",
-                "data_prevista": "2027-01-07",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 1
               }
             },
@@ -11797,8 +11805,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-07",
-                "data_prevista": "2027-01-07",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 1
               }
             },
@@ -11818,8 +11826,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-07",
-                "data_prevista": "2027-01-11",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 2
               }
             },
@@ -11839,8 +11847,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-11",
-                "data_prevista": "2027-01-12",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 2
               }
             },
@@ -11860,8 +11868,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-13",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 2
               }
             }
@@ -11880,8 +11888,8 @@ window.DADOS_PAINEL = {
           "meta_diaria": 65,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-13",
-            "data_prevista": "2027-01-20",
+            "data_inicio": "2027-01-21",
+            "data_prevista": "2027-01-29",
             "dias_uteis": 5
           },
           "municipios": [
@@ -11901,8 +11909,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-13",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -11922,8 +11930,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -11943,8 +11951,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -11964,8 +11972,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-15",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-26",
                 "dias_uteis": 1
               }
             },
@@ -11985,8 +11993,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-15",
-                "data_prevista": "2027-01-15",
+                "data_inicio": "2027-01-26",
+                "data_prevista": "2027-01-26",
                 "dias_uteis": 1
               }
             },
@@ -12006,8 +12014,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-15",
-                "data_prevista": "2027-01-18",
+                "data_inicio": "2027-01-26",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -12027,8 +12035,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-18",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -12048,8 +12056,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-29",
                 "dias_uteis": 2
               }
             }
@@ -12068,8 +12076,8 @@ window.DADOS_PAINEL = {
           "meta_diaria": 24,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-20",
-            "data_prevista": "2027-01-26",
+            "data_inicio": "2027-01-29",
+            "data_prevista": "2027-02-03",
             "dias_uteis": 3
           },
           "municipios": [
@@ -12109,8 +12117,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-01-29",
+                "data_prevista": "2027-02-01",
                 "dias_uteis": 1
               }
             },
@@ -12130,8 +12138,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-02-01",
+                "data_prevista": "2027-02-01",
                 "dias_uteis": 1
               }
             },
@@ -12151,8 +12159,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-02-01",
+                "data_prevista": "2027-02-01",
                 "dias_uteis": 1
               }
             },
@@ -12172,8 +12180,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-02-01",
+                "data_prevista": "2027-02-01",
                 "dias_uteis": 1
               }
             },
@@ -12193,8 +12201,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-22",
+                "data_inicio": "2027-02-01",
+                "data_prevista": "2027-02-02",
                 "dias_uteis": 1
               }
             },
@@ -12214,8 +12222,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-22",
-                "data_prevista": "2027-01-26",
+                "data_inicio": "2027-02-02",
+                "data_prevista": "2027-02-03",
                 "dias_uteis": 1
               }
             }
@@ -12235,21 +12243,6 @@ window.DADOS_PAINEL = {
       },
       "ultimos_7_dias": [
         {
-          "data": "2026-12-17",
-          "qtd": 210,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-18",
-          "qtd": 147,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-19",
-          "qtd": 0,
-          "fim_de_semana": true
-        },
-        {
           "data": "2026-12-20",
           "qtd": 0,
           "fim_de_semana": true
@@ -12268,24 +12261,24 @@ window.DADOS_PAINEL = {
           "data": "2026-12-23",
           "qtd": 0,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
         }
       ],
       "ultimos_30_dias": [
-        {
-          "data": "2026-11-24",
-          "qtd": 173,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-11-25",
-          "qtd": 316,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-11-26",
-          "qtd": 205,
-          "fim_de_semana": false
-        },
         {
           "data": "2026-11-27",
           "qtd": 0,
@@ -12420,15 +12413,30 @@ window.DADOS_PAINEL = {
           "data": "2026-12-23",
           "qtd": 0,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
         }
       ],
       "regional_atual": "Caparaó",
       "prazo_regional": "2027-01-13",
       "dias_uteis_ate_prazo": 10,
-      "regional_total": 1193,
+      "regional_total": 2834,
       "regional_feito": 304,
-      "regional_pendente": 889,
-      "meta_diaria_prazo": 89,
+      "regional_pendente": 2530,
+      "meta_diaria_prazo": 253,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -13433,41 +13441,21 @@ window.DADOS_PAINEL = {
         {
           "regional": "Caparaó",
           "concluida": false,
-          "total": 1193,
+          "total": 2834,
           "feito": 304,
-          "pendente": 889,
-          "pendente_real": 889,
-          "pct": 25.5,
+          "pendente": 2530,
+          "pendente_real": 2530,
+          "pct": 10.7,
           "prazo": "2027-01-13",
           "dias_uteis_ate_prazo": 10,
-          "meta_diaria": 89,
+          "meta_diaria": 253,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-23",
-            "data_prevista": "2027-01-05",
-            "dias_uteis": 4
+            "data_inicio": "2026-12-26",
+            "data_prevista": "2027-01-12",
+            "dias_uteis": 9
           },
           "municipios": [
-            {
-              "key": "ALEGRE",
-              "municipio": "Alegre",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
             {
               "key": "BOM JESUS DO NORTE",
               "municipio": "Bom Jesus do Norte",
@@ -13489,46 +13477,6 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "IBATIBA",
-              "municipio": "Ibatiba",
-              "regional": "Caparaó",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
-              "key": "IUNA",
-              "municipio": "Iuna",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
               "key": "JERONIMO MONTEIRO",
               "municipio": "Jeronimo Monteiro",
               "regional": "Caparaó",
@@ -13540,26 +13488,6 @@ window.DADOS_PAINEL = {
               "pendente_real": 0,
               "pendente_codigos": [],
               "pct": 100.0,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
-              "key": "MUNIZ FREIRE",
-              "municipio": "Muniz Freire",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
               "hoje": 0,
               "prazo": "2027-01-13",
               "previsao": {
@@ -13604,7 +13532,7 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-13",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
+                "data_inicio": "2026-12-26",
                 "data_prevista": "2026-12-28",
                 "dias_uteis": 1
               }
@@ -13692,6 +13620,90 @@ window.DADOS_PAINEL = {
                 "data_prevista": "2027-01-05",
                 "dias_uteis": 1
               }
+            },
+            {
+              "key": "IBATIBA",
+              "municipio": "Ibatiba",
+              "regional": "Caparaó",
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": false,
+              "total": 301,
+              "feito": 0,
+              "pendente": 301,
+              "pendente_real": 301,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-05",
+                "data_prevista": "2027-01-06",
+                "dias_uteis": 2
+              }
+            },
+            {
+              "key": "IUNA",
+              "municipio": "Iuna",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 437,
+              "feito": 0,
+              "pendente": 437,
+              "pendente_real": 437,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-06",
+                "data_prevista": "2027-01-07",
+                "dias_uteis": 2
+              }
+            },
+            {
+              "key": "MUNIZ FREIRE",
+              "municipio": "Muniz Freire",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 438,
+              "feito": 0,
+              "pendente": 438,
+              "pendente_real": 438,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-07",
+                "data_prevista": "2027-01-11",
+                "dias_uteis": 2
+              }
+            },
+            {
+              "key": "ALEGRE",
+              "municipio": "Alegre",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 465,
+              "feito": 0,
+              "pendente": 465,
+              "pendente_real": 465,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-11",
+                "data_prevista": "2027-01-12",
+                "dias_uteis": 2
+              }
             }
           ]
         },
@@ -13708,8 +13720,8 @@ window.DADOS_PAINEL = {
           "meta_diaria": 104,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-05",
-            "data_prevista": "2027-01-14",
+            "data_inicio": "2027-01-12",
+            "data_prevista": "2027-01-21",
             "dias_uteis": 7
           },
           "municipios": [
@@ -13729,8 +13741,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-05",
-                "data_prevista": "2027-01-06",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-13",
                 "dias_uteis": 1
               }
             },
@@ -13750,8 +13762,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-06",
-                "data_prevista": "2027-01-06",
+                "data_inicio": "2027-01-13",
+                "data_prevista": "2027-01-13",
                 "dias_uteis": 1
               }
             },
@@ -13771,8 +13783,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-06",
-                "data_prevista": "2027-01-07",
+                "data_inicio": "2027-01-13",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 1
               }
             },
@@ -13792,8 +13804,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-07",
-                "data_prevista": "2027-01-08",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 1
               }
             },
@@ -13813,8 +13825,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-08",
-                "data_prevista": "2027-01-11",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-18",
                 "dias_uteis": 2
               }
             },
@@ -13834,8 +13846,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-11",
-                "data_prevista": "2027-01-12",
+                "data_inicio": "2027-01-18",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 2
               }
             },
@@ -13855,8 +13867,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 2
               }
             }
@@ -13875,8 +13887,8 @@ window.DADOS_PAINEL = {
           "meta_diaria": 62,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-14",
-            "data_prevista": "2027-01-21",
+            "data_inicio": "2027-01-21",
+            "data_prevista": "2027-01-28",
             "dias_uteis": 5
           },
           "municipios": [
@@ -13896,8 +13908,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-15",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -13917,8 +13929,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-15",
-                "data_prevista": "2027-01-15",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -13938,8 +13950,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-15",
-                "data_prevista": "2027-01-15",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -13959,8 +13971,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-15",
-                "data_prevista": "2027-01-18",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-25",
                 "dias_uteis": 1
               }
             },
@@ -13980,8 +13992,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-18",
+                "data_inicio": "2027-01-25",
+                "data_prevista": "2027-01-25",
                 "dias_uteis": 1
               }
             },
@@ -14001,8 +14013,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-19",
+                "data_inicio": "2027-01-25",
+                "data_prevista": "2027-01-26",
                 "dias_uteis": 1
               }
             },
@@ -14022,8 +14034,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-26",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -14043,8 +14055,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-28",
                 "dias_uteis": 2
               }
             }
@@ -14063,8 +14075,8 @@ window.DADOS_PAINEL = {
           "meta_diaria": 23,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-21",
-            "data_prevista": "2027-01-26",
+            "data_inicio": "2027-01-28",
+            "data_prevista": "2027-02-02",
             "dias_uteis": 3
           },
           "municipios": [
@@ -14104,8 +14116,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-22",
+                "data_inicio": "2027-01-28",
+                "data_prevista": "2027-01-29",
                 "dias_uteis": 1
               }
             },
@@ -14125,8 +14137,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-22",
-                "data_prevista": "2027-01-22",
+                "data_inicio": "2027-01-29",
+                "data_prevista": "2027-01-29",
                 "dias_uteis": 1
               }
             },
@@ -14146,8 +14158,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-22",
-                "data_prevista": "2027-01-22",
+                "data_inicio": "2027-01-29",
+                "data_prevista": "2027-01-29",
                 "dias_uteis": 1
               }
             },
@@ -14167,8 +14179,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-22",
-                "data_prevista": "2027-01-25",
+                "data_inicio": "2027-01-29",
+                "data_prevista": "2027-02-01",
                 "dias_uteis": 1
               }
             },
@@ -14188,8 +14200,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-25",
-                "data_prevista": "2027-01-25",
+                "data_inicio": "2027-02-01",
+                "data_prevista": "2027-02-01",
                 "dias_uteis": 1
               }
             },
@@ -14209,8 +14221,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-25",
-                "data_prevista": "2027-01-26",
+                "data_inicio": "2027-02-01",
+                "data_prevista": "2027-02-02",
                 "dias_uteis": 1
               }
             }
@@ -14220,30 +14232,15 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Helder",
-      "feito_hoje": 182,
-      "ritmo_7d_aparado": 292.2,
+      "feito_hoje": 0,
+      "ritmo_7d_aparado": 292.0,
       "tendencia": {
-        "direcao": "ascendente",
-        "variacao_pct": 5.6,
-        "media_recente": 283.3,
-        "media_anterior": 268.2
+        "direcao": "descendente",
+        "variacao_pct": -13.2,
+        "media_recente": 259.7,
+        "media_anterior": 299.0
       },
       "ultimos_7_dias": [
-        {
-          "data": "2026-12-17",
-          "qtd": 306,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-18",
-          "qtd": 253,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-19",
-          "qtd": 0,
-          "fim_de_semana": true
-        },
         {
           "data": "2026-12-20",
           "qtd": 0,
@@ -14263,24 +14260,24 @@ window.DADOS_PAINEL = {
           "data": "2026-12-23",
           "qtd": 182,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
         }
       ],
       "ultimos_30_dias": [
-        {
-          "data": "2026-11-24",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-11-25",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-11-26",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
         {
           "data": "2026-11-27",
           "qtd": 0,
@@ -14415,15 +14412,30 @@ window.DADOS_PAINEL = {
           "data": "2026-12-23",
           "qtd": 182,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
         }
       ],
       "regional_atual": "Central Sul",
       "prazo_regional": "2027-01-22",
-      "dias_uteis_ate_prazo": 10,
+      "dias_uteis_ate_prazo": 9,
       "regional_total": 1755,
       "regional_feito": 0,
       "regional_pendente": 1755,
-      "meta_diaria_prazo": 176,
+      "meta_diaria_prazo": 195,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -15434,7 +15446,7 @@ window.DADOS_PAINEL = {
           "pendente_real": 0,
           "pct": 100.0,
           "prazo": "2027-01-13",
-          "dias_uteis_ate_prazo": 3,
+          "dias_uteis_ate_prazo": 2,
           "meta_diaria": 0,
           "previsao": {
             "status_previsao": "Concluído",
@@ -15595,7 +15607,7 @@ window.DADOS_PAINEL = {
               "pendente_real": 0,
               "pendente_codigos": [],
               "pct": 100.0,
-              "hoje": 182,
+              "hoje": 0,
               "prazo": "2027-01-13",
               "previsao": {
                 "status_previsao": "Concluído",
@@ -15694,13 +15706,13 @@ window.DADOS_PAINEL = {
           "pendente_real": 1755,
           "pct": 0.0,
           "prazo": "2027-01-22",
-          "dias_uteis_ate_prazo": 10,
-          "meta_diaria": 176,
+          "dias_uteis_ate_prazo": 9,
+          "meta_diaria": 195,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-23",
-            "data_prevista": "2027-01-19",
-            "dias_uteis": 6
+            "data_inicio": "2026-12-26",
+            "data_prevista": "2027-01-20",
+            "dias_uteis": 7
           },
           "municipios": [
             {
@@ -15719,8 +15731,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
-                "data_prevista": "2026-12-23",
+                "data_inicio": "2026-12-26",
+                "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
             },
@@ -15740,7 +15752,7 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
+                "data_inicio": "2027-01-12",
                 "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
@@ -15762,7 +15774,7 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-12",
+                "data_prevista": "2027-01-13",
                 "dias_uteis": 1
               }
             },
@@ -15782,8 +15794,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-13",
+                "data_inicio": "2027-01-13",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 1
               }
             },
@@ -15803,8 +15815,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-13",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 2
               }
             },
@@ -15824,7 +15836,7 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
+                "data_inicio": "2027-01-15",
                 "data_prevista": "2027-01-18",
                 "dias_uteis": 2
               }
@@ -15846,7 +15858,7 @@ window.DADOS_PAINEL = {
               "previsao": {
                 "status_previsao": "Estimado",
                 "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-19",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 2
               }
             }
@@ -15861,12 +15873,12 @@ window.DADOS_PAINEL = {
           "pendente_real": 1355,
           "pct": 0.0,
           "prazo": "2027-01-29",
-          "dias_uteis_ate_prazo": 14,
-          "meta_diaria": 97,
+          "dias_uteis_ate_prazo": 13,
+          "meta_diaria": 105,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-19",
-            "data_prevista": "2027-01-27",
+            "data_inicio": "2027-01-20",
+            "data_prevista": "2027-01-28",
             "dias_uteis": 5
           },
           "municipios": [
@@ -15886,8 +15898,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 1
               }
             },
@@ -15907,8 +15919,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 1
               }
             },
@@ -15928,8 +15940,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 1
               }
             },
@@ -15949,8 +15961,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -15970,8 +15982,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -15991,8 +16003,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-21",
-                "data_prevista": "2027-01-22",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-26",
                 "dias_uteis": 1
               }
             },
@@ -16012,8 +16024,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-22",
-                "data_prevista": "2027-01-26",
+                "data_inicio": "2027-01-26",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -16033,8 +16045,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-26",
-                "data_prevista": "2027-01-27",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-28",
                 "dias_uteis": 2
               }
             }
@@ -16049,12 +16061,12 @@ window.DADOS_PAINEL = {
           "pendente_real": 618,
           "pct": 0.0,
           "prazo": "2027-02-05",
-          "dias_uteis_ate_prazo": 19,
-          "meta_diaria": 33,
+          "dias_uteis_ate_prazo": 18,
+          "meta_diaria": 35,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-27",
-            "data_prevista": "2027-02-01",
+            "data_inicio": "2027-01-28",
+            "data_prevista": "2027-02-02",
             "dias_uteis": 3
           },
           "municipios": [
@@ -16094,8 +16106,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-27",
-                "data_prevista": "2027-01-28",
+                "data_inicio": "2027-01-28",
+                "data_prevista": "2027-01-29",
                 "dias_uteis": 1
               }
             },
@@ -16115,8 +16127,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-28",
-                "data_prevista": "2027-01-28",
+                "data_inicio": "2027-01-29",
+                "data_prevista": "2027-01-29",
                 "dias_uteis": 1
               }
             },
@@ -16136,8 +16148,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-28",
-                "data_prevista": "2027-01-28",
+                "data_inicio": "2027-01-29",
+                "data_prevista": "2027-01-29",
                 "dias_uteis": 1
               }
             },
@@ -16157,8 +16169,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-28",
-                "data_prevista": "2027-01-29",
+                "data_inicio": "2027-01-29",
+                "data_prevista": "2027-02-01",
                 "dias_uteis": 1
               }
             },
@@ -16178,8 +16190,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-29",
-                "data_prevista": "2027-01-29",
+                "data_inicio": "2027-02-01",
+                "data_prevista": "2027-02-01",
                 "dias_uteis": 1
               }
             },
@@ -16199,8 +16211,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-29",
-                "data_prevista": "2027-02-01",
+                "data_inicio": "2027-02-01",
+                "data_prevista": "2027-02-02",
                 "dias_uteis": 1
               }
             }
@@ -16210,30 +16222,15 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Márcia",
-      "feito_hoje": 97,
-      "ritmo_7d_aparado": 253.4,
+      "feito_hoje": 0,
+      "ritmo_7d_aparado": 266.6,
       "tendencia": {
-        "direcao": "descendente",
-        "variacao_pct": -5.8,
-        "media_recente": 296.0,
-        "media_anterior": 314.2
+        "direcao": "ascendente",
+        "variacao_pct": 22.5,
+        "media_recente": 316.3,
+        "media_anterior": 258.2
       },
       "ultimos_7_dias": [
-        {
-          "data": "2026-12-17",
-          "qtd": 183,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-18",
-          "qtd": 188,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-19",
-          "qtd": 0,
-          "fim_de_semana": true
-        },
         {
           "data": "2026-12-20",
           "qtd": 0,
@@ -16246,31 +16243,31 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-22",
-          "qtd": 332,
+          "qtd": 327,
           "fim_de_semana": false
         },
         {
           "data": "2026-12-23",
-          "qtd": 97,
+          "qtd": 254,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
         }
       ],
       "ultimos_30_dias": [
-        {
-          "data": "2026-11-24",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-11-25",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-11-26",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
         {
           "data": "2026-11-27",
           "qtd": 0,
@@ -16398,22 +16395,37 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-22",
-          "qtd": 332,
+          "qtd": 327,
           "fim_de_semana": false
         },
         {
           "data": "2026-12-23",
-          "qtd": 97,
+          "qtd": 254,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
         }
       ],
       "regional_atual": "Caparaó",
       "prazo_regional": "2027-01-13",
-      "dias_uteis_ate_prazo": 8,
-      "regional_total": 9607,
-      "regional_feito": 1381,
-      "regional_pendente": 8226,
-      "meta_diaria_prazo": 1041,
+      "dias_uteis_ate_prazo": 7,
+      "regional_total": 3040,
+      "regional_feito": 1533,
+      "regional_pendente": 1507,
+      "meta_diaria_prazo": 216,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -17418,19 +17430,19 @@ window.DADOS_PAINEL = {
         {
           "regional": "Caparaó",
           "concluida": false,
-          "total": 9607,
-          "feito": 1381,
-          "pendente": 8226,
-          "pendente_real": 8226,
-          "pct": 14.4,
+          "total": 3040,
+          "feito": 1533,
+          "pendente": 1507,
+          "pendente_real": 1507,
+          "pct": 50.4,
           "prazo": "2027-01-13",
-          "dias_uteis_ate_prazo": 8,
-          "meta_diaria": 1041,
+          "dias_uteis_ate_prazo": 7,
+          "meta_diaria": 216,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-23",
-            "data_prevista": "2027-02-18",
-            "dias_uteis": 32
+            "data_inicio": "2026-12-26",
+            "data_prevista": "2027-01-12",
+            "dias_uteis": 6
           },
           "municipios": [
             {
@@ -17599,19 +17611,19 @@ window.DADOS_PAINEL = {
               "regional": "Caparaó",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 1719,
-              "feito": 198,
-              "pendente": 1521,
-              "pendente_real": 1521,
+              "total": 517,
+              "feito": 350,
+              "pendente": 167,
+              "pendente_real": 167,
               "pendente_codigos": [],
-              "pct": 11.5,
-              "hoje": 97,
+              "pct": 67.7,
+              "hoje": 0,
               "prazo": "2027-01-13",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
-                "data_prevista": "2027-01-12",
-                "dias_uteis": 7
+                "data_inicio": "2026-12-26",
+                "data_prevista": "2027-01-05",
+                "dias_uteis": 1
               }
             },
             {
@@ -17620,19 +17632,19 @@ window.DADOS_PAINEL = {
               "regional": "Caparaó",
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
-              "total": 2186,
+              "total": 437,
               "feito": 0,
-              "pendente": 2186,
-              "pendente_real": 2186,
+              "pendente": 437,
+              "pendente_real": 437,
               "pendente_codigos": [],
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-13",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-26",
-                "dias_uteis": 9
+                "data_inicio": "2027-01-05",
+                "data_prevista": "2027-01-07",
+                "dias_uteis": 2
               }
             },
             {
@@ -17641,19 +17653,19 @@ window.DADOS_PAINEL = {
               "regional": "Caparaó",
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
-              "total": 2191,
+              "total": 438,
               "feito": 0,
-              "pendente": 2191,
-              "pendente_real": 2191,
+              "pendente": 438,
+              "pendente_real": 438,
               "pendente_codigos": [],
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-13",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-26",
-                "data_prevista": "2027-02-05",
-                "dias_uteis": 9
+                "data_inicio": "2027-01-07",
+                "data_prevista": "2027-01-08",
+                "dias_uteis": 2
               }
             },
             {
@@ -17662,19 +17674,19 @@ window.DADOS_PAINEL = {
               "regional": "Caparaó",
               "status_planilha": "NÃO INICIADO",
               "concluido": false,
-              "total": 2328,
+              "total": 465,
               "feito": 0,
-              "pendente": 2328,
-              "pendente_real": 2328,
+              "pendente": 465,
+              "pendente_real": 465,
               "pendente_codigos": [],
               "pct": 0.0,
               "hoje": 0,
               "prazo": "2027-01-13",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-02-05",
-                "data_prevista": "2027-02-18",
-                "dias_uteis": 10
+                "data_inicio": "2027-01-08",
+                "data_prevista": "2027-01-12",
+                "dias_uteis": 2
               }
             }
           ]
@@ -17688,12 +17700,12 @@ window.DADOS_PAINEL = {
           "pendente_real": 1759,
           "pct": 0.0,
           "prazo": "2027-01-22",
-          "dias_uteis_ate_prazo": 15,
-          "meta_diaria": 118,
+          "dias_uteis_ate_prazo": 14,
+          "meta_diaria": 126,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-02-18",
-            "data_prevista": "2027-03-01",
+            "data_inicio": "2027-01-12",
+            "data_prevista": "2027-01-21",
             "dias_uteis": 7
           },
           "municipios": [
@@ -17713,8 +17725,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-02-18",
-                "data_prevista": "2027-02-19",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-13",
                 "dias_uteis": 1
               }
             },
@@ -17734,8 +17746,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-02-19",
-                "data_prevista": "2027-02-19",
+                "data_inicio": "2027-01-13",
+                "data_prevista": "2027-01-13",
                 "dias_uteis": 1
               }
             },
@@ -17755,8 +17767,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-02-19",
-                "data_prevista": "2027-02-22",
+                "data_inicio": "2027-01-13",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 1
               }
             },
@@ -17776,8 +17788,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-02-22",
-                "data_prevista": "2027-02-23",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 1
               }
             },
@@ -17797,8 +17809,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-02-23",
-                "data_prevista": "2027-02-24",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-18",
                 "dias_uteis": 2
               }
             },
@@ -17818,8 +17830,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-02-24",
-                "data_prevista": "2027-02-26",
+                "data_inicio": "2027-01-18",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 2
               }
             },
@@ -17839,8 +17851,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-02-26",
-                "data_prevista": "2027-03-01",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 2
               }
             }
@@ -17855,12 +17867,12 @@ window.DADOS_PAINEL = {
           "pendente_real": 1364,
           "pct": 0.0,
           "prazo": "2027-01-29",
-          "dias_uteis_ate_prazo": 19,
-          "meta_diaria": 72,
+          "dias_uteis_ate_prazo": 18,
+          "meta_diaria": 76,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-03-01",
-            "data_prevista": "2027-03-09",
+            "data_inicio": "2027-01-21",
+            "data_prevista": "2027-02-01",
             "dias_uteis": 6
           },
           "municipios": [
@@ -17880,8 +17892,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-01",
-                "data_prevista": "2027-03-02",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -17901,8 +17913,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-02",
-                "data_prevista": "2027-03-02",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -17922,8 +17934,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-02",
-                "data_prevista": "2027-03-02",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-22",
                 "dias_uteis": 1
               }
             },
@@ -17943,8 +17955,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-02",
-                "data_prevista": "2027-03-03",
+                "data_inicio": "2027-01-22",
+                "data_prevista": "2027-01-26",
                 "dias_uteis": 1
               }
             },
@@ -17964,8 +17976,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-03",
-                "data_prevista": "2027-03-04",
+                "data_inicio": "2027-01-26",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -17985,8 +17997,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-04",
-                "data_prevista": "2027-03-04",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -18006,8 +18018,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-04",
-                "data_prevista": "2027-03-05",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-28",
                 "dias_uteis": 1
               }
             },
@@ -18027,8 +18039,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-05",
-                "data_prevista": "2027-03-09",
+                "data_inicio": "2027-01-28",
+                "data_prevista": "2027-02-01",
                 "dias_uteis": 2
               }
             }
@@ -18043,12 +18055,12 @@ window.DADOS_PAINEL = {
           "pendente_real": 627,
           "pct": 0.0,
           "prazo": "2027-02-05",
-          "dias_uteis_ate_prazo": 24,
-          "meta_diaria": 27,
+          "dias_uteis_ate_prazo": 23,
+          "meta_diaria": 28,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-03-09",
-            "data_prevista": "2027-03-12",
+            "data_inicio": "2027-02-01",
+            "data_prevista": "2027-02-04",
             "dias_uteis": 3
           },
           "municipios": [
@@ -18088,8 +18100,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-09",
-                "data_prevista": "2027-03-10",
+                "data_inicio": "2027-02-01",
+                "data_prevista": "2027-02-02",
                 "dias_uteis": 1
               }
             },
@@ -18109,8 +18121,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-10",
-                "data_prevista": "2027-03-10",
+                "data_inicio": "2027-02-02",
+                "data_prevista": "2027-02-02",
                 "dias_uteis": 1
               }
             },
@@ -18130,8 +18142,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-10",
-                "data_prevista": "2027-03-10",
+                "data_inicio": "2027-02-02",
+                "data_prevista": "2027-02-02",
                 "dias_uteis": 1
               }
             },
@@ -18151,8 +18163,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-10",
-                "data_prevista": "2027-03-11",
+                "data_inicio": "2027-02-02",
+                "data_prevista": "2027-02-03",
                 "dias_uteis": 1
               }
             },
@@ -18172,8 +18184,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-11",
-                "data_prevista": "2027-03-11",
+                "data_inicio": "2027-02-03",
+                "data_prevista": "2027-02-03",
                 "dias_uteis": 1
               }
             },
@@ -18193,8 +18205,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-03-11",
-                "data_prevista": "2027-03-12",
+                "data_inicio": "2027-02-03",
+                "data_prevista": "2027-02-04",
                 "dias_uteis": 1
               }
             }
@@ -18204,30 +18216,15 @@ window.DADOS_PAINEL = {
     },
     {
       "nome": "Bete",
-      "feito_hoje": 85,
+      "feito_hoje": 0,
       "ritmo_7d_aparado": 307.6,
       "tendencia": {
-        "direcao": "estavel",
-        "variacao_pct": -1.9,
-        "media_recente": 333.3,
-        "media_anterior": 339.8
+        "direcao": "descendente",
+        "variacao_pct": -10.4,
+        "media_recente": 300.0,
+        "media_anterior": 335.0
       },
       "ultimos_7_dias": [
-        {
-          "data": "2026-12-17",
-          "qtd": 229,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-18",
-          "qtd": 300,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-12-19",
-          "qtd": 0,
-          "fim_de_semana": true
-        },
         {
           "data": "2026-12-20",
           "qtd": 0,
@@ -18245,26 +18242,26 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-23",
-          "qtd": 85,
+          "qtd": 200,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
         }
       ],
       "ultimos_30_dias": [
-        {
-          "data": "2026-11-24",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-11-25",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
-        {
-          "data": "2026-11-26",
-          "qtd": 0,
-          "fim_de_semana": false
-        },
         {
           "data": "2026-11-27",
           "qtd": 0,
@@ -18397,17 +18394,32 @@ window.DADOS_PAINEL = {
         },
         {
           "data": "2026-12-23",
-          "qtd": 85,
+          "qtd": 200,
           "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-24",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-25",
+          "qtd": 0,
+          "fim_de_semana": false
+        },
+        {
+          "data": "2026-12-26",
+          "qtd": 0,
+          "fim_de_semana": true
         }
       ],
       "regional_atual": "Caparaó",
       "prazo_regional": "2027-01-13",
-      "dias_uteis_ate_prazo": 9,
-      "regional_total": 1179,
-      "regional_feito": 1169,
-      "regional_pendente": 10,
-      "meta_diaria_prazo": 11,
+      "dias_uteis_ate_prazo": 8,
+      "regional_total": 2820,
+      "regional_feito": 1284,
+      "regional_pendente": 1536,
+      "meta_diaria_prazo": 192,
       "regionais": [
         {
           "regional": "Rio Doce",
@@ -19412,41 +19424,21 @@ window.DADOS_PAINEL = {
         {
           "regional": "Caparaó",
           "concluida": false,
-          "total": 1179,
-          "feito": 1169,
-          "pendente": 10,
-          "pendente_real": 10,
-          "pct": 99.2,
+          "total": 2820,
+          "feito": 1284,
+          "pendente": 1536,
+          "pendente_real": 1536,
+          "pct": 45.5,
           "prazo": "2027-01-13",
-          "dias_uteis_ate_prazo": 9,
-          "meta_diaria": 11,
+          "dias_uteis_ate_prazo": 8,
+          "meta_diaria": 192,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-23",
-            "data_prevista": "2026-12-23",
-            "dias_uteis": 0
+            "data_inicio": "2026-12-26",
+            "data_prevista": "2027-01-08",
+            "dias_uteis": 5
           },
           "municipios": [
-            {
-              "key": "ALEGRE",
-              "municipio": "Alegre",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
             {
               "key": "BOM JESUS DO NORTE",
               "municipio": "Bom Jesus do Norte",
@@ -19528,26 +19520,6 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "IBATIBA",
-              "municipio": "Ibatiba",
-              "regional": "Caparaó",
-              "status_planilha": "EM ANDAMENTO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
               "key": "IBITIRAMA",
               "municipio": "Ibitirama",
               "regional": "Caparaó",
@@ -19568,17 +19540,17 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "IUNA",
-              "municipio": "Iuna",
+              "key": "IRUPI",
+              "municipio": "Irupi",
               "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
+              "status_planilha": "EM ANDAMENTO",
+              "concluido": true,
+              "total": 231,
+              "feito": 231,
               "pendente": 0,
               "pendente_real": 0,
               "pendente_codigos": [],
-              "pct": null,
+              "pct": 100.0,
               "hoje": 0,
               "prazo": "2027-01-13",
               "previsao": {
@@ -19608,26 +19580,6 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "MUNIZ FREIRE",
-              "municipio": "Muniz Freire",
-              "regional": "Caparaó",
-              "status_planilha": "NÃO INICIADO",
-              "concluido": false,
-              "total": 0,
-              "feito": 0,
-              "pendente": 0,
-              "pendente_real": 0,
-              "pendente_codigos": [],
-              "pct": null,
-              "hoje": 0,
-              "prazo": "2027-01-13",
-              "previsao": {
-                "status_previsao": "Concluído",
-                "data_prevista": null,
-                "dias_uteis": 0
-              }
-            },
-            {
               "key": "SAO JOSE DO CALCADO",
               "municipio": "Sao Jose do Calcado",
               "regional": "Caparaó",
@@ -19648,24 +19600,87 @@ window.DADOS_PAINEL = {
               }
             },
             {
-              "key": "IRUPI",
-              "municipio": "Irupi",
+              "key": "IBATIBA",
+              "municipio": "Ibatiba",
               "regional": "Caparaó",
               "status_planilha": "EM ANDAMENTO",
               "concluido": false,
-              "total": 231,
-              "feito": 221,
-              "pendente": 10,
-              "pendente_real": 10,
+              "total": 301,
+              "feito": 105,
+              "pendente": 196,
+              "pendente_real": 196,
               "pendente_codigos": [],
-              "pct": 95.7,
-              "hoje": 85,
+              "pct": 34.9,
+              "hoje": 0,
               "prazo": "2027-01-13",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
-                "data_prevista": "2026-12-23",
+                "data_inicio": "2026-12-26",
+                "data_prevista": "2027-01-04",
                 "dias_uteis": 1
+              }
+            },
+            {
+              "key": "IUNA",
+              "municipio": "Iuna",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 437,
+              "feito": 0,
+              "pendente": 437,
+              "pendente_real": 437,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-04",
+                "data_prevista": "2027-01-06",
+                "dias_uteis": 2
+              }
+            },
+            {
+              "key": "MUNIZ FREIRE",
+              "municipio": "Muniz Freire",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 438,
+              "feito": 0,
+              "pendente": 438,
+              "pendente_real": 438,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-06",
+                "data_prevista": "2027-01-07",
+                "dias_uteis": 2
+              }
+            },
+            {
+              "key": "ALEGRE",
+              "municipio": "Alegre",
+              "regional": "Caparaó",
+              "status_planilha": "NÃO INICIADO",
+              "concluido": false,
+              "total": 465,
+              "feito": 0,
+              "pendente": 465,
+              "pendente_real": 465,
+              "pendente_codigos": [],
+              "pct": 0.0,
+              "hoje": 0,
+              "prazo": "2027-01-13",
+              "previsao": {
+                "status_previsao": "Estimado",
+                "data_inicio": "2027-01-07",
+                "data_prevista": "2027-01-08",
+                "dias_uteis": 2
               }
             }
           ]
@@ -19679,12 +19694,12 @@ window.DADOS_PAINEL = {
           "pendente_real": 1763,
           "pct": 0.0,
           "prazo": "2027-01-22",
-          "dias_uteis_ate_prazo": 16,
-          "meta_diaria": 111,
+          "dias_uteis_ate_prazo": 15,
+          "meta_diaria": 118,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2026-12-23",
-            "data_prevista": "2027-01-11",
+            "data_inicio": "2027-01-08",
+            "data_prevista": "2027-01-18",
             "dias_uteis": 6
           },
           "municipios": [
@@ -19704,8 +19719,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
-                "data_prevista": "2026-12-23",
+                "data_inicio": "2027-01-08",
+                "data_prevista": "2027-01-11",
                 "dias_uteis": 1
               }
             },
@@ -19725,8 +19740,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2026-12-23",
-                "data_prevista": "2027-01-04",
+                "data_inicio": "2027-01-11",
+                "data_prevista": "2027-01-11",
                 "dias_uteis": 1
               }
             },
@@ -19746,8 +19761,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-04",
-                "data_prevista": "2027-01-04",
+                "data_inicio": "2027-01-11",
+                "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
             },
@@ -19767,8 +19782,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-04",
-                "data_prevista": "2027-01-05",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-12",
                 "dias_uteis": 1
               }
             },
@@ -19788,8 +19803,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-05",
-                "data_prevista": "2027-01-06",
+                "data_inicio": "2027-01-12",
+                "data_prevista": "2027-01-14",
                 "dias_uteis": 2
               }
             },
@@ -19809,8 +19824,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-06",
-                "data_prevista": "2027-01-07",
+                "data_inicio": "2027-01-14",
+                "data_prevista": "2027-01-15",
                 "dias_uteis": 2
               }
             },
@@ -19830,8 +19845,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-22",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-07",
-                "data_prevista": "2027-01-11",
+                "data_inicio": "2027-01-15",
+                "data_prevista": "2027-01-18",
                 "dias_uteis": 2
               }
             }
@@ -19846,12 +19861,12 @@ window.DADOS_PAINEL = {
           "pendente_real": 1358,
           "pct": 0.0,
           "prazo": "2027-01-29",
-          "dias_uteis_ate_prazo": 20,
-          "meta_diaria": 68,
+          "dias_uteis_ate_prazo": 19,
+          "meta_diaria": 72,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-11",
-            "data_prevista": "2027-01-18",
+            "data_inicio": "2027-01-18",
+            "data_prevista": "2027-01-26",
             "dias_uteis": 5
           },
           "municipios": [
@@ -19871,8 +19886,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-11",
-                "data_prevista": "2027-01-12",
+                "data_inicio": "2027-01-18",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 1
               }
             },
@@ -19892,8 +19907,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-12",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 1
               }
             },
@@ -19913,8 +19928,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-12",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-19",
                 "dias_uteis": 1
               }
             },
@@ -19934,8 +19949,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-12",
-                "data_prevista": "2027-01-13",
+                "data_inicio": "2027-01-19",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -19955,8 +19970,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-13",
-                "data_prevista": "2027-01-13",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-20",
                 "dias_uteis": 1
               }
             },
@@ -19976,8 +19991,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-13",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-20",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 1
               }
             },
@@ -19997,8 +20012,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-14",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-21",
                 "dias_uteis": 1
               }
             },
@@ -20018,8 +20033,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-01-29",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-14",
-                "data_prevista": "2027-01-18",
+                "data_inicio": "2027-01-21",
+                "data_prevista": "2027-01-26",
                 "dias_uteis": 2
               }
             }
@@ -20034,12 +20049,12 @@ window.DADOS_PAINEL = {
           "pendente_real": 622,
           "pct": 0.0,
           "prazo": "2027-02-05",
-          "dias_uteis_ate_prazo": 25,
-          "meta_diaria": 25,
+          "dias_uteis_ate_prazo": 24,
+          "meta_diaria": 26,
           "previsao": {
             "status_previsao": "Estimado",
-            "data_inicio": "2027-01-18",
-            "data_prevista": "2027-01-21",
+            "data_inicio": "2027-01-26",
+            "data_prevista": "2027-01-29",
             "dias_uteis": 3
           },
           "municipios": [
@@ -20079,8 +20094,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-18",
-                "data_prevista": "2027-01-19",
+                "data_inicio": "2027-01-26",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -20100,8 +20115,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-19",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -20121,8 +20136,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-19",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-27",
                 "dias_uteis": 1
               }
             },
@@ -20142,8 +20157,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-19",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-27",
+                "data_prevista": "2027-01-28",
                 "dias_uteis": 1
               }
             },
@@ -20163,8 +20178,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-20",
+                "data_inicio": "2027-01-28",
+                "data_prevista": "2027-01-28",
                 "dias_uteis": 1
               }
             },
@@ -20184,8 +20199,8 @@ window.DADOS_PAINEL = {
               "prazo": "2027-02-05",
               "previsao": {
                 "status_previsao": "Estimado",
-                "data_inicio": "2027-01-20",
-                "data_prevista": "2027-01-21",
+                "data_inicio": "2027-01-28",
+                "data_prevista": "2027-01-29",
                 "dias_uteis": 1
               }
             }
@@ -20195,32 +20210,6 @@ window.DADOS_PAINEL = {
     }
   ],
   "cronograma": [
-    {
-      "data": "2026-12-23",
-      "qtd_prevista": 641,
-      "municipios": [
-        {
-          "municipio": "Ibatiba",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Irupi",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Apiaca",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Atilio Vivacqua",
-          "regional": "Central Sul",
-          "status": "andamento"
-        }
-      ]
-    },
     {
       "data": "2026-12-28",
       "qtd_prevista": 942,
@@ -20269,7 +20258,7 @@ window.DADOS_PAINEL = {
     },
     {
       "data": "2026-12-29",
-      "qtd_prevista": 698,
+      "qtd_prevista": 942,
       "municipios": [
         {
           "municipio": "Divino de Sao Lourenco",
@@ -20283,6 +20272,11 @@ window.DADOS_PAINEL = {
         },
         {
           "municipio": "Guacui",
+          "regional": "Caparaó",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Ibatiba",
           "regional": "Caparaó",
           "status": "andamento"
         },
@@ -20313,30 +20307,25 @@ window.DADOS_PAINEL = {
           "status": "andamento"
         },
         {
+          "municipio": "Ibatiba",
+          "regional": "Caparaó",
+          "status": "andamento"
+        },
+        {
           "municipio": "Irupi",
           "regional": "Caparaó",
           "status": "andamento"
         },
         {
-          "municipio": "Apiaca",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Atilio Vivacqua",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Muqui",
-          "regional": "Central Sul",
+          "municipio": "Iuna",
+          "regional": "Caparaó",
           "status": "andamento"
         }
       ]
     },
     {
       "data": "2027-01-05",
-      "qtd_prevista": 1181,
+      "qtd_prevista": 1516,
       "municipios": [
         {
           "municipio": "Guacui",
@@ -20354,159 +20343,15 @@ window.DADOS_PAINEL = {
           "status": "andamento"
         },
         {
-          "municipio": "Apiaca",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Atilio Vivacqua",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Cachoeiro de Itapemirim",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Muqui",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Vargem Alta",
-          "regional": "Central Sul",
+          "municipio": "Iuna",
+          "regional": "Caparaó",
           "status": "andamento"
         }
       ]
     },
     {
       "data": "2027-01-06",
-      "qtd_prevista": 1503,
-      "municipios": [
-        {
-          "municipio": "Ibatiba",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Apiaca",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Atilio Vivacqua",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Cachoeiro de Itapemirim",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Muqui",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Vargem Alta",
-          "regional": "Central Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-01-07",
-      "qtd_prevista": 1503,
-      "municipios": [
-        {
-          "municipio": "Ibatiba",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Cachoeiro de Itapemirim",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Mimoso do Sul",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Muqui",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Vargem Alta",
-          "regional": "Central Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-01-08",
-      "qtd_prevista": 1503,
-      "municipios": [
-        {
-          "municipio": "Ibatiba",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Cachoeiro de Itapemirim",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Castelo",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Mimoso do Sul",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Vargem Alta",
-          "regional": "Central Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-01-11",
-      "qtd_prevista": 1420,
-      "municipios": [
-        {
-          "municipio": "Ibatiba",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Cachoeiro de Itapemirim",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Castelo",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Mimoso do Sul",
-          "regional": "Central Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-01-12",
-      "qtd_prevista": 1492,
+      "qtd_prevista": 1516,
       "municipios": [
         {
           "municipio": "Ibatiba",
@@ -20519,12 +20364,173 @@ window.DADOS_PAINEL = {
           "status": "andamento"
         },
         {
+          "municipio": "Muniz Freire",
+          "regional": "Caparaó",
+          "status": "andamento"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-07",
+      "qtd_prevista": 1516,
+      "municipios": [
+        {
+          "municipio": "Alegre",
+          "regional": "Caparaó",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Iuna",
+          "regional": "Caparaó",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Muniz Freire",
+          "regional": "Caparaó",
+          "status": "andamento"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-08",
+      "qtd_prevista": 1514,
+      "municipios": [
+        {
+          "municipio": "Iuna",
+          "regional": "Caparaó",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Alegre",
+          "regional": "Caparaó",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Muniz Freire",
+          "regional": "Caparaó",
+          "status": "andamento"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-11",
+      "qtd_prevista": 1194,
+      "municipios": [
+        {
+          "municipio": "Muniz Freire",
+          "regional": "Caparaó",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Alegre",
+          "regional": "Caparaó",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Apiaca",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
           "municipio": "Atilio Vivacqua",
           "regional": "Central Sul",
           "status": "andamento"
         },
         {
-          "municipio": "Castelo",
+          "municipio": "Muqui",
+          "regional": "Central Sul",
+          "status": "andamento"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-12",
+      "qtd_prevista": 1662,
+      "municipios": [
+        {
+          "municipio": "Alegre",
+          "regional": "Caparaó",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Apiaca",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Atilio Vivacqua",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Cachoeiro de Itapemirim",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Muqui",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Vargem Alta",
+          "regional": "Central Sul",
+          "status": "andamento"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-13",
+      "qtd_prevista": 1527,
+      "municipios": [
+        {
+          "municipio": "Alegre",
+          "regional": "Caparaó",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Apiaca",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Atilio Vivacqua",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Cachoeiro de Itapemirim",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Muqui",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Vargem Alta",
+          "regional": "Central Sul",
+          "status": "andamento"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-14",
+      "qtd_prevista": 1808,
+      "municipios": [
+        {
+          "municipio": "Apiaca",
+          "regional": "Central Sul",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Atilio Vivacqua",
+          "regional": "Central Sul",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Cachoeiro de Itapemirim",
           "regional": "Central Sul",
           "status": "andamento"
         },
@@ -20542,215 +20548,69 @@ window.DADOS_PAINEL = {
           "municipio": "Vargem Alta",
           "regional": "Central Sul",
           "status": "andamento"
-        },
-        {
-          "municipio": "Anchieta",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Marataizes",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Piuma",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Rio Novo do Sul",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-01-13",
-      "qtd_prevista": 1692,
-      "municipios": [
-        {
-          "municipio": "Iuna",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Cachoeiro de Itapemirim",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Castelo",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Vargem Alta",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Anchieta",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Itapemirim",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Marataizes",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Piuma",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Presidente Kennedy",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Rio Novo do Sul",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-01-14",
-      "qtd_prevista": 1548,
-      "municipios": [
-        {
-          "municipio": "Iuna",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Cachoeiro de Itapemirim",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Castelo",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Mimoso do Sul",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Alfredo Chaves",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Anchieta",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Iconha",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Itapemirim",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Marataizes",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Piuma",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Presidente Kennedy",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Rio Novo do Sul",
-          "regional": "Litoral Sul",
-          "status": "andamento"
         }
       ]
     },
     {
       "data": "2027-01-15",
-      "qtd_prevista": 1795,
+      "qtd_prevista": 1808,
       "municipios": [
         {
-          "municipio": "Iuna",
-          "regional": "Caparaó",
+          "municipio": "Muqui",
+          "regional": "Central Sul",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Vargem Alta",
+          "regional": "Central Sul",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Cachoeiro de Itapemirim",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Castelo",
+          "regional": "Central Sul",
           "status": "andamento"
         },
         {
           "municipio": "Mimoso do Sul",
           "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Alfredo Chaves",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Anchieta",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Iconha",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Itapemirim",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Marataizes",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Piuma",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Presidente Kennedy",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Rio Novo do Sul",
-          "regional": "Litoral Sul",
           "status": "andamento"
         }
       ]
     },
     {
       "data": "2027-01-18",
-      "qtd_prevista": 1598,
+      "qtd_prevista": 1725,
       "municipios": [
         {
-          "municipio": "Iuna",
-          "regional": "Caparaó",
+          "municipio": "Cachoeiro de Itapemirim",
+          "regional": "Central Sul",
           "status": "andamento"
+        },
+        {
+          "municipio": "Castelo",
+          "regional": "Central Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Mimoso do Sul",
+          "regional": "Central Sul",
+          "status": "andamento"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-19",
+      "qtd_prevista": 1505,
+      "municipios": [
+        {
+          "municipio": "Cachoeiro de Itapemirim",
+          "regional": "Central Sul",
+          "status": "conclui"
         },
         {
           "municipio": "Castelo",
@@ -20763,109 +20623,7 @@ window.DADOS_PAINEL = {
           "status": "andamento"
         },
         {
-          "municipio": "Alfredo Chaves",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
           "municipio": "Anchieta",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Iconha",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Itapemirim",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Presidente Kennedy",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-01-19",
-      "qtd_prevista": 1686,
-      "municipios": [
-        {
-          "municipio": "Iuna",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Castelo",
-          "regional": "Central Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Alfredo Chaves",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Iconha",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Presidente Kennedy",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Cariacica",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Fundao",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Serra",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Viana",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Vila Velha",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-01-20",
-      "qtd_prevista": 1530,
-      "municipios": [
-        {
-          "municipio": "Iuna",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Alfredo Chaves",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Anchieta",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Iconha",
           "regional": "Litoral Sul",
           "status": "andamento"
         },
@@ -20883,36 +20641,21 @@ window.DADOS_PAINEL = {
           "municipio": "Rio Novo do Sul",
           "regional": "Litoral Sul",
           "status": "andamento"
-        },
-        {
-          "municipio": "Fundao",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Guarapari",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Viana",
-          "regional": "Metropolitana",
-          "status": "andamento"
         }
       ]
     },
     {
-      "data": "2027-01-21",
-      "qtd_prevista": 1075,
+      "data": "2027-01-20",
+      "qtd_prevista": 1519,
       "municipios": [
         {
-          "municipio": "Iuna",
-          "regional": "Caparaó",
-          "status": "andamento"
+          "municipio": "Mimoso do Sul",
+          "regional": "Central Sul",
+          "status": "conclui"
         },
         {
-          "municipio": "Alfredo Chaves",
-          "regional": "Litoral Sul",
+          "municipio": "Castelo",
+          "regional": "Central Sul",
           "status": "andamento"
         },
         {
@@ -20926,49 +20669,44 @@ window.DADOS_PAINEL = {
           "status": "andamento"
         },
         {
+          "municipio": "Marataizes",
+          "regional": "Litoral Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Piuma",
+          "regional": "Litoral Sul",
+          "status": "andamento"
+        },
+        {
           "municipio": "Presidente Kennedy",
           "regional": "Litoral Sul",
           "status": "andamento"
         },
         {
-          "municipio": "Cariacica",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Fundao",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Guarapari",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Serra",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Viana",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Vila Velha",
-          "regional": "Metropolitana",
+          "municipio": "Rio Novo do Sul",
+          "regional": "Litoral Sul",
           "status": "andamento"
         }
       ]
     },
     {
-      "data": "2027-01-22",
-      "qtd_prevista": 1143,
+      "data": "2027-01-21",
+      "qtd_prevista": 1351,
       "municipios": [
         {
-          "municipio": "Iuna",
-          "regional": "Caparaó",
+          "municipio": "Castelo",
+          "regional": "Central Sul",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Alfredo Chaves",
+          "regional": "Litoral Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Anchieta",
+          "regional": "Litoral Sul",
           "status": "andamento"
         },
         {
@@ -20977,38 +20715,74 @@ window.DADOS_PAINEL = {
           "status": "andamento"
         },
         {
+          "municipio": "Itapemirim",
+          "regional": "Litoral Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Marataizes",
+          "regional": "Litoral Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Piuma",
+          "regional": "Litoral Sul",
+          "status": "andamento"
+        },
+        {
           "municipio": "Presidente Kennedy",
           "regional": "Litoral Sul",
           "status": "andamento"
         },
         {
-          "municipio": "Cariacica",
-          "regional": "Metropolitana",
+          "municipio": "Rio Novo do Sul",
+          "regional": "Litoral Sul",
+          "status": "andamento"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-22",
+      "qtd_prevista": 1808,
+      "municipios": [
+        {
+          "municipio": "Marataizes",
+          "regional": "Litoral Sul",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Piuma",
+          "regional": "Litoral Sul",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Rio Novo do Sul",
+          "regional": "Litoral Sul",
+          "status": "conclui"
+        },
+        {
+          "municipio": "Alfredo Chaves",
+          "regional": "Litoral Sul",
           "status": "andamento"
         },
         {
-          "municipio": "Fundao",
-          "regional": "Metropolitana",
+          "municipio": "Anchieta",
+          "regional": "Litoral Sul",
           "status": "andamento"
         },
         {
-          "municipio": "Guarapari",
-          "regional": "Metropolitana",
+          "municipio": "Iconha",
+          "regional": "Litoral Sul",
           "status": "andamento"
         },
         {
-          "municipio": "Serra",
-          "regional": "Metropolitana",
+          "municipio": "Itapemirim",
+          "regional": "Litoral Sul",
           "status": "andamento"
         },
         {
-          "municipio": "Viana",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Vila Velha",
-          "regional": "Metropolitana",
+          "municipio": "Presidente Kennedy",
+          "regional": "Litoral Sul",
           "status": "andamento"
         }
       ]
@@ -21018,35 +20792,30 @@ window.DADOS_PAINEL = {
       "qtd_prevista": 287,
       "municipios": [
         {
-          "municipio": "Fundao",
-          "regional": "Metropolitana",
+          "municipio": "Anchieta",
+          "regional": "Litoral Sul",
           "status": "andamento"
         },
         {
-          "municipio": "Guarapari",
-          "regional": "Metropolitana",
+          "municipio": "Itapemirim",
+          "regional": "Litoral Sul",
           "status": "andamento"
         },
         {
-          "municipio": "Viana",
-          "regional": "Metropolitana",
+          "municipio": "Presidente Kennedy",
+          "regional": "Litoral Sul",
           "status": "andamento"
         }
       ]
     },
     {
       "data": "2027-01-26",
-      "qtd_prevista": 590,
+      "qtd_prevista": 1611,
       "municipios": [
         {
-          "municipio": "Iuna",
-          "regional": "Caparaó",
+          "municipio": "Anchieta",
+          "regional": "Litoral Sul",
           "status": "conclui"
-        },
-        {
-          "municipio": "Muniz Freire",
-          "regional": "Caparaó",
-          "status": "andamento"
         },
         {
           "municipio": "Alfredo Chaves",
@@ -21059,401 +20828,20 @@ window.DADOS_PAINEL = {
           "status": "andamento"
         },
         {
-          "municipio": "Guarapari",
-          "regional": "Metropolitana",
+          "municipio": "Itapemirim",
+          "regional": "Litoral Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Presidente Kennedy",
+          "regional": "Litoral Sul",
           "status": "andamento"
         }
       ]
     },
     {
       "data": "2027-01-27",
-      "qtd_prevista": 440,
-      "municipios": [
-        {
-          "municipio": "Muniz Freire",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Alfredo Chaves",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-01-28",
-      "qtd_prevista": 546,
-      "municipios": [
-        {
-          "municipio": "Muniz Freire",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Cariacica",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Serra",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Viana",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Vila Velha",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-01-29",
-      "qtd_prevista": 546,
-      "municipios": [
-        {
-          "municipio": "Muniz Freire",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Fundao",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Guarapari",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Viana",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-01",
-      "qtd_prevista": 287,
-      "municipios": [
-        {
-          "municipio": "Muniz Freire",
-          "regional": "Caparaó",
-          "status": "andamento"
-        },
-        {
-          "municipio": "Guarapari",
-          "regional": "Metropolitana",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-02",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Muniz Freire",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-03",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Muniz Freire",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-04",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Muniz Freire",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-05",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Muniz Freire",
-          "regional": "Caparaó",
-          "status": "conclui"
-        },
-        {
-          "municipio": "Alegre",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-08",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Alegre",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-09",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Alegre",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-10",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Alegre",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-11",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Alegre",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-12",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Alegre",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-15",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Alegre",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-16",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Alegre",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-17",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Alegre",
-          "regional": "Caparaó",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-18",
-      "qtd_prevista": 214,
-      "municipios": [
-        {
-          "municipio": "Alegre",
-          "regional": "Caparaó",
-          "status": "conclui"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-19",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Apiaca",
-          "regional": "Central Sul",
-          "status": "conclui"
-        },
-        {
-          "municipio": "Atilio Vivacqua",
-          "regional": "Central Sul",
-          "status": "conclui"
-        },
-        {
-          "municipio": "Muqui",
-          "regional": "Central Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-22",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Muqui",
-          "regional": "Central Sul",
-          "status": "conclui"
-        },
-        {
-          "municipio": "Vargem Alta",
-          "regional": "Central Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-23",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Vargem Alta",
-          "regional": "Central Sul",
-          "status": "conclui"
-        },
-        {
-          "municipio": "Cachoeiro de Itapemirim",
-          "regional": "Central Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-24",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Cachoeiro de Itapemirim",
-          "regional": "Central Sul",
-          "status": "conclui"
-        },
-        {
-          "municipio": "Mimoso do Sul",
-          "regional": "Central Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-25",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Mimoso do Sul",
-          "regional": "Central Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-02-26",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Mimoso do Sul",
-          "regional": "Central Sul",
-          "status": "conclui"
-        },
-        {
-          "municipio": "Castelo",
-          "regional": "Central Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-03-01",
-      "qtd_prevista": 239,
-      "municipios": [
-        {
-          "municipio": "Castelo",
-          "regional": "Central Sul",
-          "status": "conclui"
-        }
-      ]
-    },
-    {
-      "data": "2027-03-02",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Marataizes",
-          "regional": "Litoral Sul",
-          "status": "conclui"
-        },
-        {
-          "municipio": "Piuma",
-          "regional": "Litoral Sul",
-          "status": "conclui"
-        },
-        {
-          "municipio": "Rio Novo do Sul",
-          "regional": "Litoral Sul",
-          "status": "conclui"
-        },
-        {
-          "municipio": "Anchieta",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-03-03",
-      "qtd_prevista": 253,
-      "municipios": [
-        {
-          "municipio": "Anchieta",
-          "regional": "Litoral Sul",
-          "status": "conclui"
-        },
-        {
-          "municipio": "Itapemirim",
-          "regional": "Litoral Sul",
-          "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-03-04",
-      "qtd_prevista": 253,
+      "qtd_prevista": 1808,
       "municipios": [
         {
           "municipio": "Itapemirim",
@@ -21466,15 +20854,45 @@ window.DADOS_PAINEL = {
           "status": "conclui"
         },
         {
+          "municipio": "Alfredo Chaves",
+          "regional": "Litoral Sul",
+          "status": "andamento"
+        },
+        {
           "municipio": "Iconha",
           "regional": "Litoral Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Cariacica",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Fundao",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Serra",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Viana",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Vila Velha",
+          "regional": "Metropolitana",
           "status": "andamento"
         }
       ]
     },
     {
-      "data": "2027-03-05",
-      "qtd_prevista": 253,
+      "data": "2027-01-28",
+      "qtd_prevista": 1556,
       "municipios": [
         {
           "municipio": "Iconha",
@@ -21485,34 +20903,104 @@ window.DADOS_PAINEL = {
           "municipio": "Alfredo Chaves",
           "regional": "Litoral Sul",
           "status": "andamento"
-        }
-      ]
-    },
-    {
-      "data": "2027-03-08",
-      "qtd_prevista": 253,
-      "municipios": [
+        },
         {
-          "municipio": "Alfredo Chaves",
-          "regional": "Litoral Sul",
+          "municipio": "Fundao",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Guarapari",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Viana",
+          "regional": "Metropolitana",
           "status": "andamento"
         }
       ]
     },
     {
-      "data": "2027-03-09",
-      "qtd_prevista": 97,
+      "data": "2027-01-29",
+      "qtd_prevista": 970,
+      "municipios": [
+        {
+          "municipio": "Alfredo Chaves",
+          "regional": "Litoral Sul",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Cariacica",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Guarapari",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Serra",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Viana",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Vila Velha",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        }
+      ]
+    },
+    {
+      "data": "2027-02-01",
+      "qtd_prevista": 921,
       "municipios": [
         {
           "municipio": "Alfredo Chaves",
           "regional": "Litoral Sul",
           "status": "conclui"
+        },
+        {
+          "municipio": "Cariacica",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Fundao",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Guarapari",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Serra",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Viana",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Vila Velha",
+          "regional": "Metropolitana",
+          "status": "andamento"
         }
       ]
     },
     {
-      "data": "2027-03-10",
-      "qtd_prevista": 253,
+      "data": "2027-02-02",
+      "qtd_prevista": 655,
       "municipios": [
         {
           "municipio": "Cariacica",
@@ -21530,6 +21018,16 @@ window.DADOS_PAINEL = {
           "status": "conclui"
         },
         {
+          "municipio": "Fundao",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
+          "municipio": "Guarapari",
+          "regional": "Metropolitana",
+          "status": "andamento"
+        },
+        {
           "municipio": "Viana",
           "regional": "Metropolitana",
           "status": "andamento"
@@ -21537,8 +21035,8 @@ window.DADOS_PAINEL = {
       ]
     },
     {
-      "data": "2027-03-11",
-      "qtd_prevista": 253,
+      "data": "2027-02-03",
+      "qtd_prevista": 267,
       "municipios": [
         {
           "municipio": "Fundao",
@@ -21558,8 +21056,8 @@ window.DADOS_PAINEL = {
       ]
     },
     {
-      "data": "2027-03-12",
-      "qtd_prevista": 120,
+      "data": "2027-02-04",
+      "qtd_prevista": 94,
       "municipios": [
         {
           "municipio": "Guarapari",
