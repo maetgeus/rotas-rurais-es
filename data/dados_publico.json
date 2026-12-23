@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-23T14:55:26-03:00",
-  "atualizado_br": "23/12/2026 14:55",
+  "atualizado_em": "2026-12-23T15:32:50-03:00",
+  "atualizado_br": "23/12/2026 15:32",
   "data_referencia": "2026-12-23",
   "totais": {
     "municipios_total": 78,
@@ -9,15 +9,15 @@
     "municipios_andamento": 9,
     "municipios_nao_iniciado": 24,
     "geo_total": 123229,
-    "geo_feito": 89933,
-    "geo_pendente": 33296,
-    "pct_geo": 73.0,
-    "geo_hoje": 259,
+    "geo_feito": 90039,
+    "geo_pendente": 33190,
+    "pct_geo": 73.1,
+    "geo_hoje": 366,
     "final_com_erd": 62025,
     "taxa_nao_enderecados": 10.56,
-    "vias_total_km": 6418.8,
+    "vias_total_km": 6420.3,
     "previsao_geral": {
-      "data_prevista": "2027-02-05",
+      "data_prevista": "2027-03-12",
       "status_previsao": "Estimado"
     }
   },
@@ -200,14 +200,14 @@
       "municipios_andamento": 9,
       "municipios_nao_iniciado": 3,
       "geo_total": 15520,
-      "geo_feito": 4664,
-      "geo_pendente": 10856,
-      "geo_pendente_real": 10856,
-      "pct_geo": 30.1,
+      "geo_feito": 4770,
+      "geo_pendente": 10750,
+      "geo_pendente_real": 10750,
+      "pct_geo": 30.7,
       "porteiras_entregues": 0,
       "porteiras_prox_entrega": 0,
-      "porteiras_em_geo": 4664,
-      "porteiras_pendentes": 10856,
+      "porteiras_em_geo": 4770,
+      "porteiras_pendentes": 10750,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -215,7 +215,7 @@
       "prazo": "2027-01-13",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-13"
+        "data_prevista": "2027-02-18"
       }
     },
     {
@@ -243,7 +243,7 @@
       "prazo": "2027-01-22",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-01-22"
+        "data_prevista": "2027-03-01"
       }
     },
     {
@@ -271,7 +271,7 @@
       "prazo": "2027-01-29",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-02"
+        "data_prevista": "2027-03-09"
       }
     },
     {
@@ -299,7 +299,7 @@
       "prazo": "2027-02-05",
       "previsao": {
         "status_previsao": "Estimado",
-        "data_prevista": "2027-02-05"
+        "data_prevista": "2027-03-12"
       }
     }
   ],
@@ -921,8 +921,8 @@
       "municipio": "Irupi",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 44.6,
-      "geo_pendente": 770,
+      "pct_geo": 49.2,
+      "geo_pendente": 707,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -933,20 +933,8 @@
       "municipio": "Ibatiba",
       "regional": "Caparaó",
       "status_painel": "Em Geoprocessamento",
-      "pct_geo": 9.1,
-      "geo_pendente": 1564,
-      "final_com_erd": 0,
-      "vias_km": 0.0,
-      "sem_acesso_api": null,
-      "prazo": "2027-01-13"
-    },
-    {
-      "key": "MUNIZ FREIRE",
-      "municipio": "Muniz Freire",
-      "regional": "Caparaó",
-      "status_painel": "Não Iniciado",
-      "pct_geo": 0.0,
-      "geo_pendente": 2191,
+      "pct_geo": 11.6,
+      "geo_pendente": 1521,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
@@ -959,6 +947,18 @@
       "status_painel": "Não Iniciado",
       "pct_geo": 0.0,
       "geo_pendente": 2186,
+      "final_com_erd": 0,
+      "vias_km": 0.0,
+      "sem_acesso_api": null,
+      "prazo": "2027-01-13"
+    },
+    {
+      "key": "MUNIZ FREIRE",
+      "municipio": "Muniz Freire",
+      "regional": "Caparaó",
+      "status_painel": "Não Iniciado",
+      "pct_geo": 0.0,
+      "geo_pendente": 2191,
       "final_com_erd": 0,
       "vias_km": 0.0,
       "sem_acesso_api": null,
