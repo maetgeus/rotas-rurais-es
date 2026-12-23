@@ -621,7 +621,10 @@ function renderPrevisaoGeral() {
     tbody.innerHTML = DATA.regionais
       .map((r) => {
         const isDone = r.concluida || r.pct_geo >= 99.5;
-        const emAnd = !isDone && (r.municipios_andamento > 0 || r.pct_geo > 0);
+        const temMunAbertoIniciado = DATA.municipios.some(
+          (m) => m.regional === r.regional && !m.concluido && m.geo_feito > 0
+        );
+        const emAnd = !isDone && (r.municipios_andamento > 0 || temMunAbertoIniciado);
         const fillCls = isDone ? "done" : r.pct_geo > 0 ? "active" : "";
         const rowCls = isDone ? "row-done" : "";
         const semAc = r.sem_acesso_api !== null && r.sem_acesso_api !== undefined ? fmtInt(r.sem_acesso_api) : "-";
@@ -978,7 +981,7 @@ function renderPrevisaoInd(b) {
     tbody.innerHTML = b.regionais
       .map((r) => {
         const isDone = r.concluida || r.pct >= 99.5;
-        const emAnd = !isDone && r.feito > 0;
+        const emAnd = !isDone && (r.municipios || []).some((m) => !m.concluido && m.feito > 0);
         const fillCls = isDone ? "done" : r.pct > 0 ? "active" : "";
         const rowCls = isDone ? "row-done" : "";
         const faltamReg = r.pendente_real !== undefined ? r.pendente_real : r.pendente;
